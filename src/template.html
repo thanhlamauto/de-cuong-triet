@@ -3,192 +3,265 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Đề cương ôn tập Triết học Mác – Lênin</title>
+<title>Ôn thi Triết học Mác – Lênin</title>
+<meta name="description" content="Đề cương ôn tập Triết học Mác – Lênin: 8 câu kỳ này, dàn ý chấm điểm, sơ đồ tư duy và bài làm.">
+<meta name="theme-color" content="#24392F">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Patrick+Hand&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#f7f4ee; --paper:#fffdf9; --ink:#24211c; --muted:#6f685c; --line:#e6dfd2;
-  --accent:#a3341f; --accent-soft:#f6e7e2; --gold:#b7862b; --gold-soft:#f8efdc;
-  --green:#2f6b4f; --green-soft:#e5f0ea; --fs:18px;
+  --board:#24392F; --board-2:#2c4538; --chalk:#EEF0E8; --chalk-dim:#b9c4b8; --chalk-yellow:#F3DD7A;
+  --paper:#F8F9F6; --sheet:#FFFFFF; --ink:#1E2A3A; --ink-soft:#56627a; --rule:#dfe3dc;
+  --pen:#2C4FA3; --pen-soft:#e7ecf8; --red:#C8312B; --red-soft:#fbe9e7; --hl:#F6E27A;
+  --margin:#e9a8a3; --fs:18.5px;
+  --sans:"Lexend",system-ui,sans-serif; --serif:"Newsreader",Georgia,serif; --hand:"Patrick Hand","Comic Sans MS",cursive;
 }
 [data-theme=dark]{
-  --bg:#17161a; --paper:#1f1e23; --ink:#e9e5dc; --muted:#a29b8e; --line:#34323a;
-  --accent:#e5805f; --accent-soft:#3a2622; --gold:#d9ad5a; --gold-soft:#3a3124;
-  --green:#7cc3a0; --green-soft:#1f3329;
+  --paper:#141c18; --sheet:#1a241f; --ink:#e4e8e1; --ink-soft:#a3aea4; --rule:#2c3a33;
+  --pen:#8fb0ff; --pen-soft:#1f2b40; --red:#ff7f73; --red-soft:#3a2321; --hl:#6b5a14; --margin:#5a3330;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--fs)/1.75 "Literata",Georgia,serif;-webkit-font-smoothing:antialiased}
-.ui{font-family:"Be Vietnam Pro",system-ui,sans-serif}
-#progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:0;z-index:50}
-.topbar{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:12px;padding:10px 20px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.topbar .brand{font-weight:700;font-size:15px;letter-spacing:.02em;white-space:nowrap}
-.topbar .brand b{color:var(--accent)}
-.topbar .sp{flex:1}
-.topbar button{font:600 13px "Be Vietnam Pro",sans-serif;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 10px;cursor:pointer}
-.topbar button:hover{border-color:var(--accent)}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 var(--fs)/1.72 var(--serif);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pen);outline-offset:2px;border-radius:4px}
+#progress{position:fixed;top:0;left:0;height:3px;background:var(--chalk-yellow);width:0;z-index:60}
+
+/* ---------- top bar ---------- */
+.bar{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:8px;padding:10px clamp(12px,3vw,28px);
+  background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule);font-family:var(--sans)}
+.bar .brand{font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap}
+.bar .sp{flex:1}
+.bar button{font:500 13px var(--sans);color:var(--ink);background:transparent;border:1px solid var(--rule);border-radius:8px;padding:6px 10px;cursor:pointer;min-height:34px}
+.bar button:hover{border-color:var(--pen);color:var(--pen)}
 #menuBtn{display:none}
-.layout{display:grid;grid-template-columns:320px minmax(0,1fr);max-width:1240px;margin:0 auto}
-aside{position:sticky;top:53px;height:calc(100vh - 53px);overflow:auto;padding:20px 16px 40px;border-right:1px solid var(--line)}
-.search{width:100%;font:400 14px "Be Vietnam Pro",sans-serif;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);outline:none}
-.search:focus{border-color:var(--accent)}
-.nav-sec{font:700 11px "Be Vietnam Pro",sans-serif;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:22px 8px 8px}
-aside a{display:flex;gap:10px;align-items:flex-start;text-decoration:none;color:var(--ink);font:400 13.5px/1.45 "Be Vietnam Pro",sans-serif;padding:7px 8px;border-radius:8px}
-aside a:hover{background:var(--paper)}
-aside a.active{background:var(--accent-soft);color:var(--accent)}
-aside a.done .qn{background:var(--green);color:#fff;border-color:var(--green)}
-.qn{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:12px;border:1px solid var(--line);background:var(--paper)}
-.qt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-main{padding:28px 40px 120px;min-width:0}
-.hero{max-width:760px;margin:10px auto 30px}
-.hero .kicker{font:700 12px "Be Vietnam Pro",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
-.hero h1{font:700 clamp(28px,4vw,42px)/1.2 "Be Vietnam Pro",sans-serif;margin:8px 0 12px}
-.hero p{color:var(--muted);margin:0;font-size:16px}
-.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;font:400 13px "Be Vietnam Pro",sans-serif}
-.legend span{padding:3px 10px;border-radius:99px;border:1px solid var(--line);background:var(--paper)}
-h2.sec{max-width:760px;margin:50px auto 18px;font:700 13px "Be Vietnam Pro",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:12px}
-h2.sec::after{content:"";flex:1;height:1px;background:var(--line)}
-.q{max-width:760px;margin:0 auto 34px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:30px 36px 22px;box-shadow:0 1px 0 rgba(0,0,0,.02),0 10px 30px -20px rgba(60,40,20,.25)}
-.q header .tag{font:700 12px "Be Vietnam Pro",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
-.q h3{font:600 1.22em/1.4 "Be Vietnam Pro",sans-serif;margin:6px 0 18px}
-.rubric{background:var(--gold-soft);border:1px solid color-mix(in srgb,var(--gold) 35%,transparent);border-radius:12px;padding:12px 18px;margin:0 0 22px;font:400 15px/1.6 "Be Vietnam Pro",sans-serif}
-.rubric summary{cursor:pointer;font-weight:700;color:var(--gold);font-size:13px;letter-spacing:.06em;text-transform:uppercase}
-.rubric ul{margin:10px 0 2px;padding-left:20px}
-.rubric li{margin:3px 0}
-.rubric li.l2{margin-left:18px;list-style:circle;color:var(--muted)}
-.mm{margin:0 0 20px;border:1px solid var(--line);border-radius:12px;padding:12px 16px 16px;background:var(--bg)}
-.mm summary{cursor:pointer;font:700 13px "Be Vietnam Pro",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
-.mm-root{text-align:center;margin:14px 0 0;position:relative}
-.mm-root span{display:inline-block;font:700 15px/1.35 "Be Vietnam Pro",sans-serif;background:var(--accent);color:#fff;padding:8px 18px;border-radius:99px;position:relative;z-index:1}
-.mm-root::after{content:"";display:block;width:2px;height:14px;background:var(--accent);margin:0 auto;opacity:.5}
-.mm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;border-top:2px solid color-mix(in srgb,var(--accent) 50%,transparent);padding-top:14px}
-.mm-b{--c:#a3341f;background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:10px;padding:10px 12px;font:400 13.5px/1.45 "Be Vietnam Pro",sans-serif}
-.mm-b.c1{--c:#b7862b}.mm-b.c2{--c:#2f6b4f}.mm-b.c3{--c:#3b5d9c}.mm-b.c4{--c:#7b4a9e}.mm-b.c5{--c:#5f7d8a}
-.mm-h{font-weight:700;color:var(--c);margin-bottom:6px}
-[data-theme=dark] .mm-h{filter:brightness(1.6)}
-.mm-b ul{margin:0;padding-left:16px}
-.mm-b li{margin:3px 0}
-.mm-b li li{color:var(--muted);font-size:12.5px;list-style:circle}
-.score{display:inline-block;font:700 12px "Be Vietnam Pro",sans-serif;color:var(--gold);background:var(--paper);border:1px solid color-mix(in srgb,var(--gold) 45%,transparent);border-radius:99px;padding:0 8px;margin:0 3px;vertical-align:1px;white-space:nowrap}
-.ans-label{font:700 12px "Be Vietnam Pro",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:10px;margin:4px 0 6px}
-.ans-label::after{content:"";flex:1;height:1px;background:var(--line)}
-.ans p{margin:.55em 0}
-.ans h4{font:600 1.02em/1.5 "Be Vietnam Pro",sans-serif;margin:1.5em 0 .4em;color:var(--ink);padding-left:12px;border-left:3px solid var(--accent)}
-.ans h4 .n{color:var(--accent)}
-.ans p.li{position:relative;padding-left:22px;margin:.45em 0}
-.ans p.li::before{content:"";position:absolute;left:6px;top:.72em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
-.ans p.li.l2{margin-left:22px}
-.ans p.li.l2::before{background:transparent;border:1.5px solid var(--accent);width:5px;height:5px}
-.ans p.concl{background:var(--accent-soft);border-radius:10px;padding:10px 14px 10px 40px;position:relative}
-.ans p.concl::before{content:"⇒";position:absolute;left:14px;top:9px;color:var(--accent);font-weight:700}
-.ans p.ex{background:var(--green-soft);border-radius:10px;padding:10px 14px;border-left:3px solid var(--green)}
+
+/* ---------- chalkboard hero ---------- */
+.board{position:relative;background:var(--board);color:var(--chalk);overflow:hidden;
+  background-image:radial-gradient(ellipse at 20% 0%,rgba(255,255,255,.07),transparent 55%),radial-gradient(ellipse at 90% 100%,rgba(0,0,0,.25),transparent 60%);
+  border-bottom:14px solid #6b4a2f; box-shadow:inset 0 -2px 0 #8a6340}
+.board::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.18;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")}
+.board-in{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:clamp(28px,5vw,56px) clamp(18px,4vw,40px) clamp(26px,4vw,44px);
+  display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+.board h1{font:400 clamp(38px,6.2vw,68px)/1.02 var(--hand);margin:0 0 14px;letter-spacing:.005em;text-shadow:0 0 1px rgba(255,255,255,.5)}
+.board .lead{font:400 16px/1.6 var(--sans);color:var(--chalk-dim);max-width:34em;margin:0 0 22px}
+.tally{display:flex;align-items:center;gap:14px;font:400 22px var(--hand)}
+.tally .marks{display:flex;gap:6px}
+.tally .marks i{width:16px;height:16px;border:2px solid var(--chalk-dim);border-radius:50%;opacity:.55}
+.tally .marks i.on{background:var(--chalk-yellow);border-color:var(--chalk-yellow);opacity:1}
+.board ol{list-style:none;margin:0;padding:0;font:400 clamp(19px,2.1vw,23px)/1.3 var(--hand)}
+.board li.board-sec{color:var(--chalk-yellow);margin:16px 0 4px;font-size:.92em}
+.board li.board-sec:first-child{margin-top:0}
+.board li a{display:block;text-decoration:none;padding:5px 8px;margin:0 -8px;border-radius:6px;color:var(--chalk)}
+.board li a:hover{background:rgba(255,255,255,.07)}
+.board li a .bn{display:inline-block;min-width:1.3em;color:var(--chalk-dim)}
+.board li a.done{color:var(--chalk-dim)}
+.board li a.done::after{content:" ✓";color:var(--chalk-yellow)}
+.chalk-line{animation:write .5s ease-out both}
+@keyframes write{from{opacity:0;clip-path:inset(0 100% 0 0)}to{opacity:1;clip-path:inset(0 0 0 0)}}
+
+/* ---------- layout ---------- */
+.layout{display:grid;grid-template-columns:272px minmax(0,1fr);max-width:1180px;margin:0 auto;gap:clamp(16px,3vw,44px);padding:0 clamp(12px,3vw,28px)}
+aside{position:sticky;top:56px;height:calc(100vh - 56px);overflow:auto;padding:26px 4px 40px;font-family:var(--sans)}
+.search{width:100%;font:400 14px var(--sans);padding:10px 12px;border-radius:10px;border:1px solid var(--rule);background:var(--sheet);color:var(--ink)}
+.search:focus{outline:none;border-color:var(--pen);box-shadow:0 0 0 3px var(--pen-soft)}
+.nav-sec{font:600 13px var(--sans);color:var(--ink-soft);margin:22px 8px 6px}
+aside a{display:flex;gap:10px;align-items:baseline;text-decoration:none;font:400 13.5px/1.45 var(--sans);padding:6px 8px;border-radius:8px;color:var(--ink)}
+aside a:hover{background:var(--pen-soft)}
+aside a.active{background:var(--pen-soft);color:var(--pen)}
+aside a .qn{flex:none;font-weight:600;width:1.6em;color:var(--ink-soft)}
+aside a.active .qn{color:var(--pen)}
+aside a.done .qn::after{content:"✓";font-size:11px;color:#2f8a5b;margin-left:2px}
+aside a .qt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+aside a.extra{color:var(--ink-soft)}
+main{min-width:0;padding:8px 0 120px}
+
+/* ---------- sections & questions ---------- */
+h2.sec{font:600 clamp(22px,2.6vw,28px)/1.2 var(--sans);margin:56px 0 18px;max-width:46rem;color:var(--ink)}
+.sec-note{font:400 15px var(--sans);color:var(--ink-soft);margin:-8px 0 20px}
+.q{position:relative;max-width:46rem;background:var(--sheet);border:1px solid var(--rule);border-radius:4px 14px 14px 4px;
+  padding:clamp(22px,3.2vw,38px) clamp(18px,3.4vw,44px) 22px clamp(30px,4.6vw,64px);margin:0 0 30px}
+.q::before{content:"";position:absolute;top:0;bottom:0;left:clamp(16px,2.6vw,36px);width:1.5px;background:var(--margin)}
+.qhead{display:grid;grid-template-columns:auto 1fr;gap:clamp(12px,2vw,22px);align-items:start;margin-bottom:20px}
+.qnum{font:700 clamp(44px,6vw,64px)/.9 var(--sans);color:var(--pen);letter-spacing:-.03em;margin-top:2px}
+.qmeta{margin:0 0 4px;font:500 14px var(--sans);color:var(--red)}
+.qmeta .new{display:inline-block;margin-left:6px;padding:0 8px;border-radius:99px;background:#2f8a5b;color:#fff;font-size:12px;vertical-align:1px}
+.qmeta .src{color:var(--ink-soft);font-weight:400}
+.q h3{font:600 clamp(19px,2.1vw,22px)/1.4 var(--sans);margin:0;color:var(--ink);text-wrap:pretty}
+.q.extra{background:transparent}
+.q.extra .qnum{color:var(--ink-soft)}
+
+/* collapsible panels */
+details.mm,details.rubric{margin:0 0 18px}
+details>summary{cursor:pointer;list-style:none;font:600 15px var(--sans);display:flex;align-items:center;gap:8px;padding:6px 0}
+details>summary::-webkit-details-marker{display:none}
+details>summary::before{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);transition:transform .2s;margin-right:2px}
+details[open]>summary::before{transform:rotate(45deg) translate(-2px,-2px)}
+
+/* mind map: a drawn tree, not cards */
+.mm>summary{color:var(--pen)}
+.mm-root{margin:10px 0 0;text-align:center}
+.mm-root span{display:inline-block;font:600 16px/1.35 var(--sans);color:#fff;background:var(--pen);padding:9px 20px;border-radius:999px}
+.mm-grid{position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(176px,1fr));gap:22px 20px;margin-top:18px;padding-top:20px}
+.mm-grid::before{content:"";position:absolute;top:0;left:8%;right:8%;height:20px;border:2px solid var(--pen);border-bottom:0;border-radius:14px 14px 0 0;opacity:.35}
+.mm-b{--c:var(--pen);font:400 14px/1.45 var(--sans);border-left:3px solid var(--c);padding:2px 0 2px 12px}
+.mm-b.c1{--c:#b8860b}.mm-b.c2{--c:#2f8a5b}.mm-b.c3{--c:#C8312B}.mm-b.c4{--c:#7b4a9e}.mm-b.c5{--c:#2a7f95}
+[data-theme=dark] .mm-b.c1{--c:#e0b84f}[data-theme=dark] .mm-b.c2{--c:#6fcf9b}[data-theme=dark] .mm-b.c3{--c:#ff8a80}[data-theme=dark] .mm-b.c4{--c:#c79bea}[data-theme=dark] .mm-b.c5{--c:#6cc6dc}
+.mm-h{font-weight:600;color:var(--c);margin-bottom:6px}
+.mm-b ul{margin:0;padding:0;list-style:none}
+.mm-b>ul>li{margin:5px 0;padding-left:12px;position:relative}
+.mm-b>ul>li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:1.5px;background:var(--c)}
+.mm-b li li{font-size:13px;color:var(--ink-soft);padding-left:10px;margin:2px 0}
+
+/* rubric: teacher's red pen */
+.rubric{border-top:1px dashed var(--rule);border-bottom:1px dashed var(--rule);padding:6px 0 10px}
+.rubric>summary{color:var(--red)}
+.rubric ul{margin:6px 0 0;padding-left:20px;font:400 15px/1.6 var(--sans)}
+.rubric li{margin:4px 0}
+.rubric li.l2{margin-left:20px;list-style:circle;color:var(--ink-soft)}
+.score{display:inline-block;font:400 18px/1 var(--hand);color:var(--red);border:1.5px solid var(--red);border-radius:50% 46% 52% 44%;padding:3px 7px 1px;margin:0 3px;transform:rotate(-3deg);white-space:nowrap;vertical-align:1px}
+
+/* answer */
+.ans-label{font:600 15px var(--sans);color:var(--ink-soft);margin:26px 0 4px}
+.ans{max-width:40rem}
+.ans p{margin:.6em 0}
+.ans h4{font:600 1.04em/1.45 var(--sans);margin:1.8em 0 .5em;color:var(--pen)}
+.ans h4 .n{color:var(--pen)}
 .ans strong{font-weight:600}
+.ans p.li{position:relative;padding-left:1.25em;margin:.5em 0}
+.ans p.li::before{content:"–";position:absolute;left:0;color:var(--pen);font-weight:600}
+.ans p.li.l2{margin-left:1.25em;padding-left:1.1em}
+.ans p.li.l2::before{content:"+";color:var(--ink-soft)}
+.ans p.concl{position:relative}
+.ans p.concl::before{content:"⇒";position:absolute;color:var(--red);font-family:var(--sans)}
+.ans p.concl{background-image:linear-gradient(104deg,transparent .4em,color-mix(in srgb,var(--hl) 75%,transparent) .4em,color-mix(in srgb,var(--hl) 60%,transparent) calc(100% - .3em),transparent calc(100% - .3em));background-size:100% 100%;border-radius:4px;padding:.25em .5em .25em 1.9em}
+.ans p.concl::before{left:.5em;top:.25em}
+.ans p.ex{font-style:italic;color:var(--ink-soft);border-left:2px solid var(--pen);padding:.1em 0 .1em 1em;margin:.7em 0 .9em}
+.ans p.ex strong{font-style:normal;color:var(--ink)}
+.ans p.note{font:400 14px/1.6 var(--sans);color:var(--ink-soft);background:var(--paper);border-radius:8px;padding:10px 14px}
 .tbl-wrap{overflow-x:auto;margin:14px 0}
-table{border-collapse:collapse;width:100%;font:400 15px/1.55 "Be Vietnam Pro",sans-serif}
-th,td{border:1px solid var(--line);padding:10px 12px;vertical-align:top;text-align:left}
-th{background:var(--accent-soft);color:var(--accent)}
-.q .top{display:inline-block;margin-top:14px;font:600 12px "Be Vietnam Pro",sans-serif;color:var(--muted);text-decoration:none}
-.q .top:hover{color:var(--accent)}
+table{border-collapse:collapse;width:100%;font:400 15px/1.55 var(--sans)}
+th,td{border:1px solid var(--rule);padding:10px 12px;vertical-align:top;text-align:left}
+th{color:var(--pen);font-weight:600}
+.q .top{display:inline-block;margin-top:18px;font:500 13px var(--sans);color:var(--ink-soft);text-decoration:none}
+.q .top:hover{color:var(--pen)}
 .q.hidden,aside a.hidden{display:none}
-.tag .new,.tag .src{display:inline-block;margin-left:8px;padding:1px 8px;border-radius:99px;font-size:11px;letter-spacing:.04em}
-.tag .new{background:var(--green);color:#fff}
-.tag .src{border:1px solid var(--line);color:var(--muted)}
-.ans p.note{font:400 14px/1.6 "Be Vietnam Pro",sans-serif;color:var(--muted);border:1px dashed var(--line);border-radius:10px;padding:10px 14px}
-.q.extra{opacity:.82}
-.q.extra .tag{color:var(--muted)}
-aside a.extra{opacity:.7}
-mark{background:#ffe27a;color:inherit;border-radius:3px;padding:0 1px}
-[data-theme=dark] mark{background:#7a5f10}
-.nores{display:none;max-width:760px;margin:40px auto;text-align:center;color:var(--muted)}
-@media (max-width:900px){
+mark{background:var(--hl);color:inherit;border-radius:2px;padding:0 1px}
+.nores{display:none;max-width:46rem;margin:40px 0;color:var(--ink-soft);font-family:var(--sans)}
+footer{max-width:46rem;font:400 13px/1.6 var(--sans);color:var(--ink-soft);padding:10px 0 60px}
+
+@media (max-width:920px){
   #menuBtn{display:inline-block}
+  .board-in{grid-template-columns:1fr}
   .layout{grid-template-columns:1fr}
-  aside{position:fixed;left:0;top:53px;width:min(340px,88vw);background:var(--bg);z-index:30;transform:translateX(-100%);transition:transform .25s;box-shadow:10px 0 30px rgba(0,0,0,.15)}
+  aside{position:fixed;left:0;top:55px;width:min(330px,88vw);height:calc(100vh - 55px);background:var(--paper);z-index:45;padding:18px 14px 40px;
+    transform:translateX(-102%);transition:transform .25s;border-right:1px solid var(--rule)}
   body.nav-open aside{transform:none}
-  main{padding:18px 14px 100px}
-  .q{padding:22px 18px 16px;border-radius:12px}
-  :root{--fs:17px}
+  :root{--fs:17.5px}
+}
+@media (max-width:560px){
+  .q{border-radius:4px 10px 10px 4px}
+  .qhead{grid-template-columns:1fr}
+  .qnum{font-size:40px}
+  .mm-grid::before{display:none}
 }
 @media print{
-  .topbar,aside,#progress,.q .top{display:none}
-  .layout{display:block} main{padding:0}
-  .q{box-shadow:none;break-inside:auto;border:none;padding:0}
-  .rubric{break-inside:avoid}
+  .bar,aside,#progress,.q .top,.board{display:none}
+  .layout{display:block} .q{border:none;padding:0 0 0 0} .q::before{display:none}
+  details{display:block} details>summary::before{display:none}
 }
 </style>
 </head>
 <body>
 <div id="progress"></div>
-<div class="topbar ui" id="top">
-  <button id="menuBtn" aria-label="Mục lục">☰ Mục lục</button>
-  <div class="brand">Đề cương <b>Triết học</b></div>
+<div class="bar" id="top">
+  <button id="menuBtn" aria-label="Mở mục lục">Mục lục</button>
+  <a class="brand" href="#top">Ôn thi Triết học</a>
   <div class="sp"></div>
-  <button id="fsDown" title="Chữ nhỏ hơn">A−</button>
-  <button id="fsUp" title="Chữ to hơn">A+</button>
-  <button id="themeBtn" title="Đổi giao diện sáng/tối">◐</button>
+  <button id="fsDown" aria-label="Chữ nhỏ hơn">A−</button>
+  <button id="fsUp" aria-label="Chữ to hơn">A+</button>
+  <button id="themeBtn" aria-label="Đổi nền sáng hoặc tối">Nền tối</button>
 </div>
+
+<header class="board">
+  <div class="board-in">
+    <div>
+      <h1 class="chalk-line">Triết học<br>Mác – Lênin</h1>
+      <p class="lead">Đề kỳ này gồm 6 câu 6 điểm và 2 câu 4 điểm, theo slide trên lớp. Mỗi câu có sơ đồ tư duy để nắm khung, dàn ý chấm điểm, rồi mới tới bài làm chi tiết.</p>
+      <div class="tally"><span class="marks" id="marks"></span><span id="tallyText">Chưa đọc câu nào</span></div>
+    </div>
+    <ol id="boardList">
+{{HERO}}
+    </ol>
+  </div>
+</header>
+
 <div class="layout">
-<aside class="ui">
-  <input class="search" id="search" type="search" placeholder="Tìm câu hỏi, từ khoá…">
+<aside>
+  <input class="search" id="search" type="search" placeholder="Tìm từ khoá, gõ không dấu cũng được" aria-label="Tìm trong đề cương">
   <nav>
 {{NAV}}
   </nav>
 </aside>
 <main>
-  <section class="hero">
-    <div class="kicker ui">Đề kỳ này</div>
-    <h1>Đề cương ôn tập Triết học Mác – Lênin</h1>
-    <p class="ui">Các câu được sắp theo đúng slide trên lớp kỳ này (6 câu 6 điểm, 2 câu 4 điểm), dàn ý và điểm theo slide. Câu gắn nhãn <b>Bổ sung</b> không có trong file đề cương, bài làm được soạn thêm. Các câu còn lại của đề cương nằm ở cuối trang. Bấm một câu ở mục lục để nhảy tới; câu đã đọc tới cuối sẽ được đánh dấu xanh.</p>
-    <div class="legend ui"><span>⇒ Kết luận</span><span style="border-color:var(--green)">Ví dụ</span><span><span class="score" style="margin:0">1đ</span> Điểm từng ý</span><span><span class="new" style="background:var(--green);color:#fff;border-radius:99px;padding:0 8px;font-size:11px">Bổ sung</span> Bài làm soạn thêm</span></div>
-  </section>
 {{MAIN}}
-  <p class="nores ui" id="nores">Không tìm thấy câu nào khớp.</p>
+  <p class="nores" id="nores">Không có câu nào chứa từ này. Thử từ khác, hoặc xoá ô tìm kiếm để hiện lại tất cả.</p>
+  <footer>Câu ghi "bổ sung" không có trong file đề cương gốc, bài làm được soạn thêm theo dàn ý trên slide. Nên đối chiếu với bài giảng trước khi học thuộc.</footer>
 </main>
 </div>
 <script>
 (function(){
-  const root=document.documentElement, LS=localStorage;
-  if(LS.theme) root.dataset.theme=LS.theme;
+  const root=document.documentElement;
+  let LS; try{LS=window.localStorage;LS.getItem('x');}catch(e){LS={getItem(){return null},setItem(){},removeItem(){}};}
+  if(LS.getItem('theme')) root.dataset.theme=LS.getItem('theme');
   else if(matchMedia('(prefers-color-scheme: dark)').matches) root.dataset.theme='dark';
-  let fs=+LS.fs||0; const applyFs=()=>{ if(fs) root.style.setProperty('--fs',fs+'px'); };
-  applyFs();
-  themeBtn.onclick=()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';LS.theme=root.dataset.theme;};
+  const syncTheme=()=>themeBtn.textContent=root.dataset.theme==='dark'?'Nền sáng':'Nền tối';
+  syncTheme();
+  themeBtn.onclick=()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';LS.setItem('theme',root.dataset.theme);syncTheme();};
+  let fs=+LS.getItem('fs')||0; const applyFs=()=>{ if(fs) root.style.setProperty('--fs',fs+'px'); }; applyFs();
   const cur=()=>parseFloat(getComputedStyle(root).getPropertyValue('--fs'));
-  fsUp.onclick=()=>{fs=Math.min(26,cur()+1);LS.fs=fs;applyFs();};
-  fsDown.onclick=()=>{fs=Math.max(14,cur()-1);LS.fs=fs;applyFs();};
+  fsUp.onclick=()=>{fs=Math.min(26,cur()+1);LS.setItem('fs',fs);applyFs();};
+  fsDown.onclick=()=>{fs=Math.max(14,cur()-1);LS.setItem('fs',fs);applyFs();};
   menuBtn.onclick=()=>document.body.classList.toggle('nav-open');
+  // chalk lines write in, one after another (once)
+  [...document.querySelectorAll('#boardList li')].forEach((li,i)=>{li.classList.add('chalk-line');li.style.animationDelay=(0.15+i*0.07)+'s';});
   const links=[...document.querySelectorAll('aside a[data-q]')];
+  const boardLinks=[...document.querySelectorAll('#boardList a[data-q]')];
   links.forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('nav-open')));
   const qs=[...document.querySelectorAll('article.q')];
-  const done=new Set(JSON.parse(LS.done||'[]'));
-  const mark=()=>links.forEach(a=>a.classList.toggle('done',done.has(a.dataset.q)));
+  const done=new Set(JSON.parse(LS.getItem('done2')||'[]'));
+  function mark(){
+    links.forEach(a=>a.classList.toggle('done',done.has(a.dataset.q)));
+    boardLinks.forEach(a=>a.classList.toggle('done',done.has(a.dataset.q)));
+    const n=boardLinks.filter(a=>done.has(a.dataset.q)).length, t=boardLinks.length;
+    marks.innerHTML=boardLinks.map(a=>`<i class="${done.has(a.dataset.q)?'on':''}"></i>`).join('');
+    tallyText.textContent=n===0?'Chưa đọc câu nào':n===t?`Đã đọc hết ${t} câu`:`Đã đọc ${n}/${t} câu`;
+  }
   mark();
-  // progress + active + done
   function onScroll(){
     const h=document.documentElement; progress.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
     let act=null;
     for(const q of qs){ if(q.classList.contains('hidden')) continue; const r=q.getBoundingClientRect();
       if(r.top<innerHeight*0.35) act=q.id;
-      if(r.bottom<innerHeight && r.bottom>0 && !done.has(q.id)){done.add(q.id);LS.done=JSON.stringify([...done]);mark();}
+      if(r.bottom<innerHeight && r.bottom>0 && r.height>200 && !done.has(q.id)){done.add(q.id);LS.setItem('done2',JSON.stringify([...done]));mark();}
     }
     links.forEach(a=>a.classList.toggle('active',a.dataset.q===act));
   }
-  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  addEventListener('scroll',onScroll,{passive:true});
   // search
   const orig=new Map(qs.map(q=>[q,q.innerHTML]));
   const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase();
-  let t;
-  search.addEventListener('input',()=>{clearTimeout(t);t=setTimeout(run,180);});
+  let t; search.addEventListener('input',()=>{clearTimeout(t);t=setTimeout(run,180);});
   function run(){
     const v=norm(search.value.trim()); let n=0;
     qs.forEach((q,i)=>{
       q.innerHTML=orig.get(q);
       const hit=!v||norm(q.textContent).includes(v);
       q.classList.toggle('hidden',!hit); links[i]&&links[i].classList.toggle('hidden',!hit);
-      if(hit) n++;
-      if(hit&&v) highlight(q,v);
+      if(hit){n++; if(v){q.querySelectorAll('details').forEach(d=>d.open=true); highlight(q,v);}}
     });
     nores.style.display=n?'none':'block';
   }

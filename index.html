@@ -3,147 +3,226 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Đề cương ôn tập Triết học Mác – Lênin</title>
+<title>Ôn thi Triết học Mác – Lênin</title>
+<meta name="description" content="Đề cương ôn tập Triết học Mác – Lênin: 8 câu kỳ này, dàn ý chấm điểm, sơ đồ tư duy và bài làm.">
+<meta name="theme-color" content="#24392F">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Patrick+Hand&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#f7f4ee; --paper:#fffdf9; --ink:#24211c; --muted:#6f685c; --line:#e6dfd2;
-  --accent:#a3341f; --accent-soft:#f6e7e2; --gold:#b7862b; --gold-soft:#f8efdc;
-  --green:#2f6b4f; --green-soft:#e5f0ea; --fs:18px;
+  --board:#24392F; --board-2:#2c4538; --chalk:#EEF0E8; --chalk-dim:#b9c4b8; --chalk-yellow:#F3DD7A;
+  --paper:#F8F9F6; --sheet:#FFFFFF; --ink:#1E2A3A; --ink-soft:#56627a; --rule:#dfe3dc;
+  --pen:#2C4FA3; --pen-soft:#e7ecf8; --red:#C8312B; --red-soft:#fbe9e7; --hl:#F6E27A;
+  --margin:#e9a8a3; --fs:18.5px;
+  --sans:"Lexend",system-ui,sans-serif; --serif:"Newsreader",Georgia,serif; --hand:"Patrick Hand","Comic Sans MS",cursive;
 }
 [data-theme=dark]{
-  --bg:#17161a; --paper:#1f1e23; --ink:#e9e5dc; --muted:#a29b8e; --line:#34323a;
-  --accent:#e5805f; --accent-soft:#3a2622; --gold:#d9ad5a; --gold-soft:#3a3124;
-  --green:#7cc3a0; --green-soft:#1f3329;
+  --paper:#141c18; --sheet:#1a241f; --ink:#e4e8e1; --ink-soft:#a3aea4; --rule:#2c3a33;
+  --pen:#8fb0ff; --pen-soft:#1f2b40; --red:#ff7f73; --red-soft:#3a2321; --hl:#6b5a14; --margin:#5a3330;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--fs)/1.75 "Literata",Georgia,serif;-webkit-font-smoothing:antialiased}
-.ui{font-family:"Be Vietnam Pro",system-ui,sans-serif}
-#progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:0;z-index:50}
-.topbar{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:12px;padding:10px 20px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.topbar .brand{font-weight:700;font-size:15px;letter-spacing:.02em;white-space:nowrap}
-.topbar .brand b{color:var(--accent)}
-.topbar .sp{flex:1}
-.topbar button{font:600 13px "Be Vietnam Pro",sans-serif;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 10px;cursor:pointer}
-.topbar button:hover{border-color:var(--accent)}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 var(--fs)/1.72 var(--serif);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pen);outline-offset:2px;border-radius:4px}
+#progress{position:fixed;top:0;left:0;height:3px;background:var(--chalk-yellow);width:0;z-index:60}
+
+/* ---------- top bar ---------- */
+.bar{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:8px;padding:10px clamp(12px,3vw,28px);
+  background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule);font-family:var(--sans)}
+.bar .brand{font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap}
+.bar .sp{flex:1}
+.bar button{font:500 13px var(--sans);color:var(--ink);background:transparent;border:1px solid var(--rule);border-radius:8px;padding:6px 10px;cursor:pointer;min-height:34px}
+.bar button:hover{border-color:var(--pen);color:var(--pen)}
 #menuBtn{display:none}
-.layout{display:grid;grid-template-columns:320px minmax(0,1fr);max-width:1240px;margin:0 auto}
-aside{position:sticky;top:53px;height:calc(100vh - 53px);overflow:auto;padding:20px 16px 40px;border-right:1px solid var(--line)}
-.search{width:100%;font:400 14px "Be Vietnam Pro",sans-serif;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);outline:none}
-.search:focus{border-color:var(--accent)}
-.nav-sec{font:700 11px "Be Vietnam Pro",sans-serif;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:22px 8px 8px}
-aside a{display:flex;gap:10px;align-items:flex-start;text-decoration:none;color:var(--ink);font:400 13.5px/1.45 "Be Vietnam Pro",sans-serif;padding:7px 8px;border-radius:8px}
-aside a:hover{background:var(--paper)}
-aside a.active{background:var(--accent-soft);color:var(--accent)}
-aside a.done .qn{background:var(--green);color:#fff;border-color:var(--green)}
-.qn{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:12px;border:1px solid var(--line);background:var(--paper)}
-.qt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-main{padding:28px 40px 120px;min-width:0}
-.hero{max-width:760px;margin:10px auto 30px}
-.hero .kicker{font:700 12px "Be Vietnam Pro",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
-.hero h1{font:700 clamp(28px,4vw,42px)/1.2 "Be Vietnam Pro",sans-serif;margin:8px 0 12px}
-.hero p{color:var(--muted);margin:0;font-size:16px}
-.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;font:400 13px "Be Vietnam Pro",sans-serif}
-.legend span{padding:3px 10px;border-radius:99px;border:1px solid var(--line);background:var(--paper)}
-h2.sec{max-width:760px;margin:50px auto 18px;font:700 13px "Be Vietnam Pro",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:12px}
-h2.sec::after{content:"";flex:1;height:1px;background:var(--line)}
-.q{max-width:760px;margin:0 auto 34px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:30px 36px 22px;box-shadow:0 1px 0 rgba(0,0,0,.02),0 10px 30px -20px rgba(60,40,20,.25)}
-.q header .tag{font:700 12px "Be Vietnam Pro",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
-.q h3{font:600 1.22em/1.4 "Be Vietnam Pro",sans-serif;margin:6px 0 18px}
-.rubric{background:var(--gold-soft);border:1px solid color-mix(in srgb,var(--gold) 35%,transparent);border-radius:12px;padding:12px 18px;margin:0 0 22px;font:400 15px/1.6 "Be Vietnam Pro",sans-serif}
-.rubric summary{cursor:pointer;font-weight:700;color:var(--gold);font-size:13px;letter-spacing:.06em;text-transform:uppercase}
-.rubric ul{margin:10px 0 2px;padding-left:20px}
-.rubric li{margin:3px 0}
-.rubric li.l2{margin-left:18px;list-style:circle;color:var(--muted)}
-.mm{margin:0 0 20px;border:1px solid var(--line);border-radius:12px;padding:12px 16px 16px;background:var(--bg)}
-.mm summary{cursor:pointer;font:700 13px "Be Vietnam Pro",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
-.mm-root{text-align:center;margin:14px 0 0;position:relative}
-.mm-root span{display:inline-block;font:700 15px/1.35 "Be Vietnam Pro",sans-serif;background:var(--accent);color:#fff;padding:8px 18px;border-radius:99px;position:relative;z-index:1}
-.mm-root::after{content:"";display:block;width:2px;height:14px;background:var(--accent);margin:0 auto;opacity:.5}
-.mm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;border-top:2px solid color-mix(in srgb,var(--accent) 50%,transparent);padding-top:14px}
-.mm-b{--c:#a3341f;background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:10px;padding:10px 12px;font:400 13.5px/1.45 "Be Vietnam Pro",sans-serif}
-.mm-b.c1{--c:#b7862b}.mm-b.c2{--c:#2f6b4f}.mm-b.c3{--c:#3b5d9c}.mm-b.c4{--c:#7b4a9e}.mm-b.c5{--c:#5f7d8a}
-.mm-h{font-weight:700;color:var(--c);margin-bottom:6px}
-[data-theme=dark] .mm-h{filter:brightness(1.6)}
-.mm-b ul{margin:0;padding-left:16px}
-.mm-b li{margin:3px 0}
-.mm-b li li{color:var(--muted);font-size:12.5px;list-style:circle}
-.score{display:inline-block;font:700 12px "Be Vietnam Pro",sans-serif;color:var(--gold);background:var(--paper);border:1px solid color-mix(in srgb,var(--gold) 45%,transparent);border-radius:99px;padding:0 8px;margin:0 3px;vertical-align:1px;white-space:nowrap}
-.ans-label{font:700 12px "Be Vietnam Pro",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:10px;margin:4px 0 6px}
-.ans-label::after{content:"";flex:1;height:1px;background:var(--line)}
-.ans p{margin:.55em 0}
-.ans h4{font:600 1.02em/1.5 "Be Vietnam Pro",sans-serif;margin:1.5em 0 .4em;color:var(--ink);padding-left:12px;border-left:3px solid var(--accent)}
-.ans h4 .n{color:var(--accent)}
-.ans p.li{position:relative;padding-left:22px;margin:.45em 0}
-.ans p.li::before{content:"";position:absolute;left:6px;top:.72em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
-.ans p.li.l2{margin-left:22px}
-.ans p.li.l2::before{background:transparent;border:1.5px solid var(--accent);width:5px;height:5px}
-.ans p.concl{background:var(--accent-soft);border-radius:10px;padding:10px 14px 10px 40px;position:relative}
-.ans p.concl::before{content:"⇒";position:absolute;left:14px;top:9px;color:var(--accent);font-weight:700}
-.ans p.ex{background:var(--green-soft);border-radius:10px;padding:10px 14px;border-left:3px solid var(--green)}
+
+/* ---------- chalkboard hero ---------- */
+.board{position:relative;background:var(--board);color:var(--chalk);overflow:hidden;
+  background-image:radial-gradient(ellipse at 20% 0%,rgba(255,255,255,.07),transparent 55%),radial-gradient(ellipse at 90% 100%,rgba(0,0,0,.25),transparent 60%);
+  border-bottom:14px solid #6b4a2f; box-shadow:inset 0 -2px 0 #8a6340}
+.board::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.18;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")}
+.board-in{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:clamp(28px,5vw,56px) clamp(18px,4vw,40px) clamp(26px,4vw,44px);
+  display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+.board h1{font:400 clamp(38px,6.2vw,68px)/1.02 var(--hand);margin:0 0 14px;letter-spacing:.005em;text-shadow:0 0 1px rgba(255,255,255,.5)}
+.board .lead{font:400 16px/1.6 var(--sans);color:var(--chalk-dim);max-width:34em;margin:0 0 22px}
+.tally{display:flex;align-items:center;gap:14px;font:400 22px var(--hand)}
+.tally .marks{display:flex;gap:6px}
+.tally .marks i{width:16px;height:16px;border:2px solid var(--chalk-dim);border-radius:50%;opacity:.55}
+.tally .marks i.on{background:var(--chalk-yellow);border-color:var(--chalk-yellow);opacity:1}
+.board ol{list-style:none;margin:0;padding:0;font:400 clamp(19px,2.1vw,23px)/1.3 var(--hand)}
+.board li.board-sec{color:var(--chalk-yellow);margin:16px 0 4px;font-size:.92em}
+.board li.board-sec:first-child{margin-top:0}
+.board li a{display:block;text-decoration:none;padding:5px 8px;margin:0 -8px;border-radius:6px;color:var(--chalk)}
+.board li a:hover{background:rgba(255,255,255,.07)}
+.board li a .bn{display:inline-block;min-width:1.3em;color:var(--chalk-dim)}
+.board li a.done{color:var(--chalk-dim)}
+.board li a.done::after{content:" ✓";color:var(--chalk-yellow)}
+.chalk-line{animation:write .5s ease-out both}
+@keyframes write{from{opacity:0;clip-path:inset(0 100% 0 0)}to{opacity:1;clip-path:inset(0 0 0 0)}}
+
+/* ---------- layout ---------- */
+.layout{display:grid;grid-template-columns:272px minmax(0,1fr);max-width:1180px;margin:0 auto;gap:clamp(16px,3vw,44px);padding:0 clamp(12px,3vw,28px)}
+aside{position:sticky;top:56px;height:calc(100vh - 56px);overflow:auto;padding:26px 4px 40px;font-family:var(--sans)}
+.search{width:100%;font:400 14px var(--sans);padding:10px 12px;border-radius:10px;border:1px solid var(--rule);background:var(--sheet);color:var(--ink)}
+.search:focus{outline:none;border-color:var(--pen);box-shadow:0 0 0 3px var(--pen-soft)}
+.nav-sec{font:600 13px var(--sans);color:var(--ink-soft);margin:22px 8px 6px}
+aside a{display:flex;gap:10px;align-items:baseline;text-decoration:none;font:400 13.5px/1.45 var(--sans);padding:6px 8px;border-radius:8px;color:var(--ink)}
+aside a:hover{background:var(--pen-soft)}
+aside a.active{background:var(--pen-soft);color:var(--pen)}
+aside a .qn{flex:none;font-weight:600;width:1.6em;color:var(--ink-soft)}
+aside a.active .qn{color:var(--pen)}
+aside a.done .qn::after{content:"✓";font-size:11px;color:#2f8a5b;margin-left:2px}
+aside a .qt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+aside a.extra{color:var(--ink-soft)}
+main{min-width:0;padding:8px 0 120px}
+
+/* ---------- sections & questions ---------- */
+h2.sec{font:600 clamp(22px,2.6vw,28px)/1.2 var(--sans);margin:56px 0 18px;max-width:46rem;color:var(--ink)}
+.sec-note{font:400 15px var(--sans);color:var(--ink-soft);margin:-8px 0 20px}
+.q{position:relative;max-width:46rem;background:var(--sheet);border:1px solid var(--rule);border-radius:4px 14px 14px 4px;
+  padding:clamp(22px,3.2vw,38px) clamp(18px,3.4vw,44px) 22px clamp(30px,4.6vw,64px);margin:0 0 30px}
+.q::before{content:"";position:absolute;top:0;bottom:0;left:clamp(16px,2.6vw,36px);width:1.5px;background:var(--margin)}
+.qhead{display:grid;grid-template-columns:auto 1fr;gap:clamp(12px,2vw,22px);align-items:start;margin-bottom:20px}
+.qnum{font:700 clamp(44px,6vw,64px)/.9 var(--sans);color:var(--pen);letter-spacing:-.03em;margin-top:2px}
+.qmeta{margin:0 0 4px;font:500 14px var(--sans);color:var(--red)}
+.qmeta .new{display:inline-block;margin-left:6px;padding:0 8px;border-radius:99px;background:#2f8a5b;color:#fff;font-size:12px;vertical-align:1px}
+.qmeta .src{color:var(--ink-soft);font-weight:400}
+.q h3{font:600 clamp(19px,2.1vw,22px)/1.4 var(--sans);margin:0;color:var(--ink);text-wrap:pretty}
+.q.extra{background:transparent}
+.q.extra .qnum{color:var(--ink-soft)}
+
+/* collapsible panels */
+details.mm,details.rubric{margin:0 0 18px}
+details>summary{cursor:pointer;list-style:none;font:600 15px var(--sans);display:flex;align-items:center;gap:8px;padding:6px 0}
+details>summary::-webkit-details-marker{display:none}
+details>summary::before{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);transition:transform .2s;margin-right:2px}
+details[open]>summary::before{transform:rotate(45deg) translate(-2px,-2px)}
+
+/* mind map: a drawn tree, not cards */
+.mm>summary{color:var(--pen)}
+.mm-root{margin:10px 0 0;text-align:center}
+.mm-root span{display:inline-block;font:600 16px/1.35 var(--sans);color:#fff;background:var(--pen);padding:9px 20px;border-radius:999px}
+.mm-grid{position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(176px,1fr));gap:22px 20px;margin-top:18px;padding-top:20px}
+.mm-grid::before{content:"";position:absolute;top:0;left:8%;right:8%;height:20px;border:2px solid var(--pen);border-bottom:0;border-radius:14px 14px 0 0;opacity:.35}
+.mm-b{--c:var(--pen);font:400 14px/1.45 var(--sans);border-left:3px solid var(--c);padding:2px 0 2px 12px}
+.mm-b.c1{--c:#b8860b}.mm-b.c2{--c:#2f8a5b}.mm-b.c3{--c:#C8312B}.mm-b.c4{--c:#7b4a9e}.mm-b.c5{--c:#2a7f95}
+[data-theme=dark] .mm-b.c1{--c:#e0b84f}[data-theme=dark] .mm-b.c2{--c:#6fcf9b}[data-theme=dark] .mm-b.c3{--c:#ff8a80}[data-theme=dark] .mm-b.c4{--c:#c79bea}[data-theme=dark] .mm-b.c5{--c:#6cc6dc}
+.mm-h{font-weight:600;color:var(--c);margin-bottom:6px}
+.mm-b ul{margin:0;padding:0;list-style:none}
+.mm-b>ul>li{margin:5px 0;padding-left:12px;position:relative}
+.mm-b>ul>li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:1.5px;background:var(--c)}
+.mm-b li li{font-size:13px;color:var(--ink-soft);padding-left:10px;margin:2px 0}
+
+/* rubric: teacher's red pen */
+.rubric{border-top:1px dashed var(--rule);border-bottom:1px dashed var(--rule);padding:6px 0 10px}
+.rubric>summary{color:var(--red)}
+.rubric ul{margin:6px 0 0;padding-left:20px;font:400 15px/1.6 var(--sans)}
+.rubric li{margin:4px 0}
+.rubric li.l2{margin-left:20px;list-style:circle;color:var(--ink-soft)}
+.score{display:inline-block;font:400 18px/1 var(--hand);color:var(--red);border:1.5px solid var(--red);border-radius:50% 46% 52% 44%;padding:3px 7px 1px;margin:0 3px;transform:rotate(-3deg);white-space:nowrap;vertical-align:1px}
+
+/* answer */
+.ans-label{font:600 15px var(--sans);color:var(--ink-soft);margin:26px 0 4px}
+.ans{max-width:40rem}
+.ans p{margin:.6em 0}
+.ans h4{font:600 1.04em/1.45 var(--sans);margin:1.8em 0 .5em;color:var(--pen)}
+.ans h4 .n{color:var(--pen)}
 .ans strong{font-weight:600}
+.ans p.li{position:relative;padding-left:1.25em;margin:.5em 0}
+.ans p.li::before{content:"–";position:absolute;left:0;color:var(--pen);font-weight:600}
+.ans p.li.l2{margin-left:1.25em;padding-left:1.1em}
+.ans p.li.l2::before{content:"+";color:var(--ink-soft)}
+.ans p.concl{position:relative}
+.ans p.concl::before{content:"⇒";position:absolute;color:var(--red);font-family:var(--sans)}
+.ans p.concl{background-image:linear-gradient(104deg,transparent .4em,color-mix(in srgb,var(--hl) 75%,transparent) .4em,color-mix(in srgb,var(--hl) 60%,transparent) calc(100% - .3em),transparent calc(100% - .3em));background-size:100% 100%;border-radius:4px;padding:.25em .5em .25em 1.9em}
+.ans p.concl::before{left:.5em;top:.25em}
+.ans p.ex{font-style:italic;color:var(--ink-soft);border-left:2px solid var(--pen);padding:.1em 0 .1em 1em;margin:.7em 0 .9em}
+.ans p.ex strong{font-style:normal;color:var(--ink)}
+.ans p.note{font:400 14px/1.6 var(--sans);color:var(--ink-soft);background:var(--paper);border-radius:8px;padding:10px 14px}
 .tbl-wrap{overflow-x:auto;margin:14px 0}
-table{border-collapse:collapse;width:100%;font:400 15px/1.55 "Be Vietnam Pro",sans-serif}
-th,td{border:1px solid var(--line);padding:10px 12px;vertical-align:top;text-align:left}
-th{background:var(--accent-soft);color:var(--accent)}
-.q .top{display:inline-block;margin-top:14px;font:600 12px "Be Vietnam Pro",sans-serif;color:var(--muted);text-decoration:none}
-.q .top:hover{color:var(--accent)}
+table{border-collapse:collapse;width:100%;font:400 15px/1.55 var(--sans)}
+th,td{border:1px solid var(--rule);padding:10px 12px;vertical-align:top;text-align:left}
+th{color:var(--pen);font-weight:600}
+.q .top{display:inline-block;margin-top:18px;font:500 13px var(--sans);color:var(--ink-soft);text-decoration:none}
+.q .top:hover{color:var(--pen)}
 .q.hidden,aside a.hidden{display:none}
-.tag .new,.tag .src{display:inline-block;margin-left:8px;padding:1px 8px;border-radius:99px;font-size:11px;letter-spacing:.04em}
-.tag .new{background:var(--green);color:#fff}
-.tag .src{border:1px solid var(--line);color:var(--muted)}
-.ans p.note{font:400 14px/1.6 "Be Vietnam Pro",sans-serif;color:var(--muted);border:1px dashed var(--line);border-radius:10px;padding:10px 14px}
-.q.extra{opacity:.82}
-.q.extra .tag{color:var(--muted)}
-aside a.extra{opacity:.7}
-mark{background:#ffe27a;color:inherit;border-radius:3px;padding:0 1px}
-[data-theme=dark] mark{background:#7a5f10}
-.nores{display:none;max-width:760px;margin:40px auto;text-align:center;color:var(--muted)}
-@media (max-width:900px){
+mark{background:var(--hl);color:inherit;border-radius:2px;padding:0 1px}
+.nores{display:none;max-width:46rem;margin:40px 0;color:var(--ink-soft);font-family:var(--sans)}
+footer{max-width:46rem;font:400 13px/1.6 var(--sans);color:var(--ink-soft);padding:10px 0 60px}
+
+@media (max-width:920px){
   #menuBtn{display:inline-block}
+  .board-in{grid-template-columns:1fr}
   .layout{grid-template-columns:1fr}
-  aside{position:fixed;left:0;top:53px;width:min(340px,88vw);background:var(--bg);z-index:30;transform:translateX(-100%);transition:transform .25s;box-shadow:10px 0 30px rgba(0,0,0,.15)}
+  aside{position:fixed;left:0;top:55px;width:min(330px,88vw);height:calc(100vh - 55px);background:var(--paper);z-index:45;padding:18px 14px 40px;
+    transform:translateX(-102%);transition:transform .25s;border-right:1px solid var(--rule)}
   body.nav-open aside{transform:none}
-  main{padding:18px 14px 100px}
-  .q{padding:22px 18px 16px;border-radius:12px}
-  :root{--fs:17px}
+  :root{--fs:17.5px}
+}
+@media (max-width:560px){
+  .q{border-radius:4px 10px 10px 4px}
+  .qhead{grid-template-columns:1fr}
+  .qnum{font-size:40px}
+  .mm-grid::before{display:none}
 }
 @media print{
-  .topbar,aside,#progress,.q .top{display:none}
-  .layout{display:block} main{padding:0}
-  .q{box-shadow:none;break-inside:auto;border:none;padding:0}
-  .rubric{break-inside:avoid}
+  .bar,aside,#progress,.q .top,.board{display:none}
+  .layout{display:block} .q{border:none;padding:0 0 0 0} .q::before{display:none}
+  details{display:block} details>summary::before{display:none}
 }
 </style>
 </head>
 <body>
 <div id="progress"></div>
-<div class="topbar ui" id="top">
-  <button id="menuBtn" aria-label="Mục lục">☰ Mục lục</button>
-  <div class="brand">Đề cương <b>Triết học</b></div>
+<div class="bar" id="top">
+  <button id="menuBtn" aria-label="Mở mục lục">Mục lục</button>
+  <a class="brand" href="#top">Ôn thi Triết học</a>
   <div class="sp"></div>
-  <button id="fsDown" title="Chữ nhỏ hơn">A−</button>
-  <button id="fsUp" title="Chữ to hơn">A+</button>
-  <button id="themeBtn" title="Đổi giao diện sáng/tối">◐</button>
+  <button id="fsDown" aria-label="Chữ nhỏ hơn">A−</button>
+  <button id="fsUp" aria-label="Chữ to hơn">A+</button>
+  <button id="themeBtn" aria-label="Đổi nền sáng hoặc tối">Nền tối</button>
 </div>
+
+<header class="board">
+  <div class="board-in">
+    <div>
+      <h1 class="chalk-line">Triết học<br>Mác – Lênin</h1>
+      <p class="lead">Đề kỳ này gồm 6 câu 6 điểm và 2 câu 4 điểm, theo slide trên lớp. Mỗi câu có sơ đồ tư duy để nắm khung, dàn ý chấm điểm, rồi mới tới bài làm chi tiết.</p>
+      <div class="tally"><span class="marks" id="marks"></span><span id="tallyText">Chưa đọc câu nào</span></div>
+    </div>
+    <ol id="boardList">
+<li class="board-sec">Câu 6 điểm</li>
+<li><a href="#k6-c1" data-q="k6-c1"><span class="bn">1.</span> Vấn đề cơ bản của triết học</a></li>
+<li><a href="#k6-c2" data-q="k6-c2"><span class="bn">2.</span> Định nghĩa vật chất của Lênin</a></li>
+<li><a href="#k6-c3" data-q="k6-c3"><span class="bn">3.</span> Nguồn gốc và bản chất của ý thức</a></li>
+<li><a href="#k6-c4" data-q="k6-c4"><span class="bn">4.</span> Nguyên tắc toàn diện</a></li>
+<li><a href="#k6-c5" data-q="k6-c5"><span class="bn">5.</span> Quy luật lượng – chất</a></li>
+<li><a href="#k6-c6" data-q="k6-c6"><span class="bn">6.</span> Từ trực quan sinh động đến thực tiễn</a></li>
+<li class="board-sec">Câu 4 điểm</li>
+<li><a href="#k4-c1" data-q="k4-c1"><span class="bn">1.</span> Vì sao vật chất – ý thức là vấn đề cơ bản</a></li>
+<li><a href="#k4-c2" data-q="k4-c2"><span class="bn">2.</span> Nhận thức cảm tính và lý tính</a></li>
+    </ol>
+  </div>
+</header>
+
 <div class="layout">
-<aside class="ui">
-  <input class="search" id="search" type="search" placeholder="Tìm câu hỏi, từ khoá…">
+<aside>
+  <input class="search" id="search" type="search" placeholder="Tìm từ khoá, gõ không dấu cũng được" aria-label="Tìm trong đề cương">
   <nav>
-<div class="nav-sec">Kỳ này · Câu 6 điểm</div>
+<div class="nav-sec">Câu 6 điểm</div>
 <a href="#k6-c1" data-q="k6-c1" class=""><span class="qn">1</span><span class="qt">Vấn đề cơ bản của triết học là gì? Phân tích nội dung vấn đề cơ bản của triết học?</span></a>
 <a href="#k6-c2" data-q="k6-c2" class=""><span class="qn">2</span><span class="qt">Phân tích định nghĩa vật chất của Lênin và rút ra ý nghĩa khoa học của định nghĩa?</span></a>
 <a href="#k6-c3" data-q="k6-c3" class=""><span class="qn">3</span><span class="qt">Phân tích quan điểm của chủ nghĩa duy vật biện chứng về nguồn gốc và bản chất của ý thức?</span></a>
 <a href="#k6-c4" data-q="k6-c4" class=""><span class="qn">4</span><span class="qt">Phân tích cơ sở lý luận của Nguyên tắc Mối liên hệ phổ biến (Nguyên tắc toàn diện)? ĐCSVN đã vận dụng nguyên tắc này như thế nào trong thời kỳ đổi mới?</span></a>
 <a href="#k6-c5" data-q="k6-c5" class=""><span class="qn">5</span><span class="qt">Phân tích nội dung quy luật từ những sự thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại? Ý nghĩa phương pháp luận của việc nghiên cứu quy luật này?</span></a>
 <a href="#k6-c6" data-q="k6-c6" class=""><span class="qn">6</span><span class="qt">Lênin viết: &quot;Từ trực quan sinh động đến tư duy trừu tượng và từ tư duy trừu tượng đến thực tiễn, đó là con đường biện chứng của sự nhận thức chân lý, nhận thức thực tại khách quan&quot;. Anh (chị) phân tích luận điểm trên và rút ra ý nghĩa của nó?</span></a>
-<div class="nav-sec">Kỳ này · Câu 4 điểm</div>
+<div class="nav-sec">Câu 4 điểm</div>
 <a href="#k4-c1" data-q="k4-c1" class=""><span class="qn">1</span><span class="qt">Tại sao mối quan hệ giữa tư duy và tồn tại hay giữa vật chất và ý thức là vấn đề cơ bản của triết học?</span></a>
 <a href="#k4-c2" data-q="k4-c2" class=""><span class="qn">2</span><span class="qt">Trình bày mối quan hệ giữa nhận thức cảm tính và nhận thức lý tính trong nhận thức luận duy vật biện chứng? Cho ví dụ.</span></a>
-<div class="nav-sec">Không có trên slide kỳ này</div>
+<div class="nav-sec">Không có trong đề kỳ này</div>
 <a href="#x6-c4" data-q="x6-c4" class="extra"><span class="qn">4</span><span class="qt">Phân tích cơ sở lý luận của Nguyên tắc Phát triển? ĐCSVN đã vận dụng nguyên tắc này như thế nào trong thời kỳ đổi mới?</span></a>
 <a href="#x6-c5" data-q="x6-c5" class="extra"><span class="qn">5</span><span class="qt">Phân tích nội dung quy luật thống nhất và đấu tranh các mặt đối lập ?Ý nghĩa phương pháp luận của việc nghiên cứu quy luật này?</span></a>
 <a href="#x6-c14" data-q="x6-c14" class="extra"><span class="qn">14</span><span class="qt">Phân tích nội dung quy luật về sự phù hợp của QHSX với trình độ phát triển của LLSX? Đảng CSVN đã vận dụng quy luật này như thế nào trong thời kỳ đổi mới?</span></a>
@@ -157,14 +236,8 @@ mark{background:#ffe27a;color:inherit;border-radius:3px;padding:0 1px}
   </nav>
 </aside>
 <main>
-  <section class="hero">
-    <div class="kicker ui">Đề kỳ này</div>
-    <h1>Đề cương ôn tập Triết học Mác – Lênin</h1>
-    <p class="ui">Các câu được sắp theo đúng slide trên lớp kỳ này (6 câu 6 điểm, 2 câu 4 điểm), dàn ý và điểm theo slide. Câu gắn nhãn <b>Bổ sung</b> không có trong file đề cương, bài làm được soạn thêm. Các câu còn lại của đề cương nằm ở cuối trang. Bấm một câu ở mục lục để nhảy tới; câu đã đọc tới cuối sẽ được đánh dấu xanh.</p>
-    <div class="legend ui"><span>⇒ Kết luận</span><span style="border-color:var(--green)">Ví dụ</span><span><span class="score" style="margin:0">1đ</span> Điểm từng ý</span><span><span class="new" style="background:var(--green);color:#fff;border-radius:99px;padding:0 8px;font-size:11px">Bổ sung</span> Bài làm soạn thêm</span></div>
-  </section>
-<h2 class="sec" id="k6">Đề kỳ này · Câu 6 điểm</h2>
-<article class="q " id="k6-c1" data-pts="6"><header><div class="tag">Câu 1 · 6 điểm</div><h3>Vấn đề cơ bản của triết học là gì? Phân tích nội dung vấn đề cơ bản của triết học?</h3></header><details class="mm" open><summary>Sơ đồ tư duy</summary><div class="mm-root"><span>Vấn đề cơ bản của triết học</span></div><div class="mm-grid"><div class="mm-b c0"><div class="mm-h">Định nghĩa (Ăngghen)</div><ul><li>Quan hệ tư duy – tồn tại</li><li>= vật chất – ý thức, tự nhiên – tinh thần</li></ul></div><div class="mm-b c1"><div class="mm-h">Tại sao là VĐCB (4 lý do)</div><ul><li>Rộng nhất, chung nhất</li><li>Cơ sở phân chia trường phái</li><li>Điểm xuất phát giải quyết vấn đề khác</li><li>Mọi trường phái đều phải giải quyết</li></ul></div><div class="mm-b c2"><div class="mm-h">Mặt 1: cái nào có trước? (bản thể luận)</div><ul><li>CNDV: chất phác → siêu hình → biện chứng</li><li>CNDT: chủ quan, khách quan</li><li>Nhất nguyên luận</li><li>Nhị nguyên luận (Đêcáctơ) → thuộc CNDT</li></ul></div><div class="mm-b c3"><div class="mm-h">Mặt 2: nhận thức được không? (nhận thức luận)</div><ul><li>Khả tri</li><li>Bất khả tri (Hium, Cantơ)</li><li>Hoài nghi luận</li></ul></div></div></details><details class="rubric" open><summary>Dàn ý &amp; thang điểm</summary><ul><li class="l1">Định nghĩa VĐCB của TH; Chỉ ra 2 mặt VĐCB của TH <span class="score">1đ</span></li><li class="l1">Tại sao? <span class="score">1đ</span></li><li class="l1">PT nội dung 2 mặt VĐCB của TH <span class="score">4đ</span></li><li class="l2">Cách giải quyết mặt thứ nhất: CNDV và các hình thức của CNDV; CNDT và các hình thức của CNDT <span class="score">2đ</span></li><li class="l2">Nhị nguyên luận <span class="score">0.5đ</span></li><li class="l2">Cách giải quyết mặt thứ hai: Khả tri và bất khả tri <span class="score">1.5đ</span></li></ul></details><div class="ans-label">Bài làm</div><div class="ans"><h4>1. Định nghĩa vấn đề cơ bản của triết học; hai mặt</h4>
+<h2 class="sec" id="k6">Câu 6 điểm</h2>
+<article class="q " id="k6-c1" data-pts="6"><header class="qhead"><span class="qnum" aria-hidden="true">1</span><div><p class="qmeta">Câu 1, 6 điểm</p><h3>Vấn đề cơ bản của triết học là gì? Phân tích nội dung vấn đề cơ bản của triết học?</h3></div></header><details class="mm" open><summary>Sơ đồ tư duy</summary><div class="mm-root"><span>Vấn đề cơ bản của triết học</span></div><div class="mm-grid"><div class="mm-b c0"><div class="mm-h">Định nghĩa (Ăngghen)</div><ul><li>Quan hệ tư duy – tồn tại</li><li>= vật chất – ý thức, tự nhiên – tinh thần</li></ul></div><div class="mm-b c1"><div class="mm-h">Tại sao là VĐCB (4 lý do)</div><ul><li>Rộng nhất, chung nhất</li><li>Cơ sở phân chia trường phái</li><li>Điểm xuất phát giải quyết vấn đề khác</li><li>Mọi trường phái đều phải giải quyết</li></ul></div><div class="mm-b c2"><div class="mm-h">Mặt 1: cái nào có trước? (bản thể luận)</div><ul><li>CNDV: chất phác → siêu hình → biện chứng</li><li>CNDT: chủ quan, khách quan</li><li>Nhất nguyên luận</li><li>Nhị nguyên luận (Đêcáctơ) → thuộc CNDT</li></ul></div><div class="mm-b c3"><div class="mm-h">Mặt 2: nhận thức được không? (nhận thức luận)</div><ul><li>Khả tri</li><li>Bất khả tri (Hium, Cantơ)</li><li>Hoài nghi luận</li></ul></div></div></details><details class="rubric" open><summary>Dàn ý chấm điểm</summary><ul><li class="l1">Định nghĩa VĐCB của TH; Chỉ ra 2 mặt VĐCB của TH <span class="score">1đ</span></li><li class="l1">Tại sao? <span class="score">1đ</span></li><li class="l1">PT nội dung 2 mặt VĐCB của TH <span class="score">4đ</span></li><li class="l2">Cách giải quyết mặt thứ nhất: CNDV và các hình thức của CNDV; CNDT và các hình thức của CNDT <span class="score">2đ</span></li><li class="l2">Nhị nguyên luận <span class="score">0.5đ</span></li><li class="l2">Cách giải quyết mặt thứ hai: Khả tri và bất khả tri <span class="score">1.5đ</span></li></ul></details><h4 class="ans-label">Bài làm</h4><div class="ans"><h4>1. Định nghĩa vấn đề cơ bản của triết học; hai mặt</h4>
 <p>Theo Ph.Ăngghen, vấn đề cơ bản lớn của mọi triết học, đặc biệt là triết học hiện đại, là vấn đề quan hệ giữa <strong>tư duy và tồn tại</strong>, hay nói cách khác là mối quan hệ giữa <strong>ý thức và vật chất</strong>. Đây là ranh giới khách quan để phân định lập trường của các nhà tư tưởng và là cơ sở để giải quyết mọi vấn đề triết học khác.</p>
 <p class="concl">Như vậy, vấn đề cơ bản của triết học là mối quan hệ giữa tư duy và tồn tại, vật chất và ý thức hay tự nhiên và tinh thần.</p>
 <p>Vấn đề cơ bản của triết học có <strong>hai mặt</strong>, trả lời cho 2 câu hỏi lớn. Trả lời 2 câu hỏi này xác định lập trường của nhà triết học và hình thành các trường phái triết học:</p>
@@ -192,8 +265,8 @@ mark{background:#ffe27a;color:inherit;border-radius:3px;padding:0 1px}
 <h4>5. Cách giải quyết mặt thứ hai</h4>
 <p class="li l1"><strong>Thuyết khả tri (thuyết có thể biết):</strong> đa số các nhà triết học thừa nhận khả năng nhận thức thế giới của con người. Về nguyên tắc, con người có thể hiểu được bản chất của sự vật, hiện tượng.</p>
 <p class="li l1"><strong>Thuyết bất khả tri (thuyết không thể biết):</strong> phủ nhận khả năng nhận thức của con người. Về nguyên tắc, con người không thể hiểu được bản chất của sự vật, hiện tượng mà chỉ hiểu được những cái thế giới biểu hiện ra: bề ngoài, hạn hẹp, cắt xén về đối tượng; dù có tính xác thực, những hiểu biết ấy không cho phép đồng nhất với đối tượng, không phải là cái tuyệt đối tin cậy (Hium, Cantơ).</p>
-<p class="li l1"><strong>Trào lưu hoài nghi luận</strong> (triết học Hy Lạp cổ đại): nâng sự hoài nghi lên thành nguyên tắc trong việc xem xét tri thức đã đạt được, cho rằng con người không thể đạt tới chân lý khách quan.</p></div><a class="top" href="#top">↑ Lên đầu</a></article>
-<article class="q " id="k6-c2" data-pts="6"><header><div class="tag">Câu 2 · 6 điểm</div><h3>Phân tích định nghĩa vật chất của Lênin và rút ra ý nghĩa khoa học của định nghĩa?</h3></header><details class="mm" open><summary>Sơ đồ tư duy</summary><div class="mm-root"><span>Định nghĩa vật chất của Lênin</span></div><div class="mm-grid"><div class="mm-b c0"><div class="mm-h">Quan điểm trước Mác</div><ul><li>Cổ đại: nước, lửa, không khí, nguyên tử</li><li>TK XVII–XVIII: khối lượng, quảng tính</li><li>→ đồng nhất VC với dạng cụ thể / thuộc tính</li></ul></div><div class="mm-b c1"><div class="mm-h">Hoàn cảnh ra đời</div><ul><li>1895–1916: tia X, phóng xạ, điện tử, thuyết tương đối</li><li>Khủng hoảng thế giới quan, CNDT xuyên tạc</li></ul></div><div class="mm-b c2"><div class="mm-h">Định nghĩa</div><ul><li>Phạm trù triết học → thực tại khách quan</li><li>Đem lại trong cảm giác</li><li>Được cảm giác chép lại, chụp lại, phản ánh</li></ul></div><div class="mm-b c3"><div class="mm-h">Phân tích (3 ý)</div><ul><li>1. Tồn tại khách quan, không lệ thuộc cảm giác</li><li>2. Tác động vào giác quan → cảm giác</li><li>3. Ý thức chỉ là phản ánh của vật chất</li></ul></div><div class="mm-b c4"><div class="mm-h">Ý nghĩa (3 ý)</div><ul><li>Giải quyết triệt để 2 mặt VĐCB</li><li>Khắc phục CNDV siêu hình, chống CNDT</li><li>Cơ sở xác định vật chất trong xã hội</li></ul></div></div></details><details class="rubric" open><summary>Dàn ý &amp; thang điểm</summary><ul><li class="l1">Khái quát quan điểm VC trong lịch sử (ngắn gọn) <span class="score">0.5đ</span></li><li class="l1">Hoàn cảnh ra đời định nghĩa <span class="score">1đ</span></li><li class="l1">Định nghĩa VC của Lênin <span class="score">1đ</span></li><li class="l1">Phân tích định nghĩa (3 ý) <span class="score">2.5đ</span></li><li class="l1">Ý nghĩa (3 ý) <span class="score">1đ</span></li></ul></details><div class="ans-label">Bài làm</div><div class="ans"><h4>1. Khái quát quan điểm về vật chất trước Mác</h4>
+<p class="li l1"><strong>Trào lưu hoài nghi luận</strong> (triết học Hy Lạp cổ đại): nâng sự hoài nghi lên thành nguyên tắc trong việc xem xét tri thức đã đạt được, cho rằng con người không thể đạt tới chân lý khách quan.</p></div><a class="top" href="#top">Về đầu trang</a></article>
+<article class="q " id="k6-c2" data-pts="6"><header class="qhead"><span class="qnum" aria-hidden="true">2</span><div><p class="qmeta">Câu 2, 6 điểm</p><h3>Phân tích định nghĩa vật chất của Lênin và rút ra ý nghĩa khoa học của định nghĩa?</h3></div></header><details class="mm" open><summary>Sơ đồ tư duy</summary><div class="mm-root"><span>Định nghĩa vật chất của Lênin</span></div><div class="mm-grid"><div class="mm-b c0"><div class="mm-h">Quan điểm trước Mác</div><ul><li>Cổ đại: nước, lửa, không khí, nguyên tử</li><li>TK XVII–XVIII: khối lượng, quảng tính</li><li>→ đồng nhất VC với dạng cụ thể / thuộc tính</li></ul></div><div class="mm-b c1"><div class="mm-h">Hoàn cảnh ra đời</div><ul><li>1895–1916: tia X, phóng xạ, điện tử, thuyết tương đối</li><li>Khủng hoảng thế giới quan, CNDT xuyên tạc</li></ul></div><div class="mm-b c2"><div class="mm-h">Định nghĩa</div><ul><li>Phạm trù triết học → thực tại khách quan</li><li>Đem lại trong cảm giác</li><li>Được cảm giác chép lại, chụp lại, phản ánh</li></ul></div><div class="mm-b c3"><div class="mm-h">Phân tích (3 ý)</div><ul><li>1. Tồn tại khách quan, không lệ thuộc cảm giác</li><li>2. Tác động vào giác quan → cảm giác</li><li>3. Ý thức chỉ là phản ánh của vật chất</li></ul></div><div class="mm-b c4"><div class="mm-h">Ý nghĩa (3 ý)</div><ul><li>Giải quyết triệt để 2 mặt VĐCB</li><li>Khắc phục CNDV siêu hình, chống CNDT</li><li>Cơ sở xác định vật chất trong xã hội</li></ul></div></div></details><details class="rubric" open><summary>Dàn ý chấm điểm</summary><ul><li class="l1">Khái quát quan điểm VC trong lịch sử (ngắn gọn) <span class="score">0.5đ</span></li><li class="l1">Hoàn cảnh ra đời định nghĩa <span class="score">1đ</span></li><li class="l1">Định nghĩa VC của Lênin <span class="score">1đ</span></li><li class="l1">Phân tích định nghĩa (3 ý) <span class="score">2.5đ</span></li><li class="l1">Ý nghĩa (3 ý) <span class="score">1đ</span></li></ul></details><h4 class="ans-label">Bài làm</h4><div class="ans"><h4>1. Khái quát quan điểm về vật chất trước Mác</h4>
 <p class="li l1"><strong>Thời cổ đại:</strong> khoa học kỹ thuật chưa phát triển, nhận thức con người còn hạn chế, nên các nhà triết học nhận thức thế giới một cách trực quan, cảm tính. Họ đồng nhất vật chất với nước (Talét), lửa (Hêraclít), không khí (Anaximen), nguyên tử (Lơxíp và Đêmôcrít),…</p>
 <p class="li l1"><strong>Thế kỷ XVII, XVIII:</strong> cơ học cổ điển của Niutơn thịnh hành, các nhà triết học đề cao vai trò của khối lượng, nên đồng nhất vật chất với khối lượng (Niutơn), với quảng tính (Đêcáctơ).</p>
 <p class="concl">Điểm chung của các quan điểm trước Mác: đồng nhất vật chất với những dạng cụ thể của vật chất hoặc với một thuộc tính nào đó của nó.</p>
@@ -230,8 +303,8 @@ mark{background:#ffe27a;color:inherit;border-radius:3px;padding:0 1px}
 <h4>5. Ý nghĩa của định nghĩa</h4>
 <p class="li l1">Giải quyết triệt để <strong>hai mặt vấn đề cơ bản của triết học</strong> trên lập trường duy vật biện chứng.</p>
 <p class="li l1">Khắc phục được hạn chế, sai lầm trong quan niệm về vật chất của chủ nghĩa duy vật siêu hình; cung cấp nguyên tắc thế giới quan và phương pháp luận khoa học để <strong>đấu tranh chống chủ nghĩa duy tâm, thuyết không thể biết, chủ nghĩa duy vật siêu hình</strong> và mọi biểu hiện của chúng trong triết học tư sản hiện đại về phạm trù này.</p>
-<p class="li l1">Là <strong>cơ sở khoa học để xác định vật chất trong lĩnh vực đời sống xã hội</strong>: đó là điều kiện sinh hoạt vật chất, hoạt động vật chất và các quan hệ vật chất xã hội giữa người với người.</p></div><a class="top" href="#top">↑ Lên đầu</a></article>
-<article class="q " id="k6-c3" data-pts="6"><header><div class="tag">Câu 3 · 6 điểm</div><h3>Phân tích quan điểm của chủ nghĩa duy vật biện chứng về nguồn gốc và bản chất của ý thức?</h3></header><details class="mm" open><summary>Sơ đồ tư duy</summary><div class="mm-root"><span>Nguồn gốc &amp; bản chất của ý thức</span></div><div class="mm-grid"><div class="mm-b c0"><div class="mm-h">Nguồn gốc tự nhiên</div><ul><li>Bộ óc người: khí quan của ý thức</li><li>Thế giới khách quan tác động vào óc</li><li>Phản ánh: vật lý–hóa học → sinh học → ý thức</li></ul></div><div class="mm-b c1"><div class="mm-h">Nguồn gốc xã hội</div><ul><li>Lao động: giải phóng khỏi động vật, phát triển óc</li><li>Ngôn ngữ: &quot;vỏ vật chất&quot; của tư duy</li><li>→ Thực tiễn: nguồn gốc trực tiếp</li></ul></div><div class="mm-b c2"><div class="mm-h">Bản chất (3 ý)</div><ul><li>Hình ảnh chủ quan của thế giới khách quan</li><li>Phản ánh tích cực, sáng tạo</li><li>Hiện tượng xã hội, mang bản chất xã hội</li></ul></div></div></details><details class="rubric" open><summary>Dàn ý &amp; thang điểm</summary><ul><li class="l1">Nguồn gốc của ý thức <span class="score">4đ</span></li><li class="l2">Nguồn gốc tự nhiên <span class="score">2đ</span>: Bộ não người; Phản ánh và các hình thức phản ánh; TGHTKQ</li><li class="l2">Nguồn gốc xã hội <span class="score">2đ</span>: Vai trò của lao động; Vai trò của ngôn ngữ</li><li class="l1">Bản chất của ý thức (3 ý) <span class="score">2đ</span></li></ul></details><div class="ans-label">Bài làm</div><div class="ans"><h4>1. Nguồn gốc tự nhiên của ý thức</h4>
+<p class="li l1">Là <strong>cơ sở khoa học để xác định vật chất trong lĩnh vực đời sống xã hội</strong>: đó là điều kiện sinh hoạt vật chất, hoạt động vật chất và các quan hệ vật chất xã hội giữa người với người.</p></div><a class="top" href="#top">Về đầu trang</a></article>
+<article class="q " id="k6-c3" data-pts="6"><header class="qhead"><span class="qnum" aria-hidden="true">3</span><div><p class="qmeta">Câu 3, 6 điểm</p><h3>Phân tích quan điểm của chủ nghĩa duy vật biện chứng về nguồn gốc và bản chất của ý thức?</h3></div></header><details class="mm" open><summary>Sơ đồ tư duy</summary><div class="mm-root"><span>Nguồn gốc &amp; bản chất của ý thức</span></div><div class="mm-grid"><div class="mm-b c0"><div class="mm-h">Nguồn gốc tự nhiên</div><ul><li>Bộ óc người: khí quan của ý thức</li><li>Thế giới khách quan tác động vào óc</li><li>Phản ánh: vật lý–hóa học → sinh học → ý thức</li></ul></div><div class="mm-b c1"><div class="mm-h">Nguồn gốc xã hội</div><ul><li>Lao động: giải phóng khỏi động vật, phát triển óc</li><li>Ngôn ngữ: &quot;vỏ vật chất&quot; của tư duy</li><li>→ Thực tiễn: nguồn gốc trực tiếp</li></ul></div><div class="mm-b c2"><div class="mm-h">Bản chất (3 ý)</div><ul><li>Hình ảnh chủ quan của thế giới khách quan</li><li>Phản ánh tích cực, sáng tạo</li><li>Hiện tượng xã hội, mang bản chất xã hội</li></ul></div></div></details><details class="rubric" open><summary>Dàn ý chấm điểm</summary><ul><li class="l1">Nguồn gốc của ý thức <span class="score">4đ</span></li><li class="l2">Nguồn gốc tự nhiên <span class="score">2đ</span>: Bộ não người; Phản ánh và các hình thức phản ánh; TGHTKQ</li><li class="l2">Nguồn gốc xã hội <span class="score">2đ</span>: Vai trò của lao động; Vai trò của ngôn ngữ</li><li class="l1">Bản chất của ý thức (3 ý) <span class="score">2đ</span></li></ul></details><h4 class="ans-label">Bài làm</h4><div class="ans"><h4>1. Nguồn gốc tự nhiên của ý thức</h4>
 <p><strong>Bộ óc người:</strong> Chủ nghĩa Mác – Lênin khẳng định, xét về nguồn gốc tự nhiên, ý thức là sản phẩm của quá trình phản ánh. Phản ánh ý thức là thuộc tính của vật chất, nhưng không phải của mọi dạng vật chất, mà là thuộc tính của một dạng vật chất sống có tổ chức cao nhất là <strong>bộ óc người</strong>. Bộ óc người là khí quan vật chất của ý thức; ý thức là chức năng của bộ óc người.</p>
 <p><strong>Thế giới hiện thực khách quan và sự phản ánh:</strong> Trái đất trải qua quá trình tiến hóa lâu dài dẫn đến sự xuất hiện con người. Đó cũng là lịch sử phát triển năng lực phản ánh của thế giới vật chất từ thấp đến cao, mà cao nhất là ý thức.</p>
 <p><strong>Phản ánh</strong> là thuộc tính phổ biến của mọi dạng vật chất, biểu hiện trong sự liên hệ, tác động qua lại giữa các đối tượng vật chất với nhau; là sự tái tạo những đặc điểm của hệ thống vật chất này ở hệ thống vật chất khác trong quá trình tác động qua lại giữa chúng. Có 3 hình thức phản ánh:</p>
@@ -269,8 +342,8 @@ mark{background:#ffe27a;color:inherit;border-radius:3px;padding:0 1px}
 <p class="li l2">Chuyển hóa mô hình từ tư duy ra hiện thực khách quan.</p>
 <p class="concl">Phản ánh và sáng tạo là hai mặt thuộc bản chất của ý thức.</p>
 <p><strong>Thứ ba, ý thức là một hiện tượng xã hội và mang bản chất xã hội.</strong></p>
-<p class="li l1">Sự ra đời và tồn tại của ý thức gắn liền với hoạt động thực tiễn, chịu sự chi phối của các quy luật tự nhiên và xã hội. Ý thức là hình thức phản ánh cao nhất, riêng có của óc người về hiện thực khách quan trên cơ sở thực tiễn lịch sử – xã hội.</p></div><a class="top" href="#top">↑ Lên đầu</a></article>
-<article class="q " id="k6-c4" data-pts="6"><header><div class="tag">Câu 4 · 6 điểm <span class="new">Bổ sung</span></div><h3>Phân tích cơ sở lý luận của Nguyên tắc Mối liên hệ phổ biến (Nguyên tắc toàn diện)? ĐCSVN đã vận dụng nguyên tắc này như thế nào trong thời kỳ đổi mới?</h3></header><details class="mm" open><summary>Sơ đồ tư duy</summary><div class="mm-root"><span>Nguyên tắc toàn diện</span></div><div class="mm-grid"><div class="mm-b c0"><div class="mm-h">Cơ sở: Nguyên lý mối liên hệ phổ biến</div><ul><li>Khái niệm: quy định, tác động, chuyển hóa lẫn nhau</li><li>Cơ sở: tính thống nhất vật chất của thế giới</li></ul></div><div class="mm-b c1"><div class="mm-h">Tính chất (+ ví dụ)</div><ul><li>Khách quan</li><li>Phổ biến</li><li>Đa dạng, phong phú</li></ul></div><div class="mm-b c2"><div class="mm-h">Yêu cầu của nguyên tắc</div><ul><li>Xem xét tổng thể các mối liên hệ</li><li>Có trọng tâm, trọng điểm</li><li>Trong liên hệ với môi trường, lịch sử cụ thể</li><li>Chống phiến diện, chiết trung, ngụy biện</li></ul></div><div class="mm-b c3"><div class="mm-h">Đảng vận dụng</div><ul><li>Đổi mới toàn diện (ĐH VI – 1986)</li><li>Kinh tế là trọng tâm, xây dựng Đảng là then chốt</li><li>Ba đột phá chiến lược</li></ul></div></div></details><details class="rubric" open><summary>Dàn ý &amp; thang điểm</summary><ul><li class="l1">Nguyên tắc Toàn diện (yêu cầu) <span class="score">1.5đ</span></li><li class="l1">Cơ sở lý luận: Nội dung Nguyên lý về Mối liên hệ phổ biến <span class="score">3.5đ</span></li><li class="l2">Khái niệm &amp; Phân tích khái niệm Mối liên hệ <span class="score">1đ</span></li><li class="l2">Tính chất của Mối liên hệ + Ví dụ <span class="score">2.5đ</span>: Khách quan, Phổ biến, Phong phú đa dạng</li><li class="l1">Sự vận dụng của ĐCSVN <span class="score">1đ</span></li><li class="l2">Đổi mới toàn diện</li><li class="l2">Xác định khâu then chốt, tập trung giải quyết tạo tiền đề…</li></ul></details><div class="ans-label">Bài làm</div><div class="ans"><p class="note">Câu này không có trong file đề cương. Bài làm dưới đây được soạn bổ sung theo dàn ý trên slide, các bạn nên đối chiếu lại với bài giảng và giáo trình.</p><h4>1. Cơ sở lý luận: Nguyên lý về mối liên hệ phổ biến</h4>
+<p class="li l1">Sự ra đời và tồn tại của ý thức gắn liền với hoạt động thực tiễn, chịu sự chi phối của các quy luật tự nhiên và xã hội. Ý thức là hình thức phản ánh cao nhất, riêng có của óc người về hiện thực khách quan trên cơ sở thực tiễn lịch sử – xã hội.</p></div><a class="top" href="#top">Về đầu trang</a></article>
+<article class="q " id="k6-c4" data-pts="6"><header class="qhead"><span class="qnum" aria-hidden="true">4</span><div><p class="qmeta">Câu 4, 6 điểm <span class="new">bổ sung</span></p><h3>Phân tích cơ sở lý luận của Nguyên tắc Mối liên hệ phổ biến (Nguyên tắc toàn diện)? ĐCSVN đã vận dụng nguyên tắc này như thế nào trong thời kỳ đổi mới?</h3></div></header><details class="mm" open><summary>Sơ đồ tư duy</summary><div class="mm-root"><span>Nguyên tắc toàn diện</span></div><div class="mm-grid"><div class="mm-b c0"><div class="mm-h">Cơ sở: Nguyên lý mối liên hệ phổ biến</div><ul><li>Khái niệm: quy định, tác động, chuyển hóa lẫn nhau</li><li>Cơ sở: tính thống nhất vật chất của thế giới</li></ul></div><div class="mm-b c1"><div class="mm-h">Tính chất (+ ví dụ)</div><ul><li>Khách quan</li><li>Phổ biến</li><li>Đa dạng, phong phú</li></ul></div><div class="mm-b c2"><div class="mm-h">Yêu cầu của nguyên tắc</div><ul><li>Xem xét tổng thể các mối liên hệ</li><li>Có trọng tâm, trọng điểm</li><li>Trong liên hệ với môi trường, lịch sử cụ thể</li><li>Chống phiến diện, chiết trung, ngụy biện</li></ul></div><div class="mm-b c3"><div class="mm-h">Đảng vận dụng</div><ul><li>Đổi mới toàn diện (ĐH VI – 1986)</li><li>Kinh tế là trọng tâm, xây dựng Đảng là then chốt</li><li>Ba đột phá chiến lược</li></ul></div></div></details><details class="rubric" open><summary>Dàn ý chấm điểm</summary><ul><li class="l1">Nguyên tắc Toàn diện (yêu cầu) <span class="score">1.5đ</span></li><li class="l1">Cơ sở lý luận: Nội dung Nguyên lý về Mối liên hệ phổ biến <span class="score">3.5đ</span></li><li class="l2">Khái niệm &amp; Phân tích khái niệm Mối liên hệ <span class="score">1đ</span></li><li class="l2">Tính chất của Mối liên hệ + Ví dụ <span class="score">2.5đ</span>: Khách quan, Phổ biến, Phong phú đa dạng</li><li class="l1">Sự vận dụng của ĐCSVN <span class="score">1đ</span></li><li class="l2">Đổi mới toàn diện</li><li class="l2">Xác định khâu then chốt, tập trung giải quyết tạo tiền đề…</li></ul></details><h4 class="ans-label">Bài làm</h4><div class="ans"><p class="note">Câu này không có trong file đề cương. Bài làm dưới đây được soạn bổ sung theo dàn ý trên slide, các bạn nên đối chiếu lại với bài giảng và giáo trình.</p><h4>1. Cơ sở lý luận: Nguyên lý về mối liên hệ phổ biến</h4>
 <p><strong>Khái niệm mối liên hệ:</strong> &quot;Mối liên hệ&quot; là phạm trù triết học dùng để chỉ sự quy định, sự tác động và chuyển hóa lẫn nhau giữa các sự vật, hiện tượng, hay giữa các mặt, các yếu tố của mỗi sự vật, hiện tượng trong thế giới.</p>
 <p><strong>Mối liên hệ phổ biến</strong> dùng để chỉ tính phổ biến của các mối liên hệ của các sự vật, hiện tượng của thế giới; đồng thời cũng dùng để chỉ những mối liên hệ tồn tại ở mọi sự vật, hiện tượng (giữa các mặt đối lập, giữa lượng và chất, giữa cái chung và cái riêng…).</p>
 <p><strong>Phân tích khái niệm:</strong></p>
@@ -299,8 +372,8 @@ mark{background:#ffe27a;color:inherit;border-radius:3px;padding:0 1px}
 <p class="li l1">Lấy <strong>đổi mới kinh tế làm trọng tâm</strong>, đồng thời từng bước đổi mới hệ thống chính trị một cách thận trọng, vững chắc.</p>
 <p class="li l1">Xác định: phát triển kinh tế – xã hội là <strong>trung tâm</strong>; xây dựng Đảng là <strong>then chốt</strong>; phát triển văn hóa là <strong>nền tảng tinh thần</strong>; tăng cường quốc phòng – an ninh là <strong>trọng yếu, thường xuyên</strong>.</p>
 <p class="li l1">Xác định <strong>ba đột phá chiến lược</strong> (từ Đại hội XI): hoàn thiện thể chế kinh tế thị trường định hướng XHCN; phát triển nguồn nhân lực, nhất là nhân lực chất lượng cao; xây dựng hệ thống kết cấu hạ tầng đồng bộ.</p>
-<p class="concl">Nhờ vận dụng đúng nguyên tắc toàn diện, kết hợp với việc xác định đúng trọng tâm, trọng điểm, công cuộc đổi mới ở Việt Nam đã đạt được những thành tựu to lớn, có ý nghĩa lịch sử.</p></div><a class="top" href="#top">↑ Lên đầu</a></article>
-<article class="q " id="k6-c5" data-pts="6"><header><div class="tag">Câu 5 · 6 điểm <span class="new">Bổ sung</span></div><h3>Phân tích nội dung quy luật từ những sự thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại? Ý nghĩa phương pháp luận của việc nghiên cứu quy luật này?</h3></header><details class="mm" open><summary>Sơ đồ tư duy</summary><div class="mm-root"><span>Quy luật lượng – chất</span></div><div class="mm-grid"><div class="mm-b c0"><div class="mm-h">Vị trí</div><ul><li>1 trong 3 quy luật cơ bản</li><li>Chỉ ra cách thức của phát triển</li></ul></div><div class="mm-b c1"><div class="mm-h">Chất</div><ul><li>Thống nhất các thuộc tính cơ bản</li><li>Do kết cấu quy định (kim cương / than chì)</li></ul></div><div class="mm-b c2"><div class="mm-h">Lượng</div><ul><li>Số lượng, quy mô, trình độ, nhịp điệu</li><li>Khách quan, thường xuyên biến đổi</li></ul></div><div class="mm-b c3"><div class="mm-h">Quan hệ chất – lượng</div><ul><li>Độ → Điểm nút → Bước nhảy</li><li>Lượng đổi → chất đổi</li><li>Chất mới tác động lại lượng</li></ul></div><div class="mm-b c4"><div class="mm-h">Ý nghĩa</div><ul><li>Tích lũy lượng, chống &quot;tả khuynh&quot;</li><li>Đủ lượng thì nhảy, chống &quot;hữu khuynh&quot;</li><li>Vận dụng linh hoạt các bước nhảy</li></ul></div></div></details><details class="rubric" open><summary>Dàn ý &amp; thang điểm</summary><ul><li class="l1">Vị trí và vai trò của quy luật</li><li class="l1">Nội dung quy luật</li><li class="l2">Khái niệm &amp; Phân tích KN <span class="score">2đ</span>: Chất? Phân biệt Chất với thuộc tính? Lượng? Đặc điểm của Lượng?</li><li class="l2">Mối quan hệ giữa Chất và Lượng <span class="score">3đ</span>: Độ? Điểm nút? Bước nhảy? Lượng biến đổi dẫn đến Chất đổi; Sự tác động trở lại của Chất đối với Lượng</li><li class="l2">Ý nghĩa <span class="score">1đ</span></li></ul></details><div class="ans-label">Bài làm</div><div class="ans"><p class="note">Câu này không có trong file đề cương. Bài làm dưới đây được soạn bổ sung theo dàn ý trên slide, các bạn nên đối chiếu lại với bài giảng và giáo trình.</p><h4>1. Vị trí và vai trò của quy luật</h4>
+<p class="concl">Nhờ vận dụng đúng nguyên tắc toàn diện, kết hợp với việc xác định đúng trọng tâm, trọng điểm, công cuộc đổi mới ở Việt Nam đã đạt được những thành tựu to lớn, có ý nghĩa lịch sử.</p></div><a class="top" href="#top">Về đầu trang</a></article>
+<article class="q " id="k6-c5" data-pts="6"><header class="qhead"><span class="qnum" aria-hidden="true">5</span><div><p class="qmeta">Câu 5, 6 điểm <span class="new">bổ sung</span></p><h3>Phân tích nội dung quy luật từ những sự thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại? Ý nghĩa phương pháp luận của việc nghiên cứu quy luật này?</h3></div></header><details class="mm" open><summary>Sơ đồ tư duy</summary><div class="mm-root"><span>Quy luật lượng – chất</span></div><div class="mm-grid"><div class="mm-b c0"><div class="mm-h">Vị trí</div><ul><li>1 trong 3 quy luật cơ bản</li><li>Chỉ ra cách thức của phát triển</li></ul></div><div class="mm-b c1"><div class="mm-h">Chất</div><ul><li>Thống nhất các thuộc tính cơ bản</li><li>Do kết cấu quy định (kim cương / than chì)</li></ul></div><div class="mm-b c2"><div class="mm-h">Lượng</div><ul><li>Số lượng, quy mô, trình độ, nhịp điệu</li><li>Khách quan, thường xuyên biến đổi</li></ul></div><div class="mm-b c3"><div class="mm-h">Quan hệ chất – lượng</div><ul><li>Độ → Điểm nút → Bước nhảy</li><li>Lượng đổi → chất đổi</li><li>Chất mới tác động lại lượng</li></ul></div><div class="mm-b c4"><div class="mm-h">Ý nghĩa</div><ul><li>Tích lũy lượng, chống &quot;tả khuynh&quot;</li><li>Đủ lượng thì nhảy, chống &quot;hữu khuynh&quot;</li><li>Vận dụng linh hoạt các bước nhảy</li></ul></div></div></details><details class="rubric" open><summary>Dàn ý chấm điểm</summary><ul><li class="l1">Vị trí và vai trò của quy luật</li><li class="l1">Nội dung quy luật</li><li class="l2">Khái niệm &amp; Phân tích KN <span class="score">2đ</span>: Chất? Phân biệt Chất với thuộc tính? Lượng? Đặc điểm của Lượng?</li><li class="l2">Mối quan hệ giữa Chất và Lượng <span class="score">3đ</span>: Độ? Điểm nút? Bước nhảy? Lượng biến đổi dẫn đến Chất đổi; Sự tác động trở lại của Chất đối với Lượng</li><li class="l2">Ý nghĩa <span class="score">1đ</span></li></ul></details><h4 class="ans-label">Bài làm</h4><div class="ans"><p class="note">Câu này không có trong file đề cương. Bài làm dưới đây được soạn bổ sung theo dàn ý trên slide, các bạn nên đối chiếu lại với bài giảng và giáo trình.</p><h4>1. Vị trí và vai trò của quy luật</h4>
 <p>Đây là một trong <strong>ba quy luật cơ bản</strong> của phép biện chứng duy vật. Quy luật này chỉ ra <strong>cách thức</strong> (phương thức) chung nhất của sự vận động và phát triển: sự vật phát triển thông qua tích lũy dần về lượng dẫn đến thay đổi về chất.</p>
 <h4>2. Khái niệm chất, lượng</h4>
 <p><strong>Chất</strong> là phạm trù triết học dùng để chỉ tính quy định khách quan vốn có của sự vật, hiện tượng; là sự thống nhất hữu cơ của những thuộc tính làm cho sự vật là nó mà không phải là sự vật khác.</p>
@@ -333,8 +406,8 @@ mark{background:#ffe27a;color:inherit;border-radius:3px;padding:0 1px}
 <p class="li l1">Trong nhận thức và hoạt động thực tiễn phải biết <strong>từng bước tích lũy về lượng</strong> để làm biến đổi về chất; tránh tư tưởng nôn nóng, đốt cháy giai đoạn, chủ quan duy ý chí (<strong>&quot;tả khuynh&quot;</strong>).</p>
 <p class="li l1">Khi lượng đã tích lũy đủ đến điểm nút thì phải <strong>kiên quyết thực hiện bước nhảy</strong>; tránh tư tưởng bảo thủ, trì trệ, ngại khó (<strong>&quot;hữu khuynh&quot;</strong>).</p>
 <p class="li l1">Phải vận dụng linh hoạt các hình thức bước nhảy cho phù hợp với từng điều kiện, lĩnh vực cụ thể.</p>
-<p class="li l1">Vì chất phụ thuộc vào phương thức liên kết giữa các yếu tố, nên cần biết lựa chọn, thay đổi <strong>kết cấu, phương thức liên kết</strong> để thay đổi về chất của sự vật.</p></div><a class="top" href="#top">↑ Lên đầu</a></article>
-<article class="q " id="k6-c6" data-pts="6"><header><div class="tag">Câu 6 · 6 điểm <span class="src">Câu 13 trong đề cương</span></div><h3>Lênin viết: &quot;Từ trực quan sinh động đến tư duy trừu tượng và từ tư duy trừu tượng đến thực tiễn, đó là con đường biện chứng của sự nhận thức chân lý, nhận thức thực tại khách quan&quot;. Anh (chị) phân tích luận điểm trên và rút ra ý nghĩa của nó?</h3></header><details class="mm" open><summary>Sơ đồ tư duy</summary><div class="mm-root"><span>Con đường biện chứng của nhận thức</span></div><div class="mm-grid"><div class="mm-b c0"><div class="mm-h">Trực quan sinh động (cảm tính)</div><ul><li>Cảm giác → Tri giác → Biểu tượng</li><li>Trực tiếp, cụ thể, bề ngoài</li></ul></div><div class="mm-b c1"><div class="mm-h">Tư duy trừu tượng (lý tính)</div><ul><li>Khái niệm → Phán đoán → Suy luận</li><li>Gián tiếp, khái quát, nắm bản chất</li></ul></div><div class="mm-b c2"><div class="mm-h">Quan hệ hai giai đoạn</div><ul><li>Cảm tính là cơ sở</li><li>Lý tính định hướng, làm sâu sắc</li></ul></div><div class="mm-b c3"><div class="mm-h">Trở về thực tiễn</div><ul><li>Mục đích của nhận thức</li><li>Cơ sở và tiêu chuẩn của chân lý</li></ul></div><div class="mm-b c4"><div class="mm-h">Ý nghĩa</div><ul><li>Xuất phát từ thực tiễn</li><li>Chống duy cảm, duy lý</li></ul></div></div></details><details class="rubric" open><summary>Dàn ý &amp; thang điểm</summary><ul><li class="l1">Lênin khái quát về quá trình nhận thức thông qua 2 giai đoạn</li><li class="l1">Nhận thức cảm tính – Nhận thức lý tính <span class="score">4đ</span></li><li class="l2">Nhận thức cảm tính <span class="score">2đ</span>: NTCT? Các hình thức của NTCT? Đặc điểm</li><li class="l2">Nhận thức lý tính <span class="score">2đ</span>: NTLT? Các hình thức của NTLT? Đặc điểm</li><li class="l2">Quan hệ giữa NTCT &amp; NTLT <span class="score">0.5đ</span></li><li class="l1">Tư duy trừu tượng – Thực tiễn <span class="score">1đ</span></li><li class="l1">Ý nghĩa <span class="score">0.5đ</span></li><li class="l2">Chống duy cảm, duy lý</li><li class="l2">Xuất phát từ thực tiễn</li></ul></details><div class="ans-label">Bài làm</div><div class="ans"><h4>1. Lênin khái quát quá trình nhận thức qua hai giai đoạn</h4>
+<p class="li l1">Vì chất phụ thuộc vào phương thức liên kết giữa các yếu tố, nên cần biết lựa chọn, thay đổi <strong>kết cấu, phương thức liên kết</strong> để thay đổi về chất của sự vật.</p></div><a class="top" href="#top">Về đầu trang</a></article>
+<article class="q " id="k6-c6" data-pts="6"><header class="qhead"><span class="qnum" aria-hidden="true">6</span><div><p class="qmeta">Câu 6, 6 điểm <span class="src">(câu 13 trong đề cương)</span></p><h3>Lênin viết: &quot;Từ trực quan sinh động đến tư duy trừu tượng và từ tư duy trừu tượng đến thực tiễn, đó là con đường biện chứng của sự nhận thức chân lý, nhận thức thực tại khách quan&quot;. Anh (chị) phân tích luận điểm trên và rút ra ý nghĩa của nó?</h3></div></header><details class="mm" open><summary>Sơ đồ tư duy</summary><div class="mm-root"><span>Con đường biện chứng của nhận thức</span></div><div class="mm-grid"><div class="mm-b c0"><div class="mm-h">Trực quan sinh động (cảm tính)</div><ul><li>Cảm giác → Tri giác → Biểu tượng</li><li>Trực tiếp, cụ thể, bề ngoài</li></ul></div><div class="mm-b c1"><div class="mm-h">Tư duy trừu tượng (lý tính)</div><ul><li>Khái niệm → Phán đoán → Suy luận</li><li>Gián tiếp, khái quát, nắm bản chất</li></ul></div><div class="mm-b c2"><div class="mm-h">Quan hệ hai giai đoạn</div><ul><li>Cảm tính là cơ sở</li><li>Lý tính định hướng, làm sâu sắc</li></ul></div><div class="mm-b c3"><div class="mm-h">Trở về thực tiễn</div><ul><li>Mục đích của nhận thức</li><li>Cơ sở và tiêu chuẩn của chân lý</li></ul></div><div class="mm-b c4"><div class="mm-h">Ý nghĩa</div><ul><li>Xuất phát từ thực tiễn</li><li>Chống duy cảm, duy lý</li></ul></div></div></details><details class="rubric" open><summary>Dàn ý chấm điểm</summary><ul><li class="l1">Lênin khái quát về quá trình nhận thức thông qua 2 giai đoạn</li><li class="l1">Nhận thức cảm tính – Nhận thức lý tính <span class="score">4đ</span></li><li class="l2">Nhận thức cảm tính <span class="score">2đ</span>: NTCT? Các hình thức của NTCT? Đặc điểm</li><li class="l2">Nhận thức lý tính <span class="score">2đ</span>: NTLT? Các hình thức của NTLT? Đặc điểm</li><li class="l2">Quan hệ giữa NTCT &amp; NTLT <span class="score">0.5đ</span></li><li class="l1">Tư duy trừu tượng – Thực tiễn <span class="score">1đ</span></li><li class="l1">Ý nghĩa <span class="score">0.5đ</span></li><li class="l2">Chống duy cảm, duy lý</li><li class="l2">Xuất phát từ thực tiễn</li></ul></details><h4 class="ans-label">Bài làm</h4><div class="ans"><h4>1. Lênin khái quát quá trình nhận thức qua hai giai đoạn</h4>
 <p>Lênin chỉ ra con đường biện chứng của sự nhận thức chân lý: &quot;Từ trực quan sinh động đến tư duy trừu tượng và từ tư duy trừu tượng đến thực tiễn, đó là con đường biện chứng của sự nhận thức chân lý, nhận thức thực tại khách quan&quot;.</p>
 <p class="concl">Như vậy, trực quan sinh động và tư duy trừu tượng là hai giai đoạn nhận thức khác nhau nhưng bổ sung cho nhau trong quá trình nhận thức của con người.</p>
 <h4>2. Nhận thức cảm tính (trực quan sinh động)</h4>
@@ -365,9 +438,9 @@ mark{background:#ffe27a;color:inherit;border-radius:3px;padding:0 1px}
 <p class="li l1">Thực tiễn kiểm tra tính đúng đắn của tri thức mới; là tiêu chuẩn duy nhất, không gì thay thế được, để đánh giá tính xác thực của kết quả nhận thức, của những tri thức thu được.</p>
 <h4>6. Ý nghĩa</h4>
 <p class="li l1">Trong hoạt động nhận thức phải xuất phát từ thực tiễn, lấy thực tiễn làm thước đo giá trị của những tri thức mới.</p>
-<p class="li l1">Là cơ sở lý luận chống lại các quan điểm duy cảm, duy lý, duy ý chí.</p></div><a class="top" href="#top">↑ Lên đầu</a></article>
-<h2 class="sec" id="k4">Đề kỳ này · Câu 4 điểm</h2>
-<article class="q " id="k4-c1" data-pts="4"><header><div class="tag">Câu 1 · 4 điểm</div><h3>Tại sao mối quan hệ giữa tư duy và tồn tại hay giữa vật chất và ý thức là vấn đề cơ bản của triết học?</h3></header><details class="mm" open><summary>Sơ đồ tư duy</summary><div class="mm-root"><span>Vì sao là vấn đề cơ bản?</span></div><div class="mm-grid"><div class="mm-b c0"><div class="mm-h">Định nghĩa (Ăngghen)</div><ul><li>Quan hệ tư duy – tồn tại</li></ul></div><div class="mm-b c1"><div class="mm-h">Hai mặt</div><ul><li>Cái nào có trước, quyết định?</li><li>Có nhận thức được không?</li></ul></div><div class="mm-b c2"><div class="mm-h">4 lý do</div><ul><li>Rộng nhất, chung nhất</li><li>Cơ sở phân chia trường phái</li><li>Điểm xuất phát cho vấn đề khác</li><li>Mọi trường phái đều phải giải quyết</li></ul></div></div></details><details class="rubric" open><summary>Dàn ý &amp; thang điểm</summary><ul><li class="l1">Định nghĩa vấn đề cơ bản của triết học; Hai mặt vấn đề cơ bản của triết học <span class="score">2đ</span></li><li class="l1">Trả lời (4 ý) <span class="score">2đ</span></li></ul></details><div class="ans-label">Bài làm</div><div class="ans"><h4>1. Định nghĩa vấn đề cơ bản của triết học; hai mặt <span class="score">2đ</span></h4>
+<p class="li l1">Là cơ sở lý luận chống lại các quan điểm duy cảm, duy lý, duy ý chí.</p></div><a class="top" href="#top">Về đầu trang</a></article>
+<h2 class="sec" id="k4">Câu 4 điểm</h2>
+<article class="q " id="k4-c1" data-pts="4"><header class="qhead"><span class="qnum" aria-hidden="true">1</span><div><p class="qmeta">Câu 1, 4 điểm</p><h3>Tại sao mối quan hệ giữa tư duy và tồn tại hay giữa vật chất và ý thức là vấn đề cơ bản của triết học?</h3></div></header><details class="mm" open><summary>Sơ đồ tư duy</summary><div class="mm-root"><span>Vì sao là vấn đề cơ bản?</span></div><div class="mm-grid"><div class="mm-b c0"><div class="mm-h">Định nghĩa (Ăngghen)</div><ul><li>Quan hệ tư duy – tồn tại</li></ul></div><div class="mm-b c1"><div class="mm-h">Hai mặt</div><ul><li>Cái nào có trước, quyết định?</li><li>Có nhận thức được không?</li></ul></div><div class="mm-b c2"><div class="mm-h">4 lý do</div><ul><li>Rộng nhất, chung nhất</li><li>Cơ sở phân chia trường phái</li><li>Điểm xuất phát cho vấn đề khác</li><li>Mọi trường phái đều phải giải quyết</li></ul></div></div></details><details class="rubric" open><summary>Dàn ý chấm điểm</summary><ul><li class="l1">Định nghĩa vấn đề cơ bản của triết học; Hai mặt vấn đề cơ bản của triết học <span class="score">2đ</span></li><li class="l1">Trả lời (4 ý) <span class="score">2đ</span></li></ul></details><h4 class="ans-label">Bài làm</h4><div class="ans"><h4>1. Định nghĩa vấn đề cơ bản của triết học; hai mặt <span class="score">2đ</span></h4>
 <p>Theo Ăngghen: &quot;Vấn đề cơ bản của triết học, đặc biệt là triết học hiện đại, là mối quan hệ giữa tư duy và tồn tại.&quot;</p>
 <p class="concl">Như vậy, vấn đề cơ bản của triết học là mối quan hệ giữa tư duy và tồn tại, vật chất và ý thức hay tự nhiên và tinh thần.</p>
 <p>Vấn đề cơ bản của triết học có hai mặt, trả lời cho 2 câu hỏi lớn. Trả lời 2 câu hỏi này xác định lập trường của nhà triết học và hình thành các trường phái triết học:</p>
@@ -377,8 +450,8 @@ mark{background:#ffe27a;color:inherit;border-radius:3px;padding:0 1px}
 <p class="li l1"><strong>Đây là mối quan hệ rộng nhất, chung nhất</strong>, trả lời cho hai câu hỏi khái quát nhất, định hướng để giải quyết các vấn đề khác.</p>
 <p class="li l1"><strong>Là cơ sở để phân chia các trường phái triết học trong lịch sử:</strong> việc quyết định vấn đề cơ bản của triết học là tiêu chuẩn khách quan, khoa học để xác định lập trường tư tưởng của các nhà triết học trong lịch sử.</p>
 <p class="li l1"><strong>Là nền tảng và điểm xuất phát để giải quyết các vấn đề khác của triết học:</strong> việc quyết định mối quan hệ giữa vật chất và ý thức là cơ sở xuất phát cho các quyết định triết học nảy sinh sau đó.</p>
-<p class="li l1"><strong>Tất cả các trường phái triết học đều phải giải quyết vấn đề này</strong> (trực tiếp hoặc gián tiếp): trước khi đi vào quyết định của mình, các trường phái đều phải giải thích mối quan hệ giữa tư duy và tồn tại, hay giữa vật chất và ý thức.</p></div><a class="top" href="#top">↑ Lên đầu</a></article>
-<article class="q " id="k4-c2" data-pts="4"><header><div class="tag">Câu 2 · 4 điểm <span class="new">Bổ sung</span></div><h3>Trình bày mối quan hệ giữa nhận thức cảm tính và nhận thức lý tính trong nhận thức luận duy vật biện chứng? Cho ví dụ.</h3></header><details class="mm" open><summary>Sơ đồ tư duy</summary><div class="mm-root"><span>Cảm tính ⇄ Lý tính</span></div><div class="mm-grid"><div class="mm-b c0"><div class="mm-h">Nhận thức cảm tính</div><ul><li>Cảm giác, tri giác, biểu tượng</li><li>Trực tiếp, sinh động, bề ngoài</li></ul></div><div class="mm-b c1"><div class="mm-h">Nhận thức lý tính</div><ul><li>Khái niệm, phán đoán, suy luận</li><li>Gián tiếp, khái quát, bản chất</li></ul></div><div class="mm-b c2"><div class="mm-h">Mối quan hệ</div><ul><li>Cảm tính là cơ sở, tiền đề</li><li>Lý tính định hướng cảm tính</li><li>Đan xen, cùng trở về thực tiễn</li><li>Chống duy cảm, duy lý</li></ul></div><div class="mm-b c3"><div class="mm-h">Ví dụ: bác sĩ khám bệnh</div><ul><li>Triệu chứng → chẩn đoán → điều trị</li></ul></div></div></details><details class="rubric" open><summary>Dàn ý &amp; thang điểm</summary><ul><li class="l1">Đặc điểm của nhận thức cảm tính <span class="score">0.5đ</span></li><li class="l1">Đặc điểm của nhận thức lý tính <span class="score">0.5đ</span></li><li class="l1">Mối quan hệ giữa nhận thức cảm tính và nhận thức lý tính <span class="score">2đ</span></li><li class="l1">Ví dụ <span class="score">1đ</span></li></ul></details><div class="ans-label">Bài làm</div><div class="ans"><p class="note">Câu này không có trong file đề cương. Bài làm dưới đây được soạn bổ sung theo dàn ý trên slide, các bạn nên đối chiếu lại với bài giảng và giáo trình.</p><h4>1. Nhận thức cảm tính và đặc điểm <span class="score">0.5đ</span></h4>
+<p class="li l1"><strong>Tất cả các trường phái triết học đều phải giải quyết vấn đề này</strong> (trực tiếp hoặc gián tiếp): trước khi đi vào quyết định của mình, các trường phái đều phải giải thích mối quan hệ giữa tư duy và tồn tại, hay giữa vật chất và ý thức.</p></div><a class="top" href="#top">Về đầu trang</a></article>
+<article class="q " id="k4-c2" data-pts="4"><header class="qhead"><span class="qnum" aria-hidden="true">2</span><div><p class="qmeta">Câu 2, 4 điểm <span class="new">bổ sung</span></p><h3>Trình bày mối quan hệ giữa nhận thức cảm tính và nhận thức lý tính trong nhận thức luận duy vật biện chứng? Cho ví dụ.</h3></div></header><details class="mm" open><summary>Sơ đồ tư duy</summary><div class="mm-root"><span>Cảm tính ⇄ Lý tính</span></div><div class="mm-grid"><div class="mm-b c0"><div class="mm-h">Nhận thức cảm tính</div><ul><li>Cảm giác, tri giác, biểu tượng</li><li>Trực tiếp, sinh động, bề ngoài</li></ul></div><div class="mm-b c1"><div class="mm-h">Nhận thức lý tính</div><ul><li>Khái niệm, phán đoán, suy luận</li><li>Gián tiếp, khái quát, bản chất</li></ul></div><div class="mm-b c2"><div class="mm-h">Mối quan hệ</div><ul><li>Cảm tính là cơ sở, tiền đề</li><li>Lý tính định hướng cảm tính</li><li>Đan xen, cùng trở về thực tiễn</li><li>Chống duy cảm, duy lý</li></ul></div><div class="mm-b c3"><div class="mm-h">Ví dụ: bác sĩ khám bệnh</div><ul><li>Triệu chứng → chẩn đoán → điều trị</li></ul></div></div></details><details class="rubric" open><summary>Dàn ý chấm điểm</summary><ul><li class="l1">Đặc điểm của nhận thức cảm tính <span class="score">0.5đ</span></li><li class="l1">Đặc điểm của nhận thức lý tính <span class="score">0.5đ</span></li><li class="l1">Mối quan hệ giữa nhận thức cảm tính và nhận thức lý tính <span class="score">2đ</span></li><li class="l1">Ví dụ <span class="score">1đ</span></li></ul></details><h4 class="ans-label">Bài làm</h4><div class="ans"><p class="note">Câu này không có trong file đề cương. Bài làm dưới đây được soạn bổ sung theo dàn ý trên slide, các bạn nên đối chiếu lại với bài giảng và giáo trình.</p><h4>1. Nhận thức cảm tính và đặc điểm <span class="score">0.5đ</span></h4>
 <p><strong>Nhận thức cảm tính (trực quan sinh động)</strong> là giai đoạn đầu tiên của quá trình nhận thức, trong đó con người dùng các giác quan để phản ánh sự vật. Gồm 3 hình thức:</p>
 <p class="li l1"><strong>Cảm giác:</strong> phản ánh từng thuộc tính riêng lẻ của sự vật khi sự vật tác động trực tiếp vào giác quan.</p>
 <p class="li l1"><strong>Tri giác:</strong> phản ánh tương đối toàn vẹn sự vật, là sự tổng hợp nhiều cảm giác.</p>
@@ -404,9 +477,9 @@ mark{background:#ffe27a;color:inherit;border-radius:3px;padding:0 1px}
 <h4>4. Ví dụ <span class="score">1đ</span></h4>
 <p class="ex">Bác sĩ khám bệnh. <strong>Giai đoạn cảm tính:</strong> bác sĩ quan sát, nghe bệnh nhân kể (sốt cao, ho, đau ngực), nghe phổi, xem phim X-quang và kết quả xét nghiệm. Đó là những hiểu biết trực tiếp, bề ngoài về triệu chứng.</p>
 <p class="ex"><strong>Giai đoạn lý tính:</strong> từ những dữ kiện đó, bác sĩ so sánh, phân tích, dựa vào kiến thức y học để đưa ra phán đoán và kết luận (chẩn đoán) &quot;bệnh nhân bị viêm phổi&quot;, tức là nắm được bản chất của hiện tượng bệnh.</p>
-<p class="ex"><strong>Mối quan hệ:</strong> không có triệu chứng (cảm tính) thì không thể chẩn đoán; ngược lại, nhờ kiến thức y học (lý tính), bác sĩ biết phải kiểm tra những dấu hiệu nào. Chẩn đoán đúng hay sai được kiểm nghiệm qua quá trình điều trị (thực tiễn).</p></div><a class="top" href="#top">↑ Lên đầu</a></article>
-<h2 class="sec" id="khac">Các câu khác trong đề cương (không có trên slide kỳ này)</h2>
-<article class="q extra" id="x6-c4" data-pts="6"><header><div class="tag">Câu 4 · 6 điểm</div><h3>Phân tích cơ sở lý luận của Nguyên tắc Phát triển? ĐCSVN đã vận dụng nguyên tắc này như thế nào trong thời kỳ đổi mới?</h3></header><details class="rubric" open><summary>Dàn ý &amp; thang điểm</summary><ul><p class="li l1">Nguyên tắc Phát triển ( yêu cầu) <span class="score">1đ</span></p>
+<p class="ex"><strong>Mối quan hệ:</strong> không có triệu chứng (cảm tính) thì không thể chẩn đoán; ngược lại, nhờ kiến thức y học (lý tính), bác sĩ biết phải kiểm tra những dấu hiệu nào. Chẩn đoán đúng hay sai được kiểm nghiệm qua quá trình điều trị (thực tiễn).</p></div><a class="top" href="#top">Về đầu trang</a></article>
+<h2 class="sec" id="khac">Các câu khác trong đề cương</h2><p class="sec-note">Những câu này không có trên slide kỳ này, giữ lại để tham khảo.</p>
+<article class="q extra" id="x6-c4" data-pts="6"><header class="qhead"><span class="qnum" aria-hidden="true">4</span><div><p class="qmeta">Câu 4, 6 điểm</p><h3>Phân tích cơ sở lý luận của Nguyên tắc Phát triển? ĐCSVN đã vận dụng nguyên tắc này như thế nào trong thời kỳ đổi mới?</h3></div></header><details class="rubric" open><summary>Dàn ý chấm điểm</summary><ul><p class="li l1">Nguyên tắc Phát triển ( yêu cầu) <span class="score">1đ</span></p>
 <p class="li l1">Cơ sở lý luận: Nội dung Nly về Phát triển</p>
 <p class="li l1">Nội dung Nly về Phát triển <span class="score">4đ</span></p>
 <li class="l2">Khái niệm &amp; Phân tích khái niệm Phát triển<span class="score">1đ</span></li>
@@ -414,7 +487,7 @@ mark{background:#ffe27a;color:inherit;border-radius:3px;padding:0 1px}
 <p class="li l1">Sự vận dụng của ĐCSVN <span class="score">1đ</span></p>
 <li class="l2">Đổi mới toàn diện: C….</li>
 <li class="l2">Xác định khâu then chốt tập trung giải quyết tạo tiền đề …</li>
-<li class="l2">Thành quat đổi mới</li></ul></details><div class="ans-label">Bài làm</div><div class="ans"><p class="li l1">Cơ sở lý luận : nguyên tắc phát triển trong hoạt động nhận thức và hoạt động thực tiễn là một trong những nguyên tắc phương pháp luận cơ bản , quan trọng của phép biện chứng duy vật .Cơ sở lý luận của Nguyên tắc phát triển chính là nội dung nguyên lý về sự phát triển</p>
+<li class="l2">Thành quat đổi mới</li></ul></details><h4 class="ans-label">Bài làm</h4><div class="ans"><p class="li l1">Cơ sở lý luận : nguyên tắc phát triển trong hoạt động nhận thức và hoạt động thực tiễn là một trong những nguyên tắc phương pháp luận cơ bản , quan trọng của phép biện chứng duy vật .Cơ sở lý luận của Nguyên tắc phát triển chính là nội dung nguyên lý về sự phát triển</p>
 <p>Nội dung nguyên lý về phát triển:</p>
 <p class="li l1">Khái niệm về sự phát triển: là phạm trù triết học dùng để chỉ quá trình vận động từ thấp tới cao , từ kém hoàn thiện đến hoàn thiện hơn, Từ chất cũ đến chất mới ở trình độ cao hơn. Phát triển chính là sự ra đời của cái mới ,cái cách mạng và phù hợp thay thế cho cái cũ ,cái đã lỗi thời lạc hậu không còn phù hợp. Ví dụ quá trình biến đổi của các giống loài từ bậc thấp đến bậc cao., sự nghiệp của chế độ xã hội ( nguyên thủy Đến chiếm hữu nô lệ đến phong kiến đến 4 bản chủ nghĩa và cộng sản chủ nghĩa; Sự tiến triển của các công cụ sản xuất, sự biến đổi của các hình thức+ đồng người ( Từ thị tộc đến bộ lạc đến bộ tộc đến dân tộc)</p>
 <p>Lưu ý :khuynh hướng chung của sự phát triển của thế giới là đi lên điều đó không nhất mọi svat đều phát triển đi lên .ví dụ khuynh hướng chung của nền kinh tế việt nam là phát triển đi lên</p>
@@ -438,14 +511,14 @@ mark{background:#ffe27a;color:inherit;border-radius:3px;padding:0 1px}
 <p class="li l1">Để phát triển đất nước , Đảng ta đã chủ trương , khuyến khích phát triển tất cả các thành phần kinh tế, tạo điều kiện cho các doanh nghipeje khởi nghiệp và phát triển với các ưu đãi về thuế , thuê mặt bằng , hạ tầng,...</p>
 <p class="li l1">Xây dựng chiến lược , quy hoạch , kế hoạch mục tiêu ,... phát triển đất nước bền vững , sáng tạo trên mọi lĩnh vực , bao trùm đến năm 2030 , tầm nhìn đến năm 2045.</p>
 <p class="li l1">Luôn xem xét vấn đề trên cơ sở sự phát triển , tiên đoán tương lai, khuyến khích tạo điều kiện cho giáo dục , nâng cao trình độ người lao động.</p>
-<p class="li l1">Thành quả đổi mới: ví dụ: ĐCSVN đã vận dụng nguyên tắc phát triển một cách đúng đắn, sáng tạo, linh hoạt trong thời kỳ đổi mới. Thực tiễn khách quan và xu hướng của thế giới đòi hỏi ĐCSVN phải đổi mới trên mọi lĩnh vực để phát triển đất nước. Do Đảng ta luôn xác định được khâu then chốt, tập trung giải quyết các vấn đề cụ thể trong từng khía cạnh nên trong công cuộc đổi mới toàn diện đất nước thời gian vừa qua đã đạt được nhiều thành tựu đáng kể trên mọi lĩnh vực: Về kinh tế, liên tiếp từ năm 2016 - 2019, Việt Nam đứng trong top 10 nước tăng trưởng cao nhất thế giới, là một trong 16 nền kinh tế mới nổi thành công nhất, bình quân thu nhập đầu người đạt khoảng 2.750 USD/năm. Về chính trí ngoại giao, Việt Nam gia nhập WTO, thiết lập được 30 đối tác chiến lược ,có quan hệ ngoại giao, kinh tế với hơn 180 quốc gia và vùng lãnh thổ. Về y tế đạt tiến bộ lớn, làm chủ nhiều công nghệ, kĩ thuật hiện đại, kiểm soát đc đại dịch COVID-19, . . . Tuy nhiên, bên cạnh những thành tựu, công cuộc đổi mới đất nước vẫn còn nhiều tồn tại.</p></div><a class="top" href="#top">↑ Lên đầu</a></article>
-<article class="q extra" id="x6-c5" data-pts="6"><header><div class="tag">Câu 5 · 6 điểm</div><h3>Phân tích nội dung quy luật thống nhất và đấu tranh các mặt đối lập ?Ý nghĩa phương pháp luận của việc nghiên cứu quy luật này?</h3></header><details class="rubric" open><summary>Dàn ý &amp; thang điểm</summary><ul><p class="li l1">Vị trí và vai trò của quy luật</p>
+<p class="li l1">Thành quả đổi mới: ví dụ: ĐCSVN đã vận dụng nguyên tắc phát triển một cách đúng đắn, sáng tạo, linh hoạt trong thời kỳ đổi mới. Thực tiễn khách quan và xu hướng của thế giới đòi hỏi ĐCSVN phải đổi mới trên mọi lĩnh vực để phát triển đất nước. Do Đảng ta luôn xác định được khâu then chốt, tập trung giải quyết các vấn đề cụ thể trong từng khía cạnh nên trong công cuộc đổi mới toàn diện đất nước thời gian vừa qua đã đạt được nhiều thành tựu đáng kể trên mọi lĩnh vực: Về kinh tế, liên tiếp từ năm 2016 - 2019, Việt Nam đứng trong top 10 nước tăng trưởng cao nhất thế giới, là một trong 16 nền kinh tế mới nổi thành công nhất, bình quân thu nhập đầu người đạt khoảng 2.750 USD/năm. Về chính trí ngoại giao, Việt Nam gia nhập WTO, thiết lập được 30 đối tác chiến lược ,có quan hệ ngoại giao, kinh tế với hơn 180 quốc gia và vùng lãnh thổ. Về y tế đạt tiến bộ lớn, làm chủ nhiều công nghệ, kĩ thuật hiện đại, kiểm soát đc đại dịch COVID-19, . . . Tuy nhiên, bên cạnh những thành tựu, công cuộc đổi mới đất nước vẫn còn nhiều tồn tại.</p></div><a class="top" href="#top">Về đầu trang</a></article>
+<article class="q extra" id="x6-c5" data-pts="6"><header class="qhead"><span class="qnum" aria-hidden="true">5</span><div><p class="qmeta">Câu 5, 6 điểm</p><h3>Phân tích nội dung quy luật thống nhất và đấu tranh các mặt đối lập ?Ý nghĩa phương pháp luận của việc nghiên cứu quy luật này?</h3></div></header><details class="rubric" open><summary>Dàn ý chấm điểm</summary><ul><p class="li l1">Vị trí và vai trò của quy luật</p>
 <p class="li l1"><strong>Nội dung quy luật</strong></p>
 <p class="li l1">Khái niệm <span class="score">2.5đ</span></p>
 <li class="l2">Mặt đối lập, Thống nhất MĐL, Đấu tranh MĐL</li>
 <li class="l2">Mâu thuẫn ( Định nghĩa, Tính chất)</li>
 <p class="li l1">Mâu thuẫn là nguồn gốc động lực bên ytrong của sự phát triển (2,5)</p>
-<p class="li l1">Ý nghĩa phương pháp luận <span class="score">1đ</span>(3 ý)</p></ul></details><div class="ans-label">Bài làm</div><div class="ans"><p class="li l1">Vị trí và vai trò của quy luật: là một trong 3 quy luật cơ bản của phép biện chứng duy vật ,chỉ ra nguồn gốc và động lực cơ bản phổ biến của sự vận động và phát triển :đó chính là mâu thuẫn khách quan vốn có của sự vật. Đây cũng là quy luật cơ bản nhất là hạt nhân của phép biện chứng được lênin khẳng định nếu nguyên lý phát triển chỉ ra khuynh hướng thì quy luật này sẽ vạch rõ nguồn gốc động lực thật sự của mọi quá trình vận động và phát triển trong thế giới khách quan</p>
+<p class="li l1">Ý nghĩa phương pháp luận <span class="score">1đ</span>(3 ý)</p></ul></details><h4 class="ans-label">Bài làm</h4><div class="ans"><p class="li l1">Vị trí và vai trò của quy luật: là một trong 3 quy luật cơ bản của phép biện chứng duy vật ,chỉ ra nguồn gốc và động lực cơ bản phổ biến của sự vận động và phát triển :đó chính là mâu thuẫn khách quan vốn có của sự vật. Đây cũng là quy luật cơ bản nhất là hạt nhân của phép biện chứng được lênin khẳng định nếu nguyên lý phát triển chỉ ra khuynh hướng thì quy luật này sẽ vạch rõ nguồn gốc động lực thật sự của mọi quá trình vận động và phát triển trong thế giới khách quan</p>
 <h4>Nội dung của quy luật:</h4>
 <p class="li l1">Các khái niệm:</p>
 <p class="li l2">Mặt đối lập: Dùng để chỉ những mặt, những thuộc tính, những khuynh hướng vận động trá tồn tại một cách khách quan trong tự nhiên,, xã hội và 4 duy. Sự tồn tại của các mặt đối lập là khách quan và là phổ biến trong thế giới. Theo triết học duy vật biện chứng của engels thì tất cả sự vật phải hiện tượng trên thế giới đều chứa đựng những mặt trái ngược nhau., ví dụ trong nguyên tử có điện tử và hạt nhân hay trong sinh vật thì có sự đồng hóa và dị hóa phải trong kinh tế thị trường có cung và cầu. Những mặt trái ngược nhau đó trong phép biện chứng duy vật gọi là mặt độc lập.</p>
@@ -466,8 +539,8 @@ mark{background:#ffe27a;color:inherit;border-radius:3px;padding:0 1px}
 <h4>Ý nghĩa phương pháp luận:</h4>
 <p class="li l1">Tôn trọng mâu thuẫn, phát hiện mâu thuẫn, từ đó tìm phương pháp giải quyết phù hợp, thúc đẩy sự phát triển</p>
 <p class="li l1">Phân tích mâu thuẫn cụ thể trong trường hợp cụ thể: Bản chất của sự vật khác nhau, quá trình khác nhau, mâu thuẫn khác nhau, từ đó có cách giải quyết khác nhau, tránh máy móc</p>
-<p class="li l1">Muốn thay đổi bản chất của sự vật thì phải giải quyết mâu thuẫn= đấu tranh giữa các mặt đối lập, không điều hòa, nóng vội hay bảo thủ</p></div><a class="top" href="#top">↑ Lên đầu</a></article>
-<article class="q extra" id="x6-c14" data-pts="6"><header><div class="tag">Câu 14 · 6 điểm</div><h3>Phân tích nội dung quy luật về sự phù hợp của QHSX với trình độ phát triển của LLSX? Đảng CSVN đã vận dụng quy luật này như thế nào trong thời kỳ đổi mới?</h3></header><details class="rubric" open><summary>Dàn ý &amp; thang điểm</summary><ul><p class="li l1">Định nghĩa <span class="score">2đ</span></p>
+<p class="li l1">Muốn thay đổi bản chất của sự vật thì phải giải quyết mâu thuẫn= đấu tranh giữa các mặt đối lập, không điều hòa, nóng vội hay bảo thủ</p></div><a class="top" href="#top">Về đầu trang</a></article>
+<article class="q extra" id="x6-c14" data-pts="6"><header class="qhead"><span class="qnum" aria-hidden="true">14</span><div><p class="qmeta">Câu 14, 6 điểm</p><h3>Phân tích nội dung quy luật về sự phù hợp của QHSX với trình độ phát triển của LLSX? Đảng CSVN đã vận dụng quy luật này như thế nào trong thời kỳ đổi mới?</h3></div></header><details class="rubric" open><summary>Dàn ý chấm điểm</summary><ul><p class="li l1">Định nghĩa <span class="score">2đ</span></p>
 <li class="l2">LLSX? Kết cấu LLSX?</li>
 <li class="l2">QHSX ? Kết cấu QHSX?</li>
 <li class="l2">Trình độ của LLSX?</li>
@@ -476,7 +549,7 @@ mark{background:#ffe27a;color:inherit;border-radius:3px;padding:0 1px}
 <li class="l2">sự tác động trở lại của QHSX</li>
 <p class="li l1">Sự vận dụng của ĐCSVN <span class="score">1đ</span></p>
 <li class="l2">Trước đổi mới</li>
-<li class="l2">Từ khi đổi mới đến nay: (Phát triển LLSX ? thay đổi QHSX cho phù hợp?)</li></ul></details><div class="ans-label">Bài làm</div><div class="ans"><h4><span class="n">1.</span> Khái niệm và kết cấu</h4>
+<li class="l2">Từ khi đổi mới đến nay: (Phát triển LLSX ? thay đổi QHSX cho phù hợp?)</li></ul></details><h4 class="ans-label">Bài làm</h4><div class="ans"><h4><span class="n">1.</span> Khái niệm và kết cấu</h4>
 <p>Lực lượng sản xuất: Là sự kết hợp giữa người lao động với tư liệu sản xuất, tạo ra sức sản xuất và năng lực thực tiễn làm biến đổi các đối tượng vật chất của giới tự nhiên theo nhu cầu nhất định của con người và xã hội.</p>
 <p>Kết cấu LLSX</p>
 <p class="li l1">Người lao động: là con người có tri thức, kinh nghiệm, kỹ năng lao động và năng lực sáng tạo nhất định trong quá trình sản xuất của xã hội. Người lao động là chủ thể sáng tạo, đồng thời là chủ thể tiêu dùng của mọi của cải vật chất của xã hội. Đây là nguồn lực cơ bản, vô tận và đặc biệt của sản xuất.</p>
@@ -512,8 +585,8 @@ mark{background:#ffe27a;color:inherit;border-radius:3px;padding:0 1px}
 <p class="li l2">Phát triển LLSX: Đẩy mạnh công nghiệp hóa, hiện đại hóa, phát triển công nghệ ứng dụng vào sản xuất và nâng cao dân trí, phát triển nguồn nhân lực, đặc biệt là nguồn nhân lực chất lượng cao.</p>
 <p class="li l2">Thay đổi QHSX: Xây dựng hình thức sở hữu đa dạng: sở hữu tư nhân, sở hữu tư nhân tư bản nhà nước, sở hữu vốn đầu tư nước ngoài,... Tổ chức lại các hình thức kinh tế nhà nước, xây dựng thành các tập đoàn, tổng công ty nhà nước mạnh. Tiến hành cổ phần hóa và tái cơ cấu các tập đoàn kinh tế lớn, các tổ chức tín dụng lớn của nhà nước cho phù hợp với trình độ phát triển của LLSX.</p>
 <p>(Giai đoạn từ năm 1986 trở lại đây, Đảng và nhà nước ta đã nhận thức được rằng cần phải đổi mới toàn diện nền kinh tế, từng bước đổi mới về chính trị, cụ thể chúng ta cần đẩy mạnh phát triển lực lượng, thực hiện công nghiệp hóa hiện đại hóa đất nước từ đó xây dựng cơ sở vật chất kỹ thuật, đẩy mạnh sự nghiệp công nghiệp hóa hiện đại hóa nông nghiệp nông thôn, phát triển nền kinh tế tri thức, nâng cao mức cạnh tranh thị trường. Tiếp tục thực hiện cải tạo quan hệ sản xuất, nhất là về quan hệ sở hữu, chúng ta thực hiện đa dạng hóa hình thức sở hữu bao gồm sở hữu nhà nước, sở hữu tập thể, sở hữu tư nhân và sở hữu hỗn hợp. Về kinh tế, Đảng ta chủ trương phát triển nền kinh tế hàng hóa đa thành phần, chuyển dịch theo cơ chế thị trường với sự quản lý của nhà nước theo định hướng Xã hội chủ nghĩa. Doanh nghiệp và hàng hoá dịch vụ chủ động hội nhập quốc một cách tích cực, lĩnh hội những thành tựu về khoa học công nghệ. Bên cạnh đó, về mặt tổ chức quản lý chúng ta đã xóa bỏ cơ chế kế hoạch hóa tập trung quan liêu bao cấp và chuyển sang cơ chế thị trường, quá trình sản xuất kinh doanh đều tuân theo các quy luật của thị trường và do thị trường điều chứ không dựa vào ý muốn chủ quan để thay cho các quy luật của thị trường. Về mặt phân phối, từ khi đổi mới hiện nay, nước ta đã thực hiện nhiều hình thức phân phối trong đó lấy phân phối theo lao động làm cơ bản từ đó đẩy mạnh phát triển lực lượng sản xuất, từng bước cải tạo quan hệ sản xuất dẫn tới quan hệ sản xuất dần dần phù hợp với trình độ phát triển của lực lượng sản xuất làm cho kinh tế ngày càng phát triển, đời sống nhân dân được nâng cao, mức sống của nhân dân ngày càng được cải thiện.</p>
-<p>Điều đó cho thấy rằng quy luật giữa quan hệ sản xuất với trình độ phát triển của lực lượng sản xuất cần phải căn cứ vào điều kiện hoàn cảnh thực tiễn của Việt Nam để xây dựng và phát triển sao cho phù hợp. Đây được coi là một trong những quy luật quan trọng nhất và chính sự vận động nội tại của quy luật này mà làm cho các hình thái kinh tế xã hội vận động thay thế nhau từ thấp đến cao, vậy nên cần phải nhận thức đúng đắn quy luật QHSX phù hợp với trình độ phát triển của LLSX để vận dụng vào quá trình đổi mới kinh tế, xã hội ở nước ta).</p></div><a class="top" href="#top">↑ Lên đầu</a></article>
-<article class="q extra" id="x6-c15" data-pts="6"><header><div class="tag">Câu 15 · 6 điểm</div><h3>Phân tích mối quan hệ biện chứng giữa tồn tại xã hội và ý thức xã hội? Đảng Cộng Sản Việt Nam đã vận dụng mối quan hệ này như thế nào trong thời kỳ đổi mới?</h3></header><details class="rubric" open><summary>Dàn ý &amp; thang điểm</summary><ul><p class="li l1">Khái niệm và kết cấu của TTXH &amp; YTXH <span class="score">1.5đ</span></p>
+<p>Điều đó cho thấy rằng quy luật giữa quan hệ sản xuất với trình độ phát triển của lực lượng sản xuất cần phải căn cứ vào điều kiện hoàn cảnh thực tiễn của Việt Nam để xây dựng và phát triển sao cho phù hợp. Đây được coi là một trong những quy luật quan trọng nhất và chính sự vận động nội tại của quy luật này mà làm cho các hình thái kinh tế xã hội vận động thay thế nhau từ thấp đến cao, vậy nên cần phải nhận thức đúng đắn quy luật QHSX phù hợp với trình độ phát triển của LLSX để vận dụng vào quá trình đổi mới kinh tế, xã hội ở nước ta).</p></div><a class="top" href="#top">Về đầu trang</a></article>
+<article class="q extra" id="x6-c15" data-pts="6"><header class="qhead"><span class="qnum" aria-hidden="true">15</span><div><p class="qmeta">Câu 15, 6 điểm</p><h3>Phân tích mối quan hệ biện chứng giữa tồn tại xã hội và ý thức xã hội? Đảng Cộng Sản Việt Nam đã vận dụng mối quan hệ này như thế nào trong thời kỳ đổi mới?</h3></div></header><details class="rubric" open><summary>Dàn ý chấm điểm</summary><ul><p class="li l1">Khái niệm và kết cấu của TTXH &amp; YTXH <span class="score">1.5đ</span></p>
 <p class="li l1">Nội dung mối quan hệ tồn tại xã hội và ý thức xã hội <span class="score">4đ</span></p>
 <li class="l2">Vai trò quyết định của tồn tại xã hội đối với ý thức xã hội <span class="score">1đ</span></li>
 <li class="l2">Tính độc lập tương đối của ý thức xã hội (5 biểu hiện) <span class="score">3đ</span></li>
@@ -522,7 +595,7 @@ mark{background:#ffe27a;color:inherit;border-radius:3px;padding:0 1px}
 <li class="l2">Phát triển đời sống tinh thần xã hội (giáo dục, khoa học, đạo đức, pháp quyền…)</li>
 <li class="l1">Tồn tại tại xã hội và ý thức xã hội là hai phương diện thống nhất biện chứng của đời sống xã hội. Vì vậy công cuộc cải tạo xã hội cũ, xây dựng xã hội mới phải được tiến hành đồng thời trên cả hai mặt tồn tại xã hội và ý thức xã hội. Cần thấy răng thay đổi tôn tại xã hội là điều kiện cơ bản nhất để thay đổi ý thức xã hội: mặt khác cũng cần thấy rằng không chỉ những biến đổi trong tồn tại xã hội mới tất yếu dẫn đến những thay đổi to lớn trong đời sống tinh thần của xã hội mà ngược lại,</li>
 <li class="l1">những tác động của đời sống tinh thần xã hội, với những điều kiện xác định c có thể tạo ra những bến đổi mạnh mẽ, sâu sắc trong tồn tại xã hội.</li>
-<li class="l1">Trong sự nghiệp cách mạng XHCN ở nước ta, một mặt chúng ta phải coi trọng cuộc cách mạng tư tưởng văn hoá, phát huy vai trò tác động tích cực của đời sống tinh thần xã hội đối với quá trình phát triển kinh tế và công nghiệp hoá, hiện đại hoá đất nước; Mặt khác phải tránh tái phạm sai lầm chủ quan duy ý chỉ trong việc xây dựng văn hoá xây dựng con người mới. Cần thấy rằng chỉ có thể thực sự tạo dựng được đời sống tình thần của xã hội XHCN trên cơ sở cải tạo triệt để phương thức sinh hoạt vật chất tiểu nông truyền thống và xác lập, phát triển được một phương thức sản xuất mới trên cơ sở thực hiện thành công sự nghiệp công nghiệp hoá, hiện đại hoá.</li></ul></details><div class="ans-label">Bài làm</div><div class="ans"><h4><span class="n">1.</span> Khái niệm và kết cấu</h4>
+<li class="l1">Trong sự nghiệp cách mạng XHCN ở nước ta, một mặt chúng ta phải coi trọng cuộc cách mạng tư tưởng văn hoá, phát huy vai trò tác động tích cực của đời sống tinh thần xã hội đối với quá trình phát triển kinh tế và công nghiệp hoá, hiện đại hoá đất nước; Mặt khác phải tránh tái phạm sai lầm chủ quan duy ý chỉ trong việc xây dựng văn hoá xây dựng con người mới. Cần thấy rằng chỉ có thể thực sự tạo dựng được đời sống tình thần của xã hội XHCN trên cơ sở cải tạo triệt để phương thức sinh hoạt vật chất tiểu nông truyền thống và xác lập, phát triển được một phương thức sản xuất mới trên cơ sở thực hiện thành công sự nghiệp công nghiệp hoá, hiện đại hoá.</li></ul></details><h4 class="ans-label">Bài làm</h4><div class="ans"><h4><span class="n">1.</span> Khái niệm và kết cấu</h4>
 <p>Tồn tại xã hội: là toàn bộ sinh hoạt vật chất và những điều kiện sinh hoạt vật chất của xã hội.</p>
 <p>Các yếu tố của tồn tại xã hội: Phương thức sản xuất vật chất, điều kiện tự nhiên, hoàn cảnh địa lý, dân số và mật độ dân số,… trong đó phương thức sản xuất vật chất là yếu tố cơ bản nhất.</p>
 <p>Ý thức xã hội: là mặt tinh thần của đời sống xã hội bao gồm các quan điểm, tư tưởng, tình cảm, truyền thống... của cộng đồng xã hội, nảy sinh từ tồn tại xã hội và phản ánh tồn tại xã hội trong những giai đoạn lịch sử nhất định. Ý thức XH được biểu hiện thông qua ý thức cá nhân.</p>
@@ -567,12 +640,12 @@ mark{background:#ffe27a;color:inherit;border-radius:3px;padding:0 1px}
 <p class="li l1">Phát triển đời sống tinh thần xã hội (Giáo dục, khoa học, đạo đức, pháp quyền...)</p>
 <p>Trong công cuộc đổi mới đất nước, xây dựng YTXH mới là vấn đề bức thiết. Xây dựng YTXH mới là sự nghiệp của toàn dân, dưới sự lãnh đạo của Đảng, trên cơ sở xây dựng và phát triển nền văn hóa tiên tiến, đậm đà bản sắc dân tọc, vận dụng sáng tạo và phát triển chủ nghĩa Mác – Lênin, tư tưởng Hồ Chí Minh, kết hợp chắt chẽ giữa xây dựng YTXH mới đáp ứng nhu cầu phát triển đất nước trên cả hai mặt đời sống tinh thần và đời sống vật chất trong thời kỳ đổi mới và hội nhập, kèm theo là chống những biểu hiện cản trở sự nghiệp xây dựng đó (ví dụ của những biểu hiện cản trở như: dao động về lý tưởng, mục tiêu và con đường phát triển của dân tộc; phủ nhận thành quả cách mạng và giá trị truyền thống của dân tộc…)</p>
 <p>Quán triệt nguyên tắc phương pháp luận trong sự nghiệp CM XHCN ở nước ta, một mặt phải coi trọng cuộc cách mạng tư tưởng văn hóa, phát huy vai trò tác động tích cực của đời sống tinh thần xã hội đối với quá trình phát triển kinh tế và CNH, HĐH đất nước; mặt khác phải tránh tái phạm sai lầm chủ quan duy ý chí trong việc xây dựng văn hóa, xây dựng con người mới. Cần thấy rằng chỉ có thể thực sự tạo dựng được đời sống tinh thần của XHCN trên cơ sở cải tạo triệt để phương thức sản xuất mới trên cơ sở thực hiện thành công sự nghiệp CNH, HĐH.</p>
-<p>Tính kế thừa của YTXH có ý nghĩa to lớn đối với sự nghiệp xây dựng nền văn hóa tinh thần của XHCN. Lênin nhấn mạnh rằng, văn hóa XHCN cần phải phát huy những thành tựu và truyền thống tốt đẹp nhất của nhân loại từ cổ chí kim trên cơ sở thế giới quan Mác xít. Nắm vững nguyên lý về tính kế thừa của YTXH có một ý nghĩa quan trọng đối với công cuộc đổi mới ở nước ta hiện nay trên lĩnh vực văn hóa, tư tưởng. Trong nền kinh tế thị trường và mở rộng giao lưu quốc tế, Đảng khẳng định: “Phát triển văn hóa dân tộc đi đổi với mở rộng giao lưu văn hóa với nước ngoài, vừa giữ gìn và phát huy bản sắc văn hóa dân tộc, vừa tiếp thu tinh hoa văn hóa thế giới”.</p></div><a class="top" href="#top">↑ Lên đầu</a></article>
-<article class="q extra" id="x4-c4" data-pts="4"><header><div class="tag">Câu 4 · 4 điểm</div><h3>Tính vượt trước của ý thức xã hội so với Tồn tại xã hội? Ý nghĩa của nó trong việc xây dựng đời sống tinh thần ở Việt Nam hiện nay?</h3></header><details class="rubric" open><summary>Dàn ý &amp; thang điểm</summary><ul><li class="l1">Khái niệm ý thức xã hội<span class="score">1đ</span></li>
+<p>Tính kế thừa của YTXH có ý nghĩa to lớn đối với sự nghiệp xây dựng nền văn hóa tinh thần của XHCN. Lênin nhấn mạnh rằng, văn hóa XHCN cần phải phát huy những thành tựu và truyền thống tốt đẹp nhất của nhân loại từ cổ chí kim trên cơ sở thế giới quan Mác xít. Nắm vững nguyên lý về tính kế thừa của YTXH có một ý nghĩa quan trọng đối với công cuộc đổi mới ở nước ta hiện nay trên lĩnh vực văn hóa, tư tưởng. Trong nền kinh tế thị trường và mở rộng giao lưu quốc tế, Đảng khẳng định: “Phát triển văn hóa dân tộc đi đổi với mở rộng giao lưu văn hóa với nước ngoài, vừa giữ gìn và phát huy bản sắc văn hóa dân tộc, vừa tiếp thu tinh hoa văn hóa thế giới”.</p></div><a class="top" href="#top">Về đầu trang</a></article>
+<article class="q extra" id="x4-c4" data-pts="4"><header class="qhead"><span class="qnum" aria-hidden="true">4</span><div><p class="qmeta">Câu 4, 4 điểm</p><h3>Tính vượt trước của ý thức xã hội so với Tồn tại xã hội? Ý nghĩa của nó trong việc xây dựng đời sống tinh thần ở Việt Nam hiện nay?</h3></div></header><details class="rubric" open><summary>Dàn ý chấm điểm</summary><ul><li class="l1">Khái niệm ý thức xã hội<span class="score">1đ</span></li>
 <li class="l1">Tính vượt trước:<span class="score">2đ</span></li>
 <li class="l2">Trong những điều kiện hoàn cảnh nhất định, tư tưởng con người - đặc biệt là tư tưởng tiên tiến khoa học có thể vượt trước sự phát triển tồn tại xã hội, dự báo tương lai,có tác dụng tổ chức chỉ đạo hoạt động thực tiễn.......ví dụ</li>
 <li class="l2">Sự vượt trước của YTXH chỉ có tác dụng khi nó phản ánh đúng những mối liên hệ bản chất, tất yếu, khách quan của TTXH.</li>
-<li class="l2">YTXH có khả năng vượt trước TTXH là do YTXH có tính độc lập tương đối, có khả năng phát huy tính sáng tạo trong quá trình phản ánh TTXH.</li></ul></details><div class="ans-label">Bài làm</div><div class="ans"><p>Tồn tại xã hội là toàn bộ sinh hoạt vật chất và những điều kiện sinh hoạt vật chất của xã hội.</p>
+<li class="l2">YTXH có khả năng vượt trước TTXH là do YTXH có tính độc lập tương đối, có khả năng phát huy tính sáng tạo trong quá trình phản ánh TTXH.</li></ul></details><h4 class="ans-label">Bài làm</h4><div class="ans"><p>Tồn tại xã hội là toàn bộ sinh hoạt vật chất và những điều kiện sinh hoạt vật chất của xã hội.</p>
 <p>Tồn tại xã hội bao gồm các yếu tố cơ bản là phương thức sản xuất vật chất, điều kiện tự nhiên, hoàn cảnh địa lý, dân số, mật độ dân số,.. trong đó phương thức sản xuất vật chất là yếu tố cơ bản nhất.</p>
 <p>Ý thức xã hội là mặt tinh thần của đời sống xã hội bao gồm tình cảm, phong tục, truyền thống, quan điểm, tư tưởng,. . . nảy sinh từ tồn tại xã hội và phản ánh tồn tại xã hội trong những giai đoạn phát triển.</p>
 <p>Kết cấu của ý thức xã hội:</p>
@@ -589,10 +662,10 @@ mark{background:#ffe27a;color:inherit;border-radius:3px;padding:0 1px}
 <p class="li l1">Ý nghĩa: <span class="score">1đ</span></p>
 <p class="li l2">YTXH mới đòi hỏi phát huy tính năng động, sáng tạo, tích cực của YTXH; phát huy nhân tố con người.</p>
 <p class="li l2">Trong sự nghiệp đổi mới toàn diện Đảng ta chủ trương: lấy việc phát huy nguồn lực con người làm yếu tố cơ bản cho sự phát triển bền vững. Khơi dậy trong nhân dân lòng yêu nước, ý chí quật cường, tài trí ......</p>
-<p class="li l2">Tính vượt trước của YTXH đòi hỏi khắc phục triệt để bệnh bảo thủ, trì trệ, thái độ tiêu cực thụ động, thiếu sáng tạo trong cuộc sống</p></div><a class="top" href="#top">↑ Lên đầu</a></article>
-<article class="q extra" id="x4-c6" data-pts="4"><header><div class="tag">Câu 6 · 4 điểm</div><h3>Trong kết cấu của LLSX yếu tố nào giữ vai trò quyết định nhất? Tại sao?</h3></header><details class="rubric" open><summary>Dàn ý &amp; thang điểm</summary><ul><li class="l1">Người lao động là yếu tố giữ vai trò quyết định nhất</li>
+<p class="li l2">Tính vượt trước của YTXH đòi hỏi khắc phục triệt để bệnh bảo thủ, trì trệ, thái độ tiêu cực thụ động, thiếu sáng tạo trong cuộc sống</p></div><a class="top" href="#top">Về đầu trang</a></article>
+<article class="q extra" id="x4-c6" data-pts="4"><header class="qhead"><span class="qnum" aria-hidden="true">6</span><div><p class="qmeta">Câu 6, 4 điểm</p><h3>Trong kết cấu của LLSX yếu tố nào giữ vai trò quyết định nhất? Tại sao?</h3></div></header><details class="rubric" open><summary>Dàn ý chấm điểm</summary><ul><li class="l1">Người lao động là yếu tố giữ vai trò quyết định nhất</li>
 <p class="li l1">LLSX ( Định nghĩa, Kết cấu LLSX) <span class="score">2đ</span></p>
-<p class="li l1">Lý giải tại sao? <span class="score">2đ</span></p></ul></details><div class="ans-label">Bài làm</div><div class="ans"><h4><strong>Lực lượng sản xuất</strong>: là sự kết hợp giữa người lao động với tư liệu sản xuất, tạo ra sức sản xuất và năng lực thực tiễn làm biến đổi các đối tượng vật chất của thế giới tự nhiên theo nhu cầu nhất định của con người và xã hội.</h4>
+<p class="li l1">Lý giải tại sao? <span class="score">2đ</span></p></ul></details><h4 class="ans-label">Bài làm</h4><div class="ans"><h4><strong>Lực lượng sản xuất</strong>: là sự kết hợp giữa người lao động với tư liệu sản xuất, tạo ra sức sản xuất và năng lực thực tiễn làm biến đổi các đối tượng vật chất của thế giới tự nhiên theo nhu cầu nhất định của con người và xã hội.</h4>
 <h4><strong>Kết cấu của lực lượng sản xuất bao gồm:</strong></h4>
 <p class="li l1">Người lao động: là con người có tri thức, kinh nghiệm, kỹ năng lao động và năng lực sáng tạo nhất định trong quá trình sản xuất của xã hội. Người lao động là chủ thể sáng tạo, đồng thời là chủ thể tiêu dùng mọi của cải vật chất của xã hội. Đây là nguồn lực cơ bản, vô tận và đặc biệt của sản xuất.</p>
 <p class="li l1">Tư liệu sản xuất: là điều kiện vật chất cần thiết để tổ chức sản xuất, bao gồm tư liệu lao động và đối tượng lao động.</p>
@@ -603,10 +676,10 @@ mark{background:#ffe27a;color:inherit;border-radius:3px;padding:0 1px}
 <h4><strong>Trong kết cấu của LLSX, người lao động là yếu tố giữ vai trò quyết định nhất, vì:</strong></h4>
 <p class="li l2">Người lao động là lực lượng cơ bản sáng tạo ra công cụ lao động và trực tiếp sử dụng công cụ lao động đê tạo ra của cải vật chất cho xã hội. Các giá trị và hiệu quả thực tế của công cụ lao động phụ thuộc vào trình độ thực tế sử dụng và sáng tạo của người lao động.</p>
 <p class="li l2">Người lao động là chủ thể của quá trình sản xuất, quyết định tới mục đích, nhiệm vụ, phương hướng ,quy mô, trình độ, năng suất, hiệu quả… của quá trình sản xuất.</p>
-<p class="li l2">Cùng với quá trình lao động sản xuất, sức mạnh và kỹ năng lao động của con người ngày càng tăng lên, đặc biệt là hàm lượng trí tuệ và làm cho họ trở thành yếu tố quyết định của lực lượng sản xuất xã hội .</p></div><a class="top" href="#top">↑ Lên đầu</a></article>
-<article class="q extra" id="x4-c7" data-pts="4"><header><div class="tag">Câu 7 · 4 điểm</div><h3>Trong kết cấu của LLSX yếu tố nào động nhất, cách mạng nhất? Tại sao?</h3></header><details class="rubric" open><summary>Dàn ý &amp; thang điểm</summary><ul><p class="li l1">CCLĐ là yếu tố động nhất, cách mạng nhất</p>
+<p class="li l2">Cùng với quá trình lao động sản xuất, sức mạnh và kỹ năng lao động của con người ngày càng tăng lên, đặc biệt là hàm lượng trí tuệ và làm cho họ trở thành yếu tố quyết định của lực lượng sản xuất xã hội .</p></div><a class="top" href="#top">Về đầu trang</a></article>
+<article class="q extra" id="x4-c7" data-pts="4"><header class="qhead"><span class="qnum" aria-hidden="true">7</span><div><p class="qmeta">Câu 7, 4 điểm</p><h3>Trong kết cấu của LLSX yếu tố nào động nhất, cách mạng nhất? Tại sao?</h3></div></header><details class="rubric" open><summary>Dàn ý chấm điểm</summary><ul><p class="li l1">CCLĐ là yếu tố động nhất, cách mạng nhất</p>
 <p class="li l1">LLSX ( Định nghĩa, Kết cấu LLSX) <span class="score">2đ</span></p>
-<p class="li l1">Lý giải tại sao? <span class="score">2đ</span></p></ul></details><div class="ans-label">Bài làm</div><div class="ans"><h4><strong>Lực lượng sản xuất</strong>: là sự kết hợp giữa người lao động với tư liệu sản xuất, tạo ra sức sản xuất và năng lực thực tiễn làm biến đổi các đối tượng vật chất của thế giới tự nhiên theo nhu cầu nhất định của con người và xã hội.</h4>
+<p class="li l1">Lý giải tại sao? <span class="score">2đ</span></p></ul></details><h4 class="ans-label">Bài làm</h4><div class="ans"><h4><strong>Lực lượng sản xuất</strong>: là sự kết hợp giữa người lao động với tư liệu sản xuất, tạo ra sức sản xuất và năng lực thực tiễn làm biến đổi các đối tượng vật chất của thế giới tự nhiên theo nhu cầu nhất định của con người và xã hội.</h4>
 <h4><strong>Kết cấu của lực lượng sản xuất bao gồm:</strong></h4>
 <p class="li l1">Người lao động: là con người có tri thức, kinh nghiệm, kỹ năng lao động và năng lực sáng tạo nhất định trong quá trình sản xuất của xã hội. Người lao động là chủ thể sáng tạo, đồng thời là chủ thể tiêu dùng mọi của cải vật chất của xã hội. Đây là nguồn lực cơ bản, vô tận và đặc biệt của sản xuất.</p>
 <p class="li l1">Tư liệu sản xuất: là điều kiện vật chất cần thiết để tổ chức sản xuất, bao gồm tư liệu lao động và đối tượng lao động.</p>
@@ -624,9 +697,9 @@ mark{background:#ffe27a;color:inherit;border-radius:3px;padding:0 1px}
 <p>trong sản xuất: tăng năng suất lao động nhưng giảm thời gian lao động, giảm công sức lao</p>
 <p>động...</p>
 <p class="li l2">Là yếu tố cách mạng vì sự thay đổi, phát triển của nó khiến LLSX phát triển không</p>
-<p>ngừng, kéo theo sự thay đổi QHSX, từ đó làm thay đổi PTSX.</p></div><a class="top" href="#top">↑ Lên đầu</a></article>
-<article class="q extra" id="x4-c8" data-pts="4"><header><div class="tag">Câu 8 · 4 điểm</div><h3>Tại sao khoa học là LLSX trực tiếp của xã hội hiện nay? Cho ví dụ ?</h3></header><details class="rubric" open><summary>Dàn ý &amp; thang điểm</summary><ul><p class="li l1">LLSX ( Định nghĩa, Kết cấu LLSX) <span class="score">2đ</span></p>
-<p class="li l1">Lý giải tại sao? Ví dụ <span class="score">2đ</span></p></ul></details><div class="ans-label">Bài làm</div><div class="ans"><h4><strong>Lực lượng sản xuất</strong>: là sự kết hợp giữa người lao động với tư liệu sản xuất, tạo ra sức sản xuất và năng lực thực tiễn làm biến đổi các đối tượng vật chất của thế giới tự nhiên theo nhu cầu nhất định của con người và xã hội.</h4>
+<p>ngừng, kéo theo sự thay đổi QHSX, từ đó làm thay đổi PTSX.</p></div><a class="top" href="#top">Về đầu trang</a></article>
+<article class="q extra" id="x4-c8" data-pts="4"><header class="qhead"><span class="qnum" aria-hidden="true">8</span><div><p class="qmeta">Câu 8, 4 điểm</p><h3>Tại sao khoa học là LLSX trực tiếp của xã hội hiện nay? Cho ví dụ ?</h3></div></header><details class="rubric" open><summary>Dàn ý chấm điểm</summary><ul><p class="li l1">LLSX ( Định nghĩa, Kết cấu LLSX) <span class="score">2đ</span></p>
+<p class="li l1">Lý giải tại sao? Ví dụ <span class="score">2đ</span></p></ul></details><h4 class="ans-label">Bài làm</h4><div class="ans"><h4><strong>Lực lượng sản xuất</strong>: là sự kết hợp giữa người lao động với tư liệu sản xuất, tạo ra sức sản xuất và năng lực thực tiễn làm biến đổi các đối tượng vật chất của thế giới tự nhiên theo nhu cầu nhất định của con người và xã hội.</h4>
 <h4><strong>Kết cấu của lực lượng sản xuất bao gồm:</strong></h4>
 <p class="li l1">Người lao động: là con người có tri thức, kinh nghiệm, kỹ năng lao động và năng lực sáng tạo nhất định trong quá trình sản xuất của xã hội. Người lao động là chủ thể sáng tạo, đồng thời là chủ thể tiêu dùng mọi của cải vật chất của xã hội. Đây là nguồn lực cơ bản, vô tận và đặc biệt của sản xuất.</p>
 <p class="li l1">Tư liệu sản xuất: là điều kiện vật chất cần thiết để tổ chức sản xuất, bao gồm tư liệu lao động và đối tượng lao động.</p>
@@ -653,9 +726,9 @@ mark{background:#ffe27a;color:inherit;border-radius:3px;padding:0 1px}
 <p>cảnh báo nguy hiểm, lái tự động,...; Hay khoa học làm xuất hiện những nguyên liệu mới</p>
 <p>như vật liệu nano, năng lượng mới như địa nhiệt, hạt nhân,...</p>
 <p class="li l2">Tri thức khoa học giúp phát triển trí lực của người lao động hiện đại, tạo ra những năng</p>
-<p>lực lao động, kỹ xảo lao động và tri thức quản lý cho người lao động.</p></div><a class="top" href="#top">↑ Lên đầu</a></article>
-<article class="q extra" id="x4-c9" data-pts="4"><header><div class="tag">Câu 9 · 4 điểm</div><h3>Phân tích sự đối lập giữa phương pháp biện chứng và phương pháp siêu hình và ý nghĩa của hai phương pháp tư duy đó.</h3></header><details class="rubric" open><summary>Dàn ý &amp; thang điểm</summary><ul><li class="l1">Phương pháp biện chứng (Sơ lược LS hình thành, phát triển; Bản chất và ý nghĩa) <span class="score">2đ</span></li>
-<li class="l1">Phương pháp siêu hình (Sơ lược LS hình thành, phát triển; bản chất và ý nghĩa) <span class="score">2đ</span></li></ul></details><div class="ans-label">Bài làm</div><div class="ans"><h4><em><strong>Sự đối lập giữa hai phương pháp tư duy</strong></em></h4>
+<p>lực lao động, kỹ xảo lao động và tri thức quản lý cho người lao động.</p></div><a class="top" href="#top">Về đầu trang</a></article>
+<article class="q extra" id="x4-c9" data-pts="4"><header class="qhead"><span class="qnum" aria-hidden="true">9</span><div><p class="qmeta">Câu 9, 4 điểm</p><h3>Phân tích sự đối lập giữa phương pháp biện chứng và phương pháp siêu hình và ý nghĩa của hai phương pháp tư duy đó.</h3></div></header><details class="rubric" open><summary>Dàn ý chấm điểm</summary><ul><li class="l1">Phương pháp biện chứng (Sơ lược LS hình thành, phát triển; Bản chất và ý nghĩa) <span class="score">2đ</span></li>
+<li class="l1">Phương pháp siêu hình (Sơ lược LS hình thành, phát triển; bản chất và ý nghĩa) <span class="score">2đ</span></li></ul></details><h4 class="ans-label">Bài làm</h4><div class="ans"><h4><em><strong>Sự đối lập giữa hai phương pháp tư duy</strong></em></h4>
 <div class="tbl-wrap"><table><tr><th><strong>Phương pháp siêu hình</strong></th><th><strong>Phương pháp biện chứng</strong></th></tr><tr><td>Nhận thức đối tượng ở trạng thái cô lập, tách rời, không có mối liên hệ với nhau.</td><td>Nhận thức đối tượng trong mối liên hệ phổ biến vốn có của nó.</td></tr><tr><td>Nhận thức đối tượng ở trạng thái tĩnh, thừa nhận sự biến đổi về lượng, về các hiện tượng bên ngoài, nguyên nhân của sự biến đổi nằm ở bên ngoài sự vật</td><td>Nhận thức đối tượng ở trạng thái vận động, biến đổi, phát triển không ngừng cả về mặt lượng và chất. Nguồn gốc của sự phát triển là giải quyết những mâu thuẫn nội tại của bản thân sự vật.</td></tr><tr><td>Phương pháp siêu hình có vai trò to lớn trong việc giải quyết các vấn đề có liên quan tới cơ học cổ điển nhưng hạn chế khi giải quyết các vấn đề về vận động, liên hệ.</td><td>Phương pháp tư duy biện chứng là công cụ hữu hiệu giúp con người nhận thức và cải tạo thế giới</td></tr></table></div>
 <h4><em><strong>b. Các hình thức của phép biện chứng trong lịch sử.</strong></em></h4>
 <p class="li l1"><em>Phép biện chứng tự phát thời cổ đại</em>: Đã thấy được mối liên hệ, sự sinh thành, phát triển của sự vật, của vũ trụ, nhưng chỉ ở trực quan, chưa có các kết quả của nghiên cứu và thực nghiệm khoa học chứng minh.</p>
@@ -673,15 +746,15 @@ mark{background:#ffe27a;color:inherit;border-radius:3px;padding:0 1px}
 <p class="li l1">Bản chất:</p>
 <p class="li l2">Nhận thức đối tượng ở trạng thái cô lập, tách rời đối tượng ra khỏi các quan hệ được xem xét và coi các mặt đối lập với nhau có một ranh giới tuyệt đối.</p>
 <p class="li l2">Nhận thức đối tượng trong trạng thái tĩnh tại không vận động, không phát sinh phát triển. Nếu có biến đổi chỉ là sự biến đổi về số lượng, về các hiện tượng bên ngoài. Nguyên nhân của sự biến đổi nằm bên ngoài đối tượng.</p>
-<p class="li l1">Vai trò: Phương pháp tư duy siêu hình có công lớn trong việc giải quyết các vấn đề có liên quan đến cơ học cổ điển nhưng còn hạn chế khi giải quyết các vấn đề về vận động và các mối liên hệ.</p></div><a class="top" href="#top">↑ Lên đầu</a></article>
-<article class="q extra" id="x4-c10" data-pts="4"><header><div class="tag">Câu 10 · 4 điểm</div><h3>Tại sao ý thức xã hội thường lạc hậu hơn so với tồn tại xã hội? Cho ví dụ chứng minh?</h3></header><details class="rubric" open><summary>Dàn ý &amp; thang điểm</summary><ul><p class="li l1">Định nghĩa: TTXH &amp; YTXH <span class="score">1đ</span></p>
+<p class="li l1">Vai trò: Phương pháp tư duy siêu hình có công lớn trong việc giải quyết các vấn đề có liên quan đến cơ học cổ điển nhưng còn hạn chế khi giải quyết các vấn đề về vận động và các mối liên hệ.</p></div><a class="top" href="#top">Về đầu trang</a></article>
+<article class="q extra" id="x4-c10" data-pts="4"><header class="qhead"><span class="qnum" aria-hidden="true">10</span><div><p class="qmeta">Câu 10, 4 điểm</p><h3>Tại sao ý thức xã hội thường lạc hậu hơn so với tồn tại xã hội? Cho ví dụ chứng minh?</h3></div></header><details class="rubric" open><summary>Dàn ý chấm điểm</summary><ul><p class="li l1">Định nghĩa: TTXH &amp; YTXH <span class="score">1đ</span></p>
 <p class="li l1">Lý giải tại sao? <span class="score">1.5đ</span></p>
 <li class="l1">Lịch sử xã hội loài người cho thấy, nhiều khi xã hội cũ đã mất đi rất lâu rồi, song ý thức xã hội do xã hội đó sản sinh ra vẫn tiếp tục tồn tại. Tính lạc hậu tương đối của ý thức xã hội so với tồn tại xã hội có nguyên nhân cơ bản sau:</li>
 <li class="l1"><em>Trước hết</em>, do tác động mạnh mẽ và nhiều mặt trong hoạt động thực tiễn của con người nên tồn tại xã hội diễn ra với tốc độ nhanh hơn khả năng phản ánh của ý thức xã hội.</li>
 <li class="l1"><em>Thứ hai</em>, do sức mạnh của thói quen, tập quán, truyền thống và do cả tính bảo thủ của hình thái ý thức xã hội. Hơn nữa, những điều kiện tồn tại xã hội mới cũng chưa đủ để làm cho những thói quen, tập quán và truyền thống cũ hoàn toàn mất đi.</li>
 <li class="l1"><em>Thứ ba</em>, ý thức xã hội gắn liền với lợi ích của những tập đoàn người, của các giai cấp nào đó trong xã hội. Các tập đoàn hay giai cấp lạc hậu thường níu kéo, bám chặt vào những tư tưởng lạc hậu để bảo vệ và duy trì quyền lợi ích kỷ của họ, để chống lại các lực lượng tiến bộ trong xã hội.</li>
 <li class="l1">Vì vậy, muốn xây dựng xã hội mới thì nhất định phải từng bước xóa bỏ được những tàn dư, những tư tưởng và ý thức xã hội cũ song song với việc bồi đắp, xây dựng và phát triển ý thức xã hội mới.</li>
-<p class="li l1">Ví dụ và lý giải (1,5</p></ul></details><div class="ans-label">Bài làm</div><div class="ans"><p>Tồn tại xã hội là toàn bộ sinh hoạt vật chất và những điều kiện sinh hoạt vật chất của xã hội.</p>
+<p class="li l1">Ví dụ và lý giải (1,5</p></ul></details><h4 class="ans-label">Bài làm</h4><div class="ans"><p>Tồn tại xã hội là toàn bộ sinh hoạt vật chất và những điều kiện sinh hoạt vật chất của xã hội.</p>
 <p>Tồn tại xã hội bao gồm các yếu tố cơ bản là phương thức sản xuất vật chất, điều kiện tự nhiên, hoàn cảnh địa lý, dân số, mật độ dân số,.. trong đó phương thức sản xuất vật chất là yếu tố cơ bản nhất.</p>
 <p>Ý thức xã hội là mặt tinh thần của đời sống xã hội bao gồm tình cảm, phong tục, truyền thống, quan điểm, tư tưởng,. . . nảy sinh từ tồn tại xã hội và phản ánh tồn tại xã hội trong những giai đoạn phát triển.</p>
 <p>Kết cấu của ý thức xã hội:</p>
@@ -694,52 +767,61 @@ mark{background:#ffe27a;color:inherit;border-radius:3px;padding:0 1px}
 <p class="li l1">Ý thức xã hội gắn liền với lợi ích của những tập đoàn người, của các giai cấp nào đó trong xã hội. Các tập đoàn hay giai cấp lạc hậu thường níu kéo, bám chặt vào những tư tưởng lạc hậu để bảo vệ và duy trì quyền lợi ích kỉcủa họ, chống lại các lực lượng tiến bộ trong xã hội.</p>
 <p class="ex">VD: khoa học phát triển nhanh chóng nhưng ý thức con người chưa phát triển, còn nhiều phong tục tập quán lạc hậu.</p>
 <p>Vì vậy, muốn xây dựng xã hội mới thì nhất định phải từng bước xóa bỏ được những tàn dư, những tư tưởng và ý thức xã hội cũ song song với việc bồi đắp, xây dựng và phát triển ý thức xã hội mới. Tuy nhiên, khi thực hiện những nhiệmvụ này thì không được nóng vội, không được dùng các biện pháp hành chính như đã từng xảy ra ở các nước XHCN và cả ở nước ta nhiều năm trước đây.</p>
-<p class="ex">Ví dụ: Một số vùng quê ở Việt Nam tuy có điều kiện kinh tế phát triển nhưng vẫn có phong tục, tập quán lạc hậu như tảo hôn, trọng nam kinh nữ, những hủ tục trong văn hóa lễ hội, thờ cúng... Phong kiến dùng tôn giáo để thực thi quyền lực cai trị.</p></div><a class="top" href="#top">↑ Lên đầu</a></article>
-  <p class="nores ui" id="nores">Không tìm thấy câu nào khớp.</p>
+<p class="ex">Ví dụ: Một số vùng quê ở Việt Nam tuy có điều kiện kinh tế phát triển nhưng vẫn có phong tục, tập quán lạc hậu như tảo hôn, trọng nam kinh nữ, những hủ tục trong văn hóa lễ hội, thờ cúng... Phong kiến dùng tôn giáo để thực thi quyền lực cai trị.</p></div><a class="top" href="#top">Về đầu trang</a></article>
+  <p class="nores" id="nores">Không có câu nào chứa từ này. Thử từ khác, hoặc xoá ô tìm kiếm để hiện lại tất cả.</p>
+  <footer>Câu ghi "bổ sung" không có trong file đề cương gốc, bài làm được soạn thêm theo dàn ý trên slide. Nên đối chiếu với bài giảng trước khi học thuộc.</footer>
 </main>
 </div>
 <script>
 (function(){
-  const root=document.documentElement, LS=localStorage;
-  if(LS.theme) root.dataset.theme=LS.theme;
+  const root=document.documentElement;
+  let LS; try{LS=window.localStorage;LS.getItem('x');}catch(e){LS={getItem(){return null},setItem(){},removeItem(){}};}
+  if(LS.getItem('theme')) root.dataset.theme=LS.getItem('theme');
   else if(matchMedia('(prefers-color-scheme: dark)').matches) root.dataset.theme='dark';
-  let fs=+LS.fs||0; const applyFs=()=>{ if(fs) root.style.setProperty('--fs',fs+'px'); };
-  applyFs();
-  themeBtn.onclick=()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';LS.theme=root.dataset.theme;};
+  const syncTheme=()=>themeBtn.textContent=root.dataset.theme==='dark'?'Nền sáng':'Nền tối';
+  syncTheme();
+  themeBtn.onclick=()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';LS.setItem('theme',root.dataset.theme);syncTheme();};
+  let fs=+LS.getItem('fs')||0; const applyFs=()=>{ if(fs) root.style.setProperty('--fs',fs+'px'); }; applyFs();
   const cur=()=>parseFloat(getComputedStyle(root).getPropertyValue('--fs'));
-  fsUp.onclick=()=>{fs=Math.min(26,cur()+1);LS.fs=fs;applyFs();};
-  fsDown.onclick=()=>{fs=Math.max(14,cur()-1);LS.fs=fs;applyFs();};
+  fsUp.onclick=()=>{fs=Math.min(26,cur()+1);LS.setItem('fs',fs);applyFs();};
+  fsDown.onclick=()=>{fs=Math.max(14,cur()-1);LS.setItem('fs',fs);applyFs();};
   menuBtn.onclick=()=>document.body.classList.toggle('nav-open');
+  // chalk lines write in, one after another (once)
+  [...document.querySelectorAll('#boardList li')].forEach((li,i)=>{li.classList.add('chalk-line');li.style.animationDelay=(0.15+i*0.07)+'s';});
   const links=[...document.querySelectorAll('aside a[data-q]')];
+  const boardLinks=[...document.querySelectorAll('#boardList a[data-q]')];
   links.forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('nav-open')));
   const qs=[...document.querySelectorAll('article.q')];
-  const done=new Set(JSON.parse(LS.done||'[]'));
-  const mark=()=>links.forEach(a=>a.classList.toggle('done',done.has(a.dataset.q)));
+  const done=new Set(JSON.parse(LS.getItem('done2')||'[]'));
+  function mark(){
+    links.forEach(a=>a.classList.toggle('done',done.has(a.dataset.q)));
+    boardLinks.forEach(a=>a.classList.toggle('done',done.has(a.dataset.q)));
+    const n=boardLinks.filter(a=>done.has(a.dataset.q)).length, t=boardLinks.length;
+    marks.innerHTML=boardLinks.map(a=>`<i class="${done.has(a.dataset.q)?'on':''}"></i>`).join('');
+    tallyText.textContent=n===0?'Chưa đọc câu nào':n===t?`Đã đọc hết ${t} câu`:`Đã đọc ${n}/${t} câu`;
+  }
   mark();
-  // progress + active + done
   function onScroll(){
     const h=document.documentElement; progress.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
     let act=null;
     for(const q of qs){ if(q.classList.contains('hidden')) continue; const r=q.getBoundingClientRect();
       if(r.top<innerHeight*0.35) act=q.id;
-      if(r.bottom<innerHeight && r.bottom>0 && !done.has(q.id)){done.add(q.id);LS.done=JSON.stringify([...done]);mark();}
+      if(r.bottom<innerHeight && r.bottom>0 && r.height>200 && !done.has(q.id)){done.add(q.id);LS.setItem('done2',JSON.stringify([...done]));mark();}
     }
     links.forEach(a=>a.classList.toggle('active',a.dataset.q===act));
   }
-  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  addEventListener('scroll',onScroll,{passive:true});
   // search
   const orig=new Map(qs.map(q=>[q,q.innerHTML]));
   const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase();
-  let t;
-  search.addEventListener('input',()=>{clearTimeout(t);t=setTimeout(run,180);});
+  let t; search.addEventListener('input',()=>{clearTimeout(t);t=setTimeout(run,180);});
   function run(){
     const v=norm(search.value.trim()); let n=0;
     qs.forEach((q,i)=>{
       q.innerHTML=orig.get(q);
       const hit=!v||norm(q.textContent).includes(v);
       q.classList.toggle('hidden',!hit); links[i]&&links[i].classList.toggle('hidden',!hit);
-      if(hit) n++;
-      if(hit&&v) highlight(q,v);
+      if(hit){n++; if(v){q.querySelectorAll('details').forEach(d=>d.open=true); highlight(q,v);}}
     });
     nores.style.display=n?'none':'block';
   }

@@ -220,7 +220,7 @@ for ln in open(sys.argv[5], encoding='utf-8'):
         continue
     if ln.startswith('@@'):
         pts, num, src = [x.strip() for x in ln[2:].split('|')]
-        cur = {'pts': pts, 'num': num, 'src': src, 'q': '', 'r': [], 'm': [], 'a': [], 'in_a': False}
+        cur = {'pts': pts, 'num': num, 'src': src, 'q': '', 's': '', 'r': [], 'm': [], 'a': [], 'in_a': False}
         term.append(cur)
     elif cur is None:
         continue
@@ -228,6 +228,8 @@ for ln in open(sys.argv[5], encoding='utf-8'):
         cur['a'].append(ln)
     elif ln.startswith('Q:'):
         cur['q'] = ln[2:].strip()
+    elif ln.startswith('S:'):
+        cur['s'] = ln[2:].strip()
     elif ln.startswith('M:'):
         cur['m'].append(ln[2:])
     elif ln.startswith('R:'):
@@ -265,18 +267,19 @@ def mindmap(lines):
 def article(qid, num, pts, title_html, rubric_html, ans_html, extra_cls='', badge='', mm=''):
     plain = re.sub('<[^>]+>', '', title_html)
     nav.append(f'<a href="#{qid}" data-q="{qid}" class="{extra_cls}"><span class="qn">{num}</span><span class="qt">{plain}</span></a>')
-    rub = (f'<details class="rubric" open><summary>Dàn ý &amp; thang điểm</summary><ul>{rubric_html}</ul></details>'
+    rub = (f'<details class="rubric" open><summary>Dàn ý chấm điểm</summary><ul>{rubric_html}</ul></details>'
            if rubric_html else '')
     main.append(
         f'<article class="q {extra_cls}" id="{qid}" data-pts="{pts}">'
-        f'<header><div class="tag">Câu {num} · {pts} điểm{badge}</div><h3>{title_html}</h3></header>'
-        f'{mm}{rub}<div class="ans-label">Bài làm</div><div class="ans">{ans_html}</div>'
-        f'<a class="top" href="#top">↑ Lên đầu</a></article>')
+        f'<header class="qhead"><span class="qnum" aria-hidden="true">{num}</span><div>'
+        f'<p class="qmeta">Câu {num}, {pts} điểm{badge}</p><h3>{title_html}</h3></div></header>'
+        f'{mm}{rub}<h4 class="ans-label">Bài làm</h4><div class="ans">{ans_html}</div>'
+        f'<a class="top" href="#top">Về đầu trang</a></article>')
 
 
 for pts in ['6', '4']:
-    nav.append(f'<div class="nav-sec">Kỳ này · Câu {pts} điểm</div>')
-    main.append(f'<h2 class="sec" id="k{pts}">Đề kỳ này · Câu {pts} điểm</h2>')
+    nav.append(f'<div class="nav-sec">Câu {pts} điểm</div>')
+    main.append(f'<h2 class="sec" id="k{pts}">Câu {pts} điểm</h2>')
     for t in [t for t in term if t['pts'] == pts]:
         rub = ''.join(f'<li class="{"l2" if r.startswith("+") else "l1"}">{inline(r.lstrip("-+ ").strip())}</li>' for r in t['r'])
         badge = ''
@@ -286,16 +289,16 @@ for pts in ['6', '4']:
             # bài làm đã được sắp lại trong ky-nay.txt; nếu trống thì lấy nguyên văn từ file Word
             ans = render_md(t['a']) if any(x.strip() for x in t['a']) else render_block(docq[(dp, dn)]['answer'])
             if dn != t['num']:
-                badge = f' <span class="src">Câu {dn} trong đề cương</span>'
+                badge = f' <span class="src">(câu {dn} trong đề cương)</span>'
         else:
             ans = ('<p class="note">Câu này không có trong file đề cương. Bài làm dưới đây được soạn bổ sung theo dàn ý trên slide, '
                    'các bạn nên đối chiếu lại với bài giảng và giáo trình.</p>' + render_md(t['a']))
-            badge = ' <span class="new">Bổ sung</span>'
+            badge = ' <span class="new">bổ sung</span>'
         article(f'k{pts}-c{t["num"]}', t['num'], pts, inline(t['q']), rub, ans, badge=badge, mm=mindmap(t['m']))
 
 # remaining questions from the Word file
-nav.append('<div class="nav-sec">Không có trên slide kỳ này</div>')
-main.append('<h2 class="sec" id="khac">Các câu khác trong đề cương (không có trên slide kỳ này)</h2>')
+nav.append('<div class="nav-sec">Không có trong đề kỳ này</div>')
+main.append('<h2 class="sec" id="khac">Các câu khác trong đề cương</h2><p class="sec-note">Những câu này không có trên slide kỳ này, giữ lại để tham khảo.</p>')
 for s in sections:
     for q in s['qs']:
         if (s['pts'], q['num']) in used:
@@ -304,6 +307,11 @@ for s in sections:
         rub = render_block(q['rubric'], rubric=True) if q['rubric'] else ''
         article(f'x{s["pts"]}-c{q["num"]}', q['num'], s['pts'], title, rub, render_block(q['answer']), extra_cls='extra')
 
+hero = []
+for pts in ['6', '4']:
+    hero.append(f'<li class="board-sec">Câu {pts} điểm</li>')
+    for t in [t for t in term if t['pts'] == pts]:
+        hero.append(f'<li><a href="#k{pts}-c{t["num"]}" data-q="k{pts}-c{t["num"]}"><span class="bn">{t["num"]}.</span> {html.escape(t["s"])}</a></li>')
 tpl = open(sys.argv[4]).read()
-open(out_path, 'w').write(tpl.replace('{{NAV}}', '\n'.join(nav)).replace('{{MAIN}}', '\n'.join(main)))
+open(out_path, 'w').write(tpl.replace('{{NAV}}', '\n'.join(nav)).replace('{{MAIN}}', '\n'.join(main)).replace('{{HERO}}', '\n'.join(hero)))
 print('term', [(t['pts'], t['num'], t['src']) for t in term], 'extra', len(docq) - len(used))

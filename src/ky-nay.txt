@@ -2,11 +2,12 @@
 # Mỗi câu bắt đầu bằng "@@ <phần> | <số câu> | <nguồn>"
 #   nguồn = doc:<điểm>:<số câu trong file Word>  -> câu có trong đề cương (bài làm bên dưới đã sắp lại từ đề cương)
 #   nguồn = new                                 -> câu không có trong đề cương, bài làm soạn bổ sung
-# "Q:" là đề bài; các dòng "R:" là dàn ý & thang điểm (theo slide).
+# "S:" là tên ngắn (hiện trên bảng đầu trang); "Q:" là đề bài; các dòng "R:" là dàn ý & thang điểm (theo slide).
 # Các dòng "M:" là sơ đồ tư duy: dòng đầu là gốc, mỗi 2 dấu cách thụt vào là một cấp nhánh.
 # "---" mở phần bài làm. Cú pháp: "## " tiêu đề nhỏ, "- " ý cấp 1, "+ " ý cấp 2, "=> " kết luận, "VD: " ví dụ, **đậm**.
 
 @@ 6 | 1 | doc:6:1
+S: Vấn đề cơ bản của triết học
 Q: Vấn đề cơ bản của triết học là gì? Phân tích nội dung vấn đề cơ bản của triết học?
 R:- Định nghĩa VĐCB của TH; Chỉ ra 2 mặt VĐCB của TH (1đ)
 R:- Tại sao? (1đ)
@@ -64,6 +65,7 @@ Vấn đề cơ bản của triết học có **hai mặt**, trả lời cho 2 c
 - **Trào lưu hoài nghi luận** (triết học Hy Lạp cổ đại): nâng sự hoài nghi lên thành nguyên tắc trong việc xem xét tri thức đã đạt được, cho rằng con người không thể đạt tới chân lý khách quan.
 
 @@ 6 | 2 | doc:6:2
+S: Định nghĩa vật chất của Lênin
 Q: Phân tích định nghĩa vật chất của Lênin và rút ra ý nghĩa khoa học của định nghĩa?
 R:- Khái quát quan điểm VC trong lịch sử (ngắn gọn) (0,5đ)
 R:- Hoàn cảnh ra đời định nghĩa (1đ)
@@ -131,6 +133,7 @@ VD: Ăn quả cam thấy ngọt, cảm giác đó chính là sự phản ánh th
 - Là **cơ sở khoa học để xác định vật chất trong lĩnh vực đời sống xã hội**: đó là điều kiện sinh hoạt vật chất, hoạt động vật chất và các quan hệ vật chất xã hội giữa người với người.
 
 @@ 6 | 3 | doc:6:3
+S: Nguồn gốc và bản chất của ý thức
 Q: Phân tích quan điểm của chủ nghĩa duy vật biện chứng về nguồn gốc và bản chất của ý thức?
 R:- Nguồn gốc của ý thức (4đ)
 R:+ Nguồn gốc tự nhiên (2đ): Bộ não người; Phản ánh và các hình thức phản ánh; TGHTKQ
@@ -191,6 +194,7 @@ Về bản chất, ý thức là hình ảnh chủ quan của thế giới khác
 - Sự ra đời và tồn tại của ý thức gắn liền với hoạt động thực tiễn, chịu sự chi phối của các quy luật tự nhiên và xã hội. Ý thức là hình thức phản ánh cao nhất, riêng có của óc người về hiện thực khách quan trên cơ sở thực tiễn lịch sử – xã hội.
 
 @@ 6 | 4 | new
+S: Nguyên tắc toàn diện
 Q: Phân tích cơ sở lý luận của Nguyên tắc Mối liên hệ phổ biến (Nguyên tắc toàn diện)? ĐCSVN đã vận dụng nguyên tắc này như thế nào trong thời kỳ đổi mới?
 R:- Nguyên tắc Toàn diện (yêu cầu) (1,5đ)
 R:- Cơ sở lý luận: Nội dung Nguyên lý về Mối liên hệ phổ biến (3,5đ)
@@ -249,6 +253,7 @@ Từ nguyên lý về mối liên hệ phổ biến, trong nhận thức và ho�
 => Nhờ vận dụng đúng nguyên tắc toàn diện, kết hợp với việc xác định đúng trọng tâm, trọng điểm, công cuộc đổi mới ở Việt Nam đã đạt được những thành tựu to lớn, có ý nghĩa lịch sử.
 
 @@ 6 | 5 | new
+S: Quy luật lượng – chất
 Q: Phân tích nội dung quy luật từ những sự thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại? Ý nghĩa phương pháp luận của việc nghiên cứu quy luật này?
 R:- Vị trí và vai trò của quy luật
 R:- Nội dung quy luật
@@ -310,6 +315,7 @@ VD: Khi đã trở thành cử nhân, người đó có trình độ mới, làm
 - Vì chất phụ thuộc vào phương thức liên kết giữa các yếu tố, nên cần biết lựa chọn, thay đổi **kết cấu, phương thức liên kết** để thay đổi về chất của sự vật.
 
 @@ 6 | 6 | doc:6:13
+S: Từ trực quan sinh động đến thực tiễn
 Q: Lênin viết: "Từ trực quan sinh động đến tư duy trừu tượng và từ tư duy trừu tượng đến thực tiễn, đó là con đường biện chứng của sự nhận thức chân lý, nhận thức thực tại khách quan". Anh (chị) phân tích luận điểm trên và rút ra ý nghĩa của nó?
 R:- Lênin khái quát về quá trình nhận thức thông qua 2 giai đoạn
 R:- Nhận thức cảm tính – Nhận thức lý tính (4đ)
@@ -371,6 +377,7 @@ Là giai đoạn cao của nhận thức, bắt nguồn từ nhận thức cảm
 - Là cơ sở lý luận chống lại các quan điểm duy cảm, duy lý, duy ý chí.
 
 @@ 4 | 1 | doc:4:1
+S: Vì sao vật chất – ý thức là vấn đề cơ bản
 Q: Tại sao mối quan hệ giữa tư duy và tồn tại hay giữa vật chất và ý thức là vấn đề cơ bản của triết học?
 R:- Định nghĩa vấn đề cơ bản của triết học; Hai mặt vấn đề cơ bản của triết học (2đ)
 R:- Trả lời (4 ý) (2đ)
@@ -399,6 +406,7 @@ Vấn đề cơ bản của triết học có hai mặt, trả lời cho 2 câu 
 - **Tất cả các trường phái triết học đều phải giải quyết vấn đề này** (trực tiếp hoặc gián tiếp): trước khi đi vào quyết định của mình, các trường phái đều phải giải thích mối quan hệ giữa tư duy và tồn tại, hay giữa vật chất và ý thức.
 
 @@ 4 | 2 | new
+S: Nhận thức cảm tính và lý tính
 Q: Trình bày mối quan hệ giữa nhận thức cảm tính và nhận thức lý tính trong nhận thức luận duy vật biện chứng? Cho ví dụ.
 R:- Đặc điểm của nhận thức cảm tính (0,5đ)
 R:- Đặc điểm của nhận thức lý tính (0,5đ)

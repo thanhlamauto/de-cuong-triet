@@ -1,9 +1,10 @@
 # Cấu trúc đề kỳ này (theo slide trên lớp).
 # Mỗi câu bắt đầu bằng "@@ <phần> | <số câu> | <nguồn>"
-#   nguồn = doc:<điểm>:<số câu trong file Word>  -> lấy bài làm từ đề cương
-#   nguồn = new                                 -> bài làm viết bên dưới
-# "Q:" là đề bài; các dòng "R:" là dàn ý & thang điểm (theo slide); "---" mở phần bài làm.
-# Cú pháp bài làm: "## " tiêu đề nhỏ, "- " ý cấp 1, "+ " ý cấp 2, "=> " kết luận, "VD: " ví dụ, **đậm**.
+#   nguồn = doc:<điểm>:<số câu trong file Word>  -> câu có trong đề cương (bài làm bên dưới đã sắp lại từ đề cương)
+#   nguồn = new                                 -> câu không có trong đề cương, bài làm soạn bổ sung
+# "Q:" là đề bài; các dòng "R:" là dàn ý & thang điểm (theo slide).
+# Các dòng "M:" là sơ đồ tư duy: dòng đầu là gốc, mỗi 2 dấu cách thụt vào là một cấp nhánh.
+# "---" mở phần bài làm. Cú pháp: "## " tiêu đề nhỏ, "- " ý cấp 1, "+ " ý cấp 2, "=> " kết luận, "VD: " ví dụ, **đậm**.
 
 @@ 6 | 1 | doc:6:1
 Q: Vấn đề cơ bản của triết học là gì? Phân tích nội dung vấn đề cơ bản của triết học?
@@ -13,6 +14,54 @@ R:- PT nội dung 2 mặt VĐCB của TH (4đ)
 R:+ Cách giải quyết mặt thứ nhất: CNDV và các hình thức của CNDV; CNDT và các hình thức của CNDT (2đ)
 R:+ Nhị nguyên luận (0,5đ)
 R:+ Cách giải quyết mặt thứ hai: Khả tri và bất khả tri (1,5đ)
+M:Vấn đề cơ bản của triết học
+M:  Định nghĩa (Ăngghen)
+M:    Quan hệ tư duy – tồn tại
+M:    = vật chất – ý thức, tự nhiên – tinh thần
+M:  Tại sao là VĐCB (4 lý do)
+M:    Rộng nhất, chung nhất
+M:    Cơ sở phân chia trường phái
+M:    Điểm xuất phát giải quyết vấn đề khác
+M:    Mọi trường phái đều phải giải quyết
+M:  Mặt 1: cái nào có trước? (bản thể luận)
+M:    CNDV: chất phác → siêu hình → biện chứng
+M:    CNDT: chủ quan, khách quan
+M:    Nhất nguyên luận
+M:    Nhị nguyên luận (Đêcáctơ) → thuộc CNDT
+M:  Mặt 2: nhận thức được không? (nhận thức luận)
+M:    Khả tri
+M:    Bất khả tri (Hium, Cantơ)
+M:    Hoài nghi luận
+---
+## 1. Định nghĩa vấn đề cơ bản của triết học; hai mặt
+Theo Ph.Ăngghen, vấn đề cơ bản lớn của mọi triết học, đặc biệt là triết học hiện đại, là vấn đề quan hệ giữa **tư duy và tồn tại**, hay nói cách khác là mối quan hệ giữa **ý thức và vật chất**. Đây là ranh giới khách quan để phân định lập trường của các nhà tư tưởng và là cơ sở để giải quyết mọi vấn đề triết học khác.
+=> Như vậy, vấn đề cơ bản của triết học là mối quan hệ giữa tư duy và tồn tại, vật chất và ý thức hay tự nhiên và tinh thần.
+Vấn đề cơ bản của triết học có **hai mặt**, trả lời cho 2 câu hỏi lớn. Trả lời 2 câu hỏi này xác định lập trường của nhà triết học và hình thành các trường phái triết học:
+- **Mặt thứ nhất (mặt bản thể luận):** Vật chất và ý thức, cái nào có trước, cái nào có sau, cái nào quyết định cái nào?
+- **Mặt thứ hai (mặt nhận thức luận):** Con người có khả năng nhận thức được thế giới hay không?
+## 2. Tại sao mối quan hệ giữa vật chất và ý thức là vấn đề cơ bản của triết học
+- **Đây là mối quan hệ rộng nhất, chung nhất**, trả lời cho hai câu hỏi khái quát nhất, định hướng để giải quyết các vấn đề khác.
+- **Là cơ sở để phân chia các trường phái triết học trong lịch sử:** việc quyết định vấn đề cơ bản của triết học là tiêu chuẩn khách quan, khoa học để xác định lập trường tư tưởng của các nhà triết học trong lịch sử.
+- **Là nền tảng và điểm xuất phát để giải quyết các vấn đề khác của triết học:** việc quyết định mối quan hệ giữa vật chất và ý thức là cơ sở xuất phát cho các quyết định triết học nảy sinh sau đó.
+- **Tất cả các trường phái triết học đều phải giải quyết vấn đề này** (trực tiếp hoặc gián tiếp): trước khi đi vào quyết định của mình, các trường phái đều phải giải thích mối quan hệ giữa tư duy và tồn tại, hay giữa vật chất và ý thức.
+## 3. Cách giải quyết mặt thứ nhất
+**Chủ nghĩa duy vật** cho rằng vật chất có trước, sinh ra và quyết định ý thức con người. CNDV xuất hiện dưới ba hình thức:
+- **CNDV chất phác:** là kết quả nhận thức của các nhà triết học duy vật cổ đại, đồng nhất vật chất với một hay một số chất cụ thể của vật chất (Talét – nước, Hêraclít – lửa,…). Quan niệm về thế giới mang tính trực quan, cảm tính, chất phác nhưng về cơ bản là đúng, vì đã lấy bản thân giới tự nhiên để giải thích thế giới, không viện đến thần linh, thượng đế hay các lực lượng siêu nhiên.
+- **CNDV siêu hình:** là hình thức cơ bản thứ hai trong lịch sử của CNDV, thể hiện khá rõ ở các nhà triết học thế kỷ XV đến thế kỷ XVIII (thời kỳ Phục hưng và Cận đại), điển hình ở thế kỷ XVII, XVIII. Đây là thời kỳ cơ học cổ điển đạt được những thành tựu rực rỡ (Niutơn), nên CNDV chịu tác động mạnh mẽ của phương pháp tư duy siêu hình: quan niệm thế giới như một cỗ máy khổng lồ, các bộ phận tồn tại biệt lập, tĩnh tại. Tuy còn hạn chế về phương pháp luận siêu hình, máy móc, nhưng đã chống lại quan điểm duy tâm, tôn giáo trong giải thích thế giới, đặc biệt ở thời kỳ chuyển tiếp từ đêm trường trung cổ sang thời Phục hưng.
+- **CNDV biện chứng:** là hình thức thứ ba của CNDV, do Mác – Ăngghen xây dựng vào những năm 40 thế kỷ XIX và được Lênin phát triển. Với sự kế thừa tinh hoa của các học thuyết triết học trước đó và sử dụng khá triệt để thành tựu khoa học đương thời, ngay khi mới ra đời CNDV biện chứng đã khắc phục được hạn chế của CNDV chất phác thời cổ đại và CNDV siêu hình, là đỉnh cao trong sự phát triển của chủ nghĩa duy vật. CNDV biện chứng phản ánh hiện thực đúng như nó tồn tại và trở thành công cụ hữu hiệu để nhận thức và cải tạo thế giới.
+**Chủ nghĩa duy tâm** cho rằng ý thức, tinh thần có trước, sản sinh ra và quyết định giới tự nhiên. Bằng cách đó, CNDT thừa nhận sự sáng tạo của một lực lượng siêu nhiên nào đó đối với toàn bộ thế giới. CNDT có hai hình thức:
+- **CNDT chủ quan:** thừa nhận tính thứ nhất của ý thức con người, phủ nhận sự tồn tại khách quan của hiện thực, khẳng định mọi sự vật, hiện tượng chỉ là phức hợp của những cảm giác. (Cantơ: "Vẻ đẹp không nằm ở đôi má hồng của người thiếu nữ mà ở trong đôi mắt của kẻ si tình".)
+- **CNDT khách quan:** cũng thừa nhận tính thứ nhất của ý thức, nhưng coi đó là thứ tinh thần khách quan có trước và tồn tại độc lập với con người. Thực thể tinh thần khách quan này thường được gọi bằng những tên khác nhau như ý niệm, tinh thần tuyệt đối, lý tính thế giới,…
++ Hêghen là nhà triết học duy tâm khách quan, đại biểu xuất sắc của triết học cổ điển Đức. Nguyên lý xuất phát và xuyên suốt triết học Hêghen là sự đồng nhất giữa tư duy và tồn tại: toàn bộ thực tại khách quan (tự nhiên và lịch sử thế giới) là biểu hiện của "lý tính thế giới" hay "tinh thần thế giới", mà Hêghen gọi là "ý niệm tuyệt đối".
+=> Học thuyết triết học nào chỉ thừa nhận một trong hai thực thể (vật chất hoặc tinh thần) là bản nguyên (nguồn gốc) của thế giới, quyết định sự vận động của thế giới thì được gọi là **nhất nguyên luận** (nhất nguyên luận duy vật hoặc nhất nguyên luận duy tâm).
+## 4. Nhị nguyên luận
+- Giải thích thế giới bằng cả hai bản nguyên vật chất và tinh thần, xem vật chất và tinh thần là hai bản nguyên có thể cùng quyết định nguồn gốc và sự vận động của thế giới (Đêcáctơ).
+- Người theo nhị nguyên luận thường khi giải quyết một vấn đề nào đó, ở thời điểm này là duy vật, nhưng ở thời điểm khác lại là duy tâm.
+=> Xét cho cùng, chủ nghĩa nhị nguyên thuộc chủ nghĩa duy tâm.
+## 5. Cách giải quyết mặt thứ hai
+- **Thuyết khả tri (thuyết có thể biết):** đa số các nhà triết học thừa nhận khả năng nhận thức thế giới của con người. Về nguyên tắc, con người có thể hiểu được bản chất của sự vật, hiện tượng.
+- **Thuyết bất khả tri (thuyết không thể biết):** phủ nhận khả năng nhận thức của con người. Về nguyên tắc, con người không thể hiểu được bản chất của sự vật, hiện tượng mà chỉ hiểu được những cái thế giới biểu hiện ra: bề ngoài, hạn hẹp, cắt xén về đối tượng; dù có tính xác thực, những hiểu biết ấy không cho phép đồng nhất với đối tượng, không phải là cái tuyệt đối tin cậy (Hium, Cantơ).
+- **Trào lưu hoài nghi luận** (triết học Hy Lạp cổ đại): nâng sự hoài nghi lên thành nguyên tắc trong việc xem xét tri thức đã đạt được, cho rằng con người không thể đạt tới chân lý khách quan.
 
 @@ 6 | 2 | doc:6:2
 Q: Phân tích định nghĩa vật chất của Lênin và rút ra ý nghĩa khoa học của định nghĩa?
@@ -21,6 +70,65 @@ R:- Hoàn cảnh ra đời định nghĩa (1đ)
 R:- Định nghĩa VC của Lênin (1đ)
 R:- Phân tích định nghĩa (3 ý) (2,5đ)
 R:- Ý nghĩa (3 ý) (1đ)
+M:Định nghĩa vật chất của Lênin
+M:  Quan điểm trước Mác
+M:    Cổ đại: nước, lửa, không khí, nguyên tử
+M:    TK XVII–XVIII: khối lượng, quảng tính
+M:    → đồng nhất VC với dạng cụ thể / thuộc tính
+M:  Hoàn cảnh ra đời
+M:    1895–1916: tia X, phóng xạ, điện tử, thuyết tương đối
+M:    Khủng hoảng thế giới quan, CNDT xuyên tạc
+M:  Định nghĩa
+M:    Phạm trù triết học → thực tại khách quan
+M:    Đem lại trong cảm giác
+M:    Được cảm giác chép lại, chụp lại, phản ánh
+M:  Phân tích (3 ý)
+M:    1. Tồn tại khách quan, không lệ thuộc cảm giác
+M:    2. Tác động vào giác quan → cảm giác
+M:    3. Ý thức chỉ là phản ánh của vật chất
+M:  Ý nghĩa (3 ý)
+M:    Giải quyết triệt để 2 mặt VĐCB
+M:    Khắc phục CNDV siêu hình, chống CNDT
+M:    Cơ sở xác định vật chất trong xã hội
+---
+## 1. Khái quát quan điểm về vật chất trước Mác
+- **Thời cổ đại:** khoa học kỹ thuật chưa phát triển, nhận thức con người còn hạn chế, nên các nhà triết học nhận thức thế giới một cách trực quan, cảm tính. Họ đồng nhất vật chất với nước (Talét), lửa (Hêraclít), không khí (Anaximen), nguyên tử (Lơxíp và Đêmôcrít),…
+- **Thế kỷ XVII, XVIII:** cơ học cổ điển của Niutơn thịnh hành, các nhà triết học đề cao vai trò của khối lượng, nên đồng nhất vật chất với khối lượng (Niutơn), với quảng tính (Đêcáctơ).
+=> Điểm chung của các quan điểm trước Mác: đồng nhất vật chất với những dạng cụ thể của vật chất hoặc với một thuộc tính nào đó của nó.
+## 2. Hoàn cảnh ra đời của định nghĩa
+Cuối thế kỷ XIX – đầu thế kỷ XX, với những phát hiện mới trong khoa học tự nhiên, con người có những hiểu biết sâu sắc hơn về nguyên tử:
+- **1895:** Rơnghen phát hiện ra tia X.
+- **1896:** Béccơren phát hiện ra hiện tượng phóng xạ của nguyên tố urani.
+- **1897:** Tômxơn phát hiện ra điện tử.
+- **1898 – 1902:** vợ chồng Mari Quyri khám phá ra chất phóng xạ mạnh là pôlôni và rađi. Những phát hiện đó chứng tỏ nguyên tử không phải là phần tử nhỏ nhất mà có thể phân chia, chuyển hóa.
+- **1901:** Kaufman chứng minh khối lượng của điện tử không phải bất biến mà thay đổi theo vận tốc vận động của điện tử.
+- **1905 và 1916:** thuyết tương đối hẹp và thuyết tương đối rộng của Anhxtanh chứng minh không gian, thời gian, khối lượng luôn biến đổi cùng sự vận động của vật chất.
+Trước những phát hiện đó:
+- Không ít nhà khoa học và triết học đứng trên lập trường duy vật tự phát, siêu hình đã hoang mang, dao động, hoài nghi tính đúng đắn của chủ nghĩa duy vật. Nhiều nhà khoa học tự nhiên trượt từ chủ nghĩa duy vật máy móc, siêu hình sang chủ nghĩa tương đối, rồi rơi vào chủ nghĩa duy tâm, gây nên cuộc **khủng hoảng thế giới quan** trong vật lý học cũng như triết học.
+- Chủ nghĩa duy tâm xuyên tạc rằng vật chất đã tiêu tan, chỉ còn ý thức; duy vật mất đi, chỉ còn duy tâm.
+=> Triết học duy vật lúc này cần đưa ra một quan niệm đúng đắn, khoa học về phạm trù vật chất. Lênin đã dựa vào các thành tựu khoa học để đưa ra định nghĩa khoa học, toàn diện về vật chất, giải quyết vấn đề này.
+## 3. Định nghĩa vật chất của Lênin
+"Vật chất là một phạm trù triết học dùng để chỉ **thực tại khách quan** được **đem lại cho con người trong cảm giác**, được **cảm giác của chúng ta chép lại, chụp lại, phản ánh** và **tồn tại không lệ thuộc vào cảm giác**."
+## 4. Phân tích định nghĩa
+**Thứ nhất, vật chất là phạm trù triết học, là thực tại khách quan**, cái tồn tại hiện thực bên ngoài ý thức và không lệ thuộc vào ý thức. Lênin: "dùng để chỉ thực tại khách quan… không lệ thuộc vào cảm giác".
+- Nói vật chất là một phạm trù triết học, tức là phạm trù này là sản phẩm của sự trừu tượng hóa, không có sự tồn tại cảm tính. Theo Lênin, phạm trù này dùng để chỉ cái đặc tính duy nhất của vật chất mà CNDV triết học gắn liền với việc thừa nhận nó: đặc tính tồn tại với tư cách là hiện thực khách quan, tồn tại độc lập với ý thức chúng ta.
+- Tồn tại không lệ thuộc vào cảm giác tức là dù chúng ta đã nhận thức được nó hay chưa, nó vẫn tồn tại, tức là tồn tại khách quan.
+VD: Trước năm 1895, khi Rơnghen chưa phát hiện ra, tia X đã tồn tại trong thế giới này, chỉ là chúng ta chưa biết đến nó. Tia X tồn tại khách quan, không phụ thuộc vào ý muốn của chúng ta.
+- Vật chất bao gồm cả những cái con người đã nhận thức được và những cái con người chưa nhận thức được. Thế giới vật chất là vô cùng, vô tận.
+**Thứ hai, vật chất là cái mà khi tác động vào các giác quan con người thì đem lại cho con người cảm giác.** Lênin: "được đem lại cho con người trong cảm giác".
+- Vật chất tồn tại khách quan nhưng là tồn tại thực, chứ không phải "hư vô", cũng không phải cái khách quan kiểu "ý niệm tuyệt đối".
+- Vật chất luôn biểu hiện đặc tính hiện thực khách quan của mình dưới dạng các sự vật, hiện tượng cụ thể (các thực thể). Các thực thể này, do những đặc tính vốn có của nó, khi trực tiếp hoặc gián tiếp tác động vào các giác quan sẽ đem lại cho con người những cảm giác.
+- Nhưng không phải lúc nào cũng đem lại một cách trực tiếp, vì giác quan con người có giới hạn; con người cần chế tạo ra các dụng cụ, phương tiện hỗ trợ cho các giác quan.
+VD: Mắt thường không nhìn thấy vi khuẩn, vi sinh vật,… phải dùng kính hiển vi mới nhận thức được.
+=> Lênin khẳng định: vật chất có trước, ý thức có sau.
+**Thứ ba, vật chất là cái mà ý thức chẳng qua chỉ là sự phản ánh của nó.** Lênin: "được cảm giác chép lại, chụp lại, phản ánh".
+VD: Ăn quả cam thấy ngọt, cảm giác đó chính là sự phản ánh thuộc tính ngọt của quả cam.
+- Chỉ có một thế giới duy nhất là thế giới vật chất. Trong thế giới ấy, theo quy luật vốn có của nó, đến một thời điểm nhất định sẽ cùng tồn tại hai loại hiện tượng: hiện tượng vật chất và hiện tượng tinh thần. Hiện tượng vật chất luôn tồn tại khách quan, không lệ thuộc vào hiện tượng tinh thần; còn hiện tượng tinh thần (cảm giác, tư duy, ý thức,…) luôn có nguồn gốc từ hiện tượng vật chất, và nội dung của chúng chẳng qua chỉ là chép lại, chụp lại, là bản sao của các sự vật, hiện tượng đang tồn tại với tư cách hiện thực khách quan.
+=> Như vậy, cảm giác là cơ sở duy nhất của mọi sự hiểu biết, song bản thân nó lại không ngừng chép lại, chụp lại, phản ánh hiện thực khách quan, nên về nguyên tắc con người có thể nhận thức được thế giới vật chất.
+## 5. Ý nghĩa của định nghĩa
+- Giải quyết triệt để **hai mặt vấn đề cơ bản của triết học** trên lập trường duy vật biện chứng.
+- Khắc phục được hạn chế, sai lầm trong quan niệm về vật chất của chủ nghĩa duy vật siêu hình; cung cấp nguyên tắc thế giới quan và phương pháp luận khoa học để **đấu tranh chống chủ nghĩa duy tâm, thuyết không thể biết, chủ nghĩa duy vật siêu hình** và mọi biểu hiện của chúng trong triết học tư sản hiện đại về phạm trù này.
+- Là **cơ sở khoa học để xác định vật chất trong lĩnh vực đời sống xã hội**: đó là điều kiện sinh hoạt vật chất, hoạt động vật chất và các quan hệ vật chất xã hội giữa người với người.
 
 @@ 6 | 3 | doc:6:3
 Q: Phân tích quan điểm của chủ nghĩa duy vật biện chứng về nguồn gốc và bản chất của ý thức?
@@ -28,6 +136,59 @@ R:- Nguồn gốc của ý thức (4đ)
 R:+ Nguồn gốc tự nhiên (2đ): Bộ não người; Phản ánh và các hình thức phản ánh; TGHTKQ
 R:+ Nguồn gốc xã hội (2đ): Vai trò của lao động; Vai trò của ngôn ngữ
 R:- Bản chất của ý thức (3 ý) (2đ)
+M:Nguồn gốc & bản chất của ý thức
+M:  Nguồn gốc tự nhiên
+M:    Bộ óc người: khí quan của ý thức
+M:    Thế giới khách quan tác động vào óc
+M:    Phản ánh: vật lý–hóa học → sinh học → ý thức
+M:  Nguồn gốc xã hội
+M:    Lao động: giải phóng khỏi động vật, phát triển óc
+M:    Ngôn ngữ: "vỏ vật chất" của tư duy
+M:    → Thực tiễn: nguồn gốc trực tiếp
+M:  Bản chất (3 ý)
+M:    Hình ảnh chủ quan của thế giới khách quan
+M:    Phản ánh tích cực, sáng tạo
+M:    Hiện tượng xã hội, mang bản chất xã hội
+---
+## 1. Nguồn gốc tự nhiên của ý thức
+**Bộ óc người:** Chủ nghĩa Mác – Lênin khẳng định, xét về nguồn gốc tự nhiên, ý thức là sản phẩm của quá trình phản ánh. Phản ánh ý thức là thuộc tính của vật chất, nhưng không phải của mọi dạng vật chất, mà là thuộc tính của một dạng vật chất sống có tổ chức cao nhất là **bộ óc người**. Bộ óc người là khí quan vật chất của ý thức; ý thức là chức năng của bộ óc người.
+**Thế giới hiện thực khách quan và sự phản ánh:** Trái đất trải qua quá trình tiến hóa lâu dài dẫn đến sự xuất hiện con người. Đó cũng là lịch sử phát triển năng lực phản ánh của thế giới vật chất từ thấp đến cao, mà cao nhất là ý thức.
+**Phản ánh** là thuộc tính phổ biến của mọi dạng vật chất, biểu hiện trong sự liên hệ, tác động qua lại giữa các đối tượng vật chất với nhau; là sự tái tạo những đặc điểm của hệ thống vật chất này ở hệ thống vật chất khác trong quá trình tác động qua lại giữa chúng. Có 3 hình thức phản ánh:
+- **Phản ánh vật lý, hóa học:** trình độ phản ánh mang tính thụ động, chưa có sự định hướng, lựa chọn; đặc trưng cho vật chất vô sinh.
+VD: Dấu chân in lên cát, soi gương, viết bảng,…
+- **Phản ánh sinh học:** đặc trưng cho vật chất hữu sinh, có tính định hướng, lựa chọn, giúp cơ thể sống thích nghi với môi trường để tồn tại. Thể hiện qua 3 trình độ: ở thực vật là tính kích thích; ở động vật có hệ thần kinh là sự phản xạ; ở động vật cấp cao có bộ óc là tâm lý.
+VD: Tính kích thích: cây hướng dương quay về phía mặt trời. Phản xạ: nghe ai gọi thì quay lại, chạm tay vào nước nóng thì rụt tay lại. Tâm lý: con vật cũng có tình cảm vui buồn, nhưng chỉ dừng ở bản năng.
+- **Phản ánh ý thức:** hình thức phản ánh cao nhất của thế giới vật chất, chỉ riêng có ở con người; là sự phản ánh thế giới hiện thực vào bộ óc người một cách năng động, sáng tạo.
+VD: Phản xạ có điều kiện ở người.
+=> Do đó, sự xuất hiện con người và hình thành bộ óc người có năng lực phản ánh hiện thực khách quan là nguồn gốc tự nhiên của ý thức.
+## 2. Nguồn gốc xã hội của ý thức
+**Vai trò của lao động:** (Lao động là quá trình con người sử dụng công cụ tác động vào giới tự nhiên nhằm cải biến nó cho phù hợp với nhu cầu của mình.)
+- Lao động đã giải phóng con người khỏi thế giới động vật; giúp con người có khả năng sáng tạo ra công cụ lao động và sử dụng công cụ ấy phục vụ mục đích sống của mình.
+- Lao động giúp con người tìm ra lửa, nấu chín thức ăn, làm cho bộ não người ngày càng phát triển và hoàn thiện về mặt sinh học.
+- Nhờ lao động, con người tác động vào thế giới khách quan, làm thế giới khách quan bộc lộ những thuộc tính, đặc điểm, nhờ đó con người nhận thức được tốt hơn.
+- Lao động dẫn tới sự hình thành ngôn ngữ. Ngôn ngữ một mặt là kết quả của lao động, mặt khác lại là nhân tố tích cực tác động đến quá trình lao động và phát triển ý thức.
+**Vai trò của ngôn ngữ:**
+- Ngôn ngữ là hệ thống tín hiệu vật chất mang nội dung ý thức; là **"vỏ vật chất" của tư duy**, là hiện thực trực tiếp của ý thức, là phương thức để ý thức tồn tại với tư cách sản phẩm xã hội – lịch sử.
+- Ngôn ngữ (tiếng nói và chữ viết) vừa là phương tiện giao tiếp, vừa là công cụ của tư duy. Nhờ ngôn ngữ, con người có thể khái quát hóa, trừu tượng hóa, suy nghĩ độc lập, tách khỏi sự vật cảm tính.
+- Nhờ ngôn ngữ, con người giao tiếp, trao đổi tư tưởng, lưu giữ, kế thừa tri thức, kinh nghiệm phong phú của xã hội được tích lũy qua các thế hệ, thời kỳ lịch sử.
+- Ý thức là hiện tượng có tính xã hội, nên không có phương tiện trao đổi xã hội là ngôn ngữ thì ý thức không thể hình thành và phát triển được.
+=> Như vậy, lao động và ngôn ngữ là hai sức kích thích chủ yếu làm chuyển biến dần bộ óc của loài vượn người thành bộ óc con người, và tâm lý động vật thành ý thức con người.
+=> **Kết luận:** Hoạt động thực tiễn của loài người là nguồn gốc trực tiếp quyết định sự ra đời của ý thức.
+## 3. Bản chất của ý thức
+Về bản chất, ý thức là hình ảnh chủ quan của thế giới khách quan, là quá trình phản ánh tích cực, sáng tạo hiện thực khách quan của óc người.
+**Thứ nhất, ý thức là hình ảnh chủ quan của thế giới khách quan.**
+- Nội dung mà ý thức phản ánh là khách quan, còn hình thức phản ánh là chủ quan. Ý thức là cái vật chất ở bên ngoài "di chuyển" vào trong đầu óc con người và được cải biến đi ở trong đó.
+- Kết quả phản ánh tùy thuộc vào nhiều yếu tố: đối tượng phản ánh, điều kiện lịch sử – xã hội, phẩm chất, năng lực, kinh nghiệm sống của chủ thể. Cùng một đối tượng, nhưng các chủ thể có đặc điểm tâm lý, tri thức, kinh nghiệm, thể chất khác nhau, trong hoàn cảnh lịch sử khác nhau… thì kết quả phản ánh cũng rất khác nhau.
+**Thứ hai, ý thức là quá trình phản ánh tích cực, sáng tạo hiện thực khách quan của óc người.**
+- Ý thức là kết quả của quá trình phản ánh có định hướng, có mục đích; hình thành, phát triển gắn liền với hoạt động thực tiễn xã hội.
+- Sáng tạo là đặc trưng bản chất nhất của ý thức: tri thức về bản chất, quy luật của thế giới chỉ đạo hoạt động thực tiễn, cải tạo thế giới, sáng tạo ra "thiên nhiên thứ hai" theo nhu cầu của con người.
+- Sự phản ánh ý thức là quá trình thống nhất của ba mặt:
++ Trao đổi thông tin giữa chủ thể và đối tượng phản ánh.
++ Mô hình hóa đối tượng trong tư duy dưới dạng hình ảnh.
++ Chuyển hóa mô hình từ tư duy ra hiện thực khách quan.
+=> Phản ánh và sáng tạo là hai mặt thuộc bản chất của ý thức.
+**Thứ ba, ý thức là một hiện tượng xã hội và mang bản chất xã hội.**
+- Sự ra đời và tồn tại của ý thức gắn liền với hoạt động thực tiễn, chịu sự chi phối của các quy luật tự nhiên và xã hội. Ý thức là hình thức phản ánh cao nhất, riêng có của óc người về hiện thực khách quan trên cơ sở thực tiễn lịch sử – xã hội.
 
 @@ 6 | 4 | new
 Q: Phân tích cơ sở lý luận của Nguyên tắc Mối liên hệ phổ biến (Nguyên tắc toàn diện)? ĐCSVN đã vận dụng nguyên tắc này như thế nào trong thời kỳ đổi mới?
@@ -38,6 +199,23 @@ R:+ Tính chất của Mối liên hệ + Ví dụ (2,5đ): Khách quan, Phổ b
 R:- Sự vận dụng của ĐCSVN (1đ)
 R:+ Đổi mới toàn diện
 R:+ Xác định khâu then chốt, tập trung giải quyết tạo tiền đề…
+M:Nguyên tắc toàn diện
+M:  Cơ sở: Nguyên lý mối liên hệ phổ biến
+M:    Khái niệm: quy định, tác động, chuyển hóa lẫn nhau
+M:    Cơ sở: tính thống nhất vật chất của thế giới
+M:  Tính chất (+ ví dụ)
+M:    Khách quan
+M:    Phổ biến
+M:    Đa dạng, phong phú
+M:  Yêu cầu của nguyên tắc
+M:    Xem xét tổng thể các mối liên hệ
+M:    Có trọng tâm, trọng điểm
+M:    Trong liên hệ với môi trường, lịch sử cụ thể
+M:    Chống phiến diện, chiết trung, ngụy biện
+M:  Đảng vận dụng
+M:    Đổi mới toàn diện (ĐH VI – 1986)
+M:    Kinh tế là trọng tâm, xây dựng Đảng là then chốt
+M:    Ba đột phá chiến lược
 ---
 ## 1. Cơ sở lý luận: Nguyên lý về mối liên hệ phổ biến
 **Khái niệm mối liên hệ:** "Mối liên hệ" là phạm trù triết học dùng để chỉ sự quy định, sự tác động và chuyển hóa lẫn nhau giữa các sự vật, hiện tượng, hay giữa các mặt, các yếu tố của mỗi sự vật, hiện tượng trong thế giới.
@@ -77,6 +255,24 @@ R:- Nội dung quy luật
 R:+ Khái niệm & Phân tích KN (2đ): Chất? Phân biệt Chất với thuộc tính? Lượng? Đặc điểm của Lượng?
 R:+ Mối quan hệ giữa Chất và Lượng (3đ): Độ? Điểm nút? Bước nhảy? Lượng biến đổi dẫn đến Chất đổi; Sự tác động trở lại của Chất đối với Lượng
 R:+ Ý nghĩa (1đ)
+M:Quy luật lượng – chất
+M:  Vị trí
+M:    1 trong 3 quy luật cơ bản
+M:    Chỉ ra cách thức của phát triển
+M:  Chất
+M:    Thống nhất các thuộc tính cơ bản
+M:    Do kết cấu quy định (kim cương / than chì)
+M:  Lượng
+M:    Số lượng, quy mô, trình độ, nhịp điệu
+M:    Khách quan, thường xuyên biến đổi
+M:  Quan hệ chất – lượng
+M:    Độ → Điểm nút → Bước nhảy
+M:    Lượng đổi → chất đổi
+M:    Chất mới tác động lại lượng
+M:  Ý nghĩa
+M:    Tích lũy lượng, chống "tả khuynh"
+M:    Đủ lượng thì nhảy, chống "hữu khuynh"
+M:    Vận dụng linh hoạt các bước nhảy
 ---
 ## 1. Vị trí và vai trò của quy luật
 Đây là một trong **ba quy luật cơ bản** của phép biện chứng duy vật. Quy luật này chỉ ra **cách thức** (phương thức) chung nhất của sự vận động và phát triển: sự vật phát triển thông qua tích lũy dần về lượng dẫn đến thay đổi về chất.
@@ -124,11 +320,83 @@ R:- Tư duy trừu tượng – Thực tiễn (1đ)
 R:- Ý nghĩa (0,5đ)
 R:+ Chống duy cảm, duy lý
 R:+ Xuất phát từ thực tiễn
+M:Con đường biện chứng của nhận thức
+M:  Trực quan sinh động (cảm tính)
+M:    Cảm giác → Tri giác → Biểu tượng
+M:    Trực tiếp, cụ thể, bề ngoài
+M:  Tư duy trừu tượng (lý tính)
+M:    Khái niệm → Phán đoán → Suy luận
+M:    Gián tiếp, khái quát, nắm bản chất
+M:  Quan hệ hai giai đoạn
+M:    Cảm tính là cơ sở
+M:    Lý tính định hướng, làm sâu sắc
+M:  Trở về thực tiễn
+M:    Mục đích của nhận thức
+M:    Cơ sở và tiêu chuẩn của chân lý
+M:  Ý nghĩa
+M:    Xuất phát từ thực tiễn
+M:    Chống duy cảm, duy lý
+---
+## 1. Lênin khái quát quá trình nhận thức qua hai giai đoạn
+Lênin chỉ ra con đường biện chứng của sự nhận thức chân lý: "Từ trực quan sinh động đến tư duy trừu tượng và từ tư duy trừu tượng đến thực tiễn, đó là con đường biện chứng của sự nhận thức chân lý, nhận thức thực tại khách quan".
+=> Như vậy, trực quan sinh động và tư duy trừu tượng là hai giai đoạn nhận thức khác nhau nhưng bổ sung cho nhau trong quá trình nhận thức của con người.
+## 2. Nhận thức cảm tính (trực quan sinh động)
+Là giai đoạn đầu tiên của quá trình nhận thức, con người nhận thức thế giới một cách trực tiếp thông qua các giác quan, gồm ba hình thức:
+- **Cảm giác:** hình thức đầu tiên của quá trình nhận thức, là hình ảnh nảy sinh do sự tác động trực tiếp của sự vật, hiện tượng lên giác quan, hình thành tri thức đơn lẻ, sơ khai về đối tượng. Mỗi cảm giác giúp ta nhận biết một thuộc tính nào đó của sự vật. Cảm giác là hình ảnh chủ quan của thế giới khách quan; thế giới khách quan là nguồn gốc, nội dung khách quan của cảm giác, do đó cảm giác là nguồn gốc của mọi sự hiểu biết của con người.
+- **Tri giác:** tổng hợp của nhiều cảm giác, cho ta hình ảnh trọn vẹn hơn về sự vật khi nó tác động trực tiếp vào giác quan, nhưng vẫn là hình ảnh trực tiếp, cảm tính. Tri giác bao gồm cả những thuộc tính đặc trưng và không đặc trưng có tính trực quan của sự vật. Thế nhưng nhận thức đòi hỏi phải phân biệt được đâu là thuộc tính đặc trưng, đâu không phải, thậm chí phải nhận thức được sự vật ngay cả khi nó không tác động lên chúng ta, nên nhận thức không dừng lại ở tri giác.
+- **Biểu tượng:** hình thức cao nhất và phức tạp nhất của nhận thức cảm tính; là hình ảnh sự vật được tái hiện trong óc khi sự vật không trực tiếp tác động vào giác quan, nhưng vẫn là hình ảnh cảm tính về sự vật. Biểu tượng được hình thành nhờ sự phối hợp, bổ sung lẫn nhau giữa các giác quan và đã có sự tham gia của yếu tố phân tích, tổng hợp, nên phản ánh được những thuộc tính đặc trưng của sự vật. Biểu tượng là khâu trung gian chuyển từ nhận thức cảm tính lên nhận thức lý tính.
+**Đặc điểm:**
++ Phản ánh trực tiếp đối tượng thông qua giác quan, bao gồm cả vẻ bề ngoài, cái tất nhiên lẫn ngẫu nhiên, cái bản chất lẫn không bản chất.
++ Chưa khẳng định được những mối liên hệ bản chất, tất yếu bên trong sự vật; hiểu biết còn dừng ở bề ngoài, chưa khám phá được thuộc tính bản chất, quy luật vận động của sự vật.
++ Nhận thức cảm tính hầu hết cũng có trong tâm lý động vật; con người là động vật cấp cao nên nhận thức phải vươn lên giai đoạn nhận thức lý tính.
+## 3. Nhận thức lý tính (tư duy trừu tượng)
+Là giai đoạn cao của nhận thức, bắt nguồn từ nhận thức cảm tính nhưng sâu sắc hơn; ở giai đoạn này con người nhận thức được những thuộc tính, mối liên hệ bản chất, mang tính quy luật của sự vật. Gồm ba hình thức cơ bản:
+- **Khái niệm:** phản ánh những thuộc tính bản chất, chung của một nhóm sự vật, hiện tượng trong thế giới khách quan, được biểu đạt bằng một từ hay một cụm từ. Khái niệm là kết quả của quá trình trừu tượng hóa, khái quát hóa những hiểu biết do nhận thức cảm tính đem lại; là cơ sở để xây dựng hệ thống tri thức khoa học, hệ thống lý luận. Khái niệm thường xuyên vận động, phát triển, là cơ sở để hình thành phán đoán và tư duy khoa học.
+- **Phán đoán:** liên kết các khái niệm đã biết nhằm khẳng định hoặc phủ định một thuộc tính nào đó của sự vật. Gồm 3 loại: phán đoán đơn nhất, phán đoán đặc thù, phán đoán phổ biến; trong đó phán đoán phổ biến phản ánh sự vật bao quát, rộng lớn nhất. Tuy nhiên, phán đoán mới giúp nhận thức mối liên hệ giữa cái đơn nhất với cái phổ biến, chưa cho biết được mối liên hệ giữa các phán đoán khác nhau, nên chưa đáp ứng đủ yêu cầu nhận thức của con người.
+- **Suy luận:** từ một số phán đoán đã biết làm tiền đề để rút ra phán đoán mới làm kết luận. Trong suy luận, ta nhận thức thế giới một cách gián tiếp, dùng tri thức đã có để suy ra tri thức mới. Tùy trật tự kết hợp các phán đoán mà có các hình thức suy luận khác nhau, phổ biến nhất là suy luận diễn dịch và suy luận quy nạp. Ngoài ra, trực giác lý tính cũng giúp con người phát hiện ra tri thức mới đúng đắn và nhanh chóng.
+**Đặc điểm:**
++ Khái niệm, phán đoán, suy luận không tách rời nhau mà liên hệ biện chứng, tác động và quy định lẫn nhau.
++ Phản ánh hiện thực khách quan một cách gián tiếp, trừu tượng và khái quát, nhưng phản ánh được bản chất của sự vật.
+## 4. Quan hệ giữa nhận thức cảm tính và nhận thức lý tính
+- Nhận thức cảm tính là cơ sở cho nhận thức lý tính; không có nhận thức cảm tính thì không có nhận thức lý tính. Tư duy trừu tượng nếu không bắt nguồn từ cảm tính thì không có cơ sở để phản ánh đúng đắn sự vật.
+- Nhận thức lý tính giúp nhận thức cảm tính có sự định hướng đúng đắn và trở nên sâu sắc hơn; nhờ nhận thức lý tính, con người mới nhận thức được bản chất của sự vật.
+=> Hai giai đoạn có đặc điểm khác nhau nhưng thống nhất với nhau; mỗi giai đoạn có vị trí, vai trò riêng, bổ sung, hỗ trợ lẫn nhau, là hai yếu tố không thể tách rời của một quá trình nhận thức thống nhất. Chuyển từ nhận thức cảm tính lên lý tính là sự chuyển hóa biện chứng, là bước nhảy vọt từ hiểu biết cụ thể, cảm tính đến hiểu biết khái quát về bản chất sự vật.
+## 5. Từ tư duy trừu tượng đến thực tiễn
+- Mục đích của nhận thức là phục vụ thực tiễn, để cải tạo hiện thực.
+- Hiện thực khách quan luôn vận động, biến đổi; muốn bổ sung tri thức mới về sự vật phải thông qua hoạt động thực tiễn.
+- Thực tiễn đóng vai trò là cơ sở của toàn bộ quá trình nhận thức và của mỗi giai đoạn trong quá trình ấy.
+- Thực tiễn kiểm tra tính đúng đắn của tri thức mới; là tiêu chuẩn duy nhất, không gì thay thế được, để đánh giá tính xác thực của kết quả nhận thức, của những tri thức thu được.
+## 6. Ý nghĩa
+- Trong hoạt động nhận thức phải xuất phát từ thực tiễn, lấy thực tiễn làm thước đo giá trị của những tri thức mới.
+- Là cơ sở lý luận chống lại các quan điểm duy cảm, duy lý, duy ý chí.
 
 @@ 4 | 1 | doc:4:1
 Q: Tại sao mối quan hệ giữa tư duy và tồn tại hay giữa vật chất và ý thức là vấn đề cơ bản của triết học?
 R:- Định nghĩa vấn đề cơ bản của triết học; Hai mặt vấn đề cơ bản của triết học (2đ)
 R:- Trả lời (4 ý) (2đ)
+M:Vì sao là vấn đề cơ bản?
+M:  Định nghĩa (Ăngghen)
+M:    Quan hệ tư duy – tồn tại
+M:  Hai mặt
+M:    Cái nào có trước, quyết định?
+M:    Có nhận thức được không?
+M:  4 lý do
+M:    Rộng nhất, chung nhất
+M:    Cơ sở phân chia trường phái
+M:    Điểm xuất phát cho vấn đề khác
+M:    Mọi trường phái đều phải giải quyết
+---
+## 1. Định nghĩa vấn đề cơ bản của triết học; hai mặt (2đ)
+Theo Ăngghen: "Vấn đề cơ bản của triết học, đặc biệt là triết học hiện đại, là mối quan hệ giữa tư duy và tồn tại."
+=> Như vậy, vấn đề cơ bản của triết học là mối quan hệ giữa tư duy và tồn tại, vật chất và ý thức hay tự nhiên và tinh thần.
+Vấn đề cơ bản của triết học có hai mặt, trả lời cho 2 câu hỏi lớn. Trả lời 2 câu hỏi này xác định lập trường của nhà triết học và hình thành các trường phái triết học:
+- **Mặt thứ nhất** trả lời câu hỏi: giữa vật chất và ý thức, cái nào có trước, cái nào có sau, cái nào quyết định cái nào?
+- **Mặt thứ hai** trả lời câu hỏi: con người có khả năng nhận thức được thế giới hay không?
+## 2. Mối quan hệ giữa vật chất và ý thức là vấn đề cơ bản của triết học vì (2đ):
+- **Đây là mối quan hệ rộng nhất, chung nhất**, trả lời cho hai câu hỏi khái quát nhất, định hướng để giải quyết các vấn đề khác.
+- **Là cơ sở để phân chia các trường phái triết học trong lịch sử:** việc quyết định vấn đề cơ bản của triết học là tiêu chuẩn khách quan, khoa học để xác định lập trường tư tưởng của các nhà triết học trong lịch sử.
+- **Là nền tảng và điểm xuất phát để giải quyết các vấn đề khác của triết học:** việc quyết định mối quan hệ giữa vật chất và ý thức là cơ sở xuất phát cho các quyết định triết học nảy sinh sau đó.
+- **Tất cả các trường phái triết học đều phải giải quyết vấn đề này** (trực tiếp hoặc gián tiếp): trước khi đi vào quyết định của mình, các trường phái đều phải giải thích mối quan hệ giữa tư duy và tồn tại, hay giữa vật chất và ý thức.
 
 @@ 4 | 2 | new
 Q: Trình bày mối quan hệ giữa nhận thức cảm tính và nhận thức lý tính trong nhận thức luận duy vật biện chứng? Cho ví dụ.
@@ -136,6 +404,20 @@ R:- Đặc điểm của nhận thức cảm tính (0,5đ)
 R:- Đặc điểm của nhận thức lý tính (0,5đ)
 R:- Mối quan hệ giữa nhận thức cảm tính và nhận thức lý tính (2đ)
 R:- Ví dụ (1đ)
+M:Cảm tính ⇄ Lý tính
+M:  Nhận thức cảm tính
+M:    Cảm giác, tri giác, biểu tượng
+M:    Trực tiếp, sinh động, bề ngoài
+M:  Nhận thức lý tính
+M:    Khái niệm, phán đoán, suy luận
+M:    Gián tiếp, khái quát, bản chất
+M:  Mối quan hệ
+M:    Cảm tính là cơ sở, tiền đề
+M:    Lý tính định hướng cảm tính
+M:    Đan xen, cùng trở về thực tiễn
+M:    Chống duy cảm, duy lý
+M:  Ví dụ: bác sĩ khám bệnh
+M:    Triệu chứng → chẩn đoán → điều trị
 ---
 ## 1. Nhận thức cảm tính và đặc điểm (0,5đ)
 **Nhận thức cảm tính (trực quan sinh động)** là giai đoạn đầu tiên của quá trình nhận thức, trong đó con người dùng các giác quan để phản ánh sự vật. Gồm 3 hình thức:

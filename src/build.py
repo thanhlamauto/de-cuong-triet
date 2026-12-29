@@ -201,7 +201,7 @@ def render_md(lines):
         elif s.startswith('=> '):
             o.append(f'<p class="concl">{inline(s[3:])}</p>')
         elif s.startswith('VD: '):
-            o.append(f'<p class="ex">{inline(s[4:])}</p>')
+            o.append(f'<p class="ex vd">{inline(s[4:])}</p>')
         elif s.startswith('- '):
             o.append(f'<p class="li l1">{inline(s[2:])}</p>')
         elif s.startswith('+ '):

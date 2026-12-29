@@ -206,6 +206,8 @@ def render_md(lines):
             o.append(f'<p class="li l1">{inline(s[2:])}</p>')
         elif s.startswith('+ '):
             o.append(f'<p class="li l2">{inline(s[2:])}</p>')
+        elif s.startswith('* '):
+            o.append(f'<p class="li l3">{inline(s[2:])}</p>')
         else:
             o.append(f'<p>{inline(s)}</p>')
     return '\n'.join(o)

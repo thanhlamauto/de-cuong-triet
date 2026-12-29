@@ -280,6 +280,8 @@ def article(qid, num, pts, title_html, rubric_html, ans_html, extra_cls='', badg
 for pts in ['6', '4']:
     nav.append(f'<div class="nav-sec">Câu {pts} điểm</div>')
     main.append(f'<h2 class="sec" id="k{pts}">Câu {pts} điểm</h2>')
+    if pts == '4':
+        main.append('<p class="sec-note">Câu 8 trong danh sách của thầy trùng với câu 2 nên không lặp lại ở đây.</p>')
     for t in [t for t in term if t['pts'] == pts]:
         rub = ''.join(f'<li class="{"l2" if r.startswith("+") else "l1"}">{inline(r.lstrip("-+ ").strip())}</li>' for r in t['r'])
         badge = ''
@@ -291,14 +293,14 @@ for pts in ['6', '4']:
             if dn != t['num']:
                 badge = f' <span class="src">(câu {dn} trong đề cương)</span>'
         else:
-            ans = ('<p class="note">Câu này không có trong file đề cương. Bài làm dưới đây được soạn bổ sung theo dàn ý trên slide, '
-                   'các bạn nên đối chiếu lại với bài giảng và giáo trình.</p>' + render_md(t['a']))
+            ans = ('<p class="note">Câu này không có trong file đề cương. Bài làm được soạn theo dàn ý của thầy, phần lý thuyết đã đối chiếu với slide bài giảng; '
+                   'một số ví dụ và phần liên hệ thực tế là soạn thêm.</p>' + render_md(t['a']))
             badge = ' <span class="new">bổ sung</span>'
         article(f'k{pts}-c{t["num"]}', t['num'], pts, inline(t['q']), rub, ans, badge=badge, mm=mindmap(t['m']))
 
 # remaining questions from the Word file
-nav.append('<div class="nav-sec">Không có trong đề kỳ này</div>')
-main.append('<h2 class="sec" id="khac">Các câu khác trong đề cương</h2><p class="sec-note">Những câu này không có trên slide kỳ này, giữ lại để tham khảo.</p>')
+nav.append('<div class="nav-sec">Không có trong danh sách kỳ này</div>')
+main.append('<h2 class="sec" id="khac">Các câu khác trong đề cương</h2><p class="sec-note">Những câu này không có trong danh sách ôn tập kỳ này, giữ lại để tham khảo.</p>')
 for s in sections:
     for q in s['qs']:
         if (s['pts'], q['num']) in used:

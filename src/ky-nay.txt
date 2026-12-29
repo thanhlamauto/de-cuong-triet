@@ -1,4 +1,4 @@
-# Cấu trúc đề kỳ này (theo slide trên lớp).
+# Cấu trúc đề kỳ này (theo file "Chủ đề ôn tập" của thầy; nội dung đã đối chiếu với slide chuyên đề 1, 2, 3).
 # Mỗi câu bắt đầu bằng "@@ <phần> | <số câu> | <nguồn>"
 #   nguồn = doc:<điểm>:<số câu trong file Word>  -> câu có trong đề cương (bài làm bên dưới đã sắp lại từ đề cương)
 #   nguồn = new                                 -> câu không có trong đề cương, bài làm soạn bổ sung
@@ -26,13 +26,13 @@ M:    Điểm xuất phát giải quyết vấn đề khác
 M:    Mọi trường phái đều phải giải quyết
 M:  Mặt 1: cái nào có trước? (bản thể luận)
 M:    CNDV: chất phác → siêu hình → biện chứng
-M:    CNDT: chủ quan, khách quan
+M:    CNDT: chủ quan (Beccơly), khách quan (Platôn, Hêghen)
 M:    Nhất nguyên luận
 M:    Nhị nguyên luận (Đêcáctơ) → thuộc CNDT
 M:  Mặt 2: nhận thức được không? (nhận thức luận)
-M:    Khả tri
+M:    Khả tri (cả duy vật và duy tâm)
 M:    Bất khả tri (Hium, Cantơ)
-M:    Hoài nghi luận
+M:    Hoài nghi luận (Pirôn)
 ---
 ## 1. Định nghĩa vấn đề cơ bản của triết học; hai mặt
 Theo Ph.Ăngghen, vấn đề cơ bản lớn của mọi triết học, đặc biệt là triết học hiện đại, là vấn đề quan hệ giữa **tư duy và tồn tại**, hay nói cách khác là mối quan hệ giữa **ý thức và vật chất**. Đây là ranh giới khách quan để phân định lập trường của các nhà tư tưởng và là cơ sở để giải quyết mọi vấn đề triết học khác.
@@ -42,27 +42,30 @@ Vấn đề cơ bản của triết học có **hai mặt**, trả lời cho 2 c
 - **Mặt thứ hai (mặt nhận thức luận):** Con người có khả năng nhận thức được thế giới hay không?
 ## 2. Tại sao mối quan hệ giữa vật chất và ý thức là vấn đề cơ bản của triết học
 - **Đây là mối quan hệ rộng nhất, chung nhất**, trả lời cho hai câu hỏi khái quát nhất, định hướng để giải quyết các vấn đề khác.
-- **Là cơ sở để phân chia các trường phái triết học trong lịch sử:** việc quyết định vấn đề cơ bản của triết học là tiêu chuẩn khách quan, khoa học để xác định lập trường tư tưởng của các nhà triết học trong lịch sử.
-- **Là nền tảng và điểm xuất phát để giải quyết các vấn đề khác của triết học:** việc quyết định mối quan hệ giữa vật chất và ý thức là cơ sở xuất phát cho các quyết định triết học nảy sinh sau đó.
-- **Tất cả các trường phái triết học đều phải giải quyết vấn đề này** (trực tiếp hoặc gián tiếp): trước khi đi vào quyết định của mình, các trường phái đều phải giải thích mối quan hệ giữa tư duy và tồn tại, hay giữa vật chất và ý thức.
+- **Là cơ sở để phân chia các trường phái triết học trong lịch sử:** việc giải quyết vấn đề cơ bản của triết học là tiêu chuẩn khách quan, khoa học để xác định lập trường tư tưởng của các nhà triết học trong lịch sử.
+- **Là nền tảng và điểm xuất phát để giải quyết các vấn đề khác của triết học:** việc giải quyết mối quan hệ giữa vật chất và ý thức là cơ sở xuất phát để giải quyết các vấn đề triết học nảy sinh sau đó.
+- **Tất cả các trường phái triết học đều phải giải quyết vấn đề này** (trực tiếp hoặc gián tiếp): trước khi đi vào giải quyết các vấn đề của mình, các trường phái đều phải giải thích mối quan hệ giữa tư duy và tồn tại, hay giữa vật chất và ý thức.
 ## 3. Cách giải quyết mặt thứ nhất
 **Chủ nghĩa duy vật** cho rằng vật chất có trước, sinh ra và quyết định ý thức con người. CNDV xuất hiện dưới ba hình thức:
-- **CNDV chất phác:** là kết quả nhận thức của các nhà triết học duy vật cổ đại, đồng nhất vật chất với một hay một số chất cụ thể của vật chất (Talét – nước, Hêraclít – lửa,…). Quan niệm về thế giới mang tính trực quan, cảm tính, chất phác nhưng về cơ bản là đúng, vì đã lấy bản thân giới tự nhiên để giải thích thế giới, không viện đến thần linh, thượng đế hay các lực lượng siêu nhiên.
-- **CNDV siêu hình:** là hình thức cơ bản thứ hai trong lịch sử của CNDV, thể hiện khá rõ ở các nhà triết học thế kỷ XV đến thế kỷ XVIII (thời kỳ Phục hưng và Cận đại), điển hình ở thế kỷ XVII, XVIII. Đây là thời kỳ cơ học cổ điển đạt được những thành tựu rực rỡ (Niutơn), nên CNDV chịu tác động mạnh mẽ của phương pháp tư duy siêu hình: quan niệm thế giới như một cỗ máy khổng lồ, các bộ phận tồn tại biệt lập, tĩnh tại. Tuy còn hạn chế về phương pháp luận siêu hình, máy móc, nhưng đã chống lại quan điểm duy tâm, tôn giáo trong giải thích thế giới, đặc biệt ở thời kỳ chuyển tiếp từ đêm trường trung cổ sang thời Phục hưng.
+- **CNDV chất phác (thời cổ đại):** xuất hiện khoảng thế kỷ VIII – VI trước Công nguyên ở Hy Lạp – La Mã, Trung Quốc, Ấn Độ; là kết quả nhận thức của các nhà triết học duy vật cổ đại, đồng nhất vật chất với một hay một số chất cụ thể của vật chất (Talét – nước, Hêraclít – lửa,…). Quan niệm về thế giới mang tính trực quan, cảm tính, chất phác nhưng về cơ bản là đúng, vì đã lấy bản thân giới tự nhiên để giải thích thế giới, không viện đến thần linh, thượng đế hay các lực lượng siêu nhiên. Hạn chế: dựa vào quan sát trực tiếp và suy luận, chưa dựa trên thành tựu của các khoa học chuyên ngành.
+- **CNDV siêu hình:** là hình thức cơ bản thứ hai trong lịch sử của CNDV, thể hiện khá rõ ở các nhà triết học thế kỷ XV đến thế kỷ XVIII (thời kỳ Phục hưng và Cận đại), điển hình ở thế kỷ XVII, XVIII. Đây là thời kỳ cơ học cổ điển đạt được những thành tựu rực rỡ (Niutơn), nên CNDV chịu tác động mạnh mẽ của phương pháp tư duy siêu hình: quan niệm thế giới như một cỗ máy khổng lồ, các bộ phận tồn tại biệt lập, tĩnh tại, không liên hệ, không vận động và phát triển. Tuy còn hạn chế về phương pháp luận siêu hình, máy móc, nhưng đã chống lại quan điểm duy tâm, tôn giáo trong giải thích thế giới, đặc biệt ở thời kỳ chuyển tiếp từ đêm trường trung cổ sang thời Phục hưng.
 - **CNDV biện chứng:** là hình thức thứ ba của CNDV, do Mác – Ăngghen xây dựng vào những năm 40 thế kỷ XIX và được Lênin phát triển. Với sự kế thừa tinh hoa của các học thuyết triết học trước đó và sử dụng khá triệt để thành tựu khoa học đương thời, ngay khi mới ra đời CNDV biện chứng đã khắc phục được hạn chế của CNDV chất phác thời cổ đại và CNDV siêu hình, là đỉnh cao trong sự phát triển của chủ nghĩa duy vật. CNDV biện chứng phản ánh hiện thực đúng như nó tồn tại và trở thành công cụ hữu hiệu để nhận thức và cải tạo thế giới.
 **Chủ nghĩa duy tâm** cho rằng ý thức, tinh thần có trước, sản sinh ra và quyết định giới tự nhiên. Bằng cách đó, CNDT thừa nhận sự sáng tạo của một lực lượng siêu nhiên nào đó đối với toàn bộ thế giới. CNDT có hai hình thức:
-- **CNDT chủ quan:** thừa nhận tính thứ nhất của ý thức con người, phủ nhận sự tồn tại khách quan của hiện thực, khẳng định mọi sự vật, hiện tượng chỉ là phức hợp của những cảm giác. (Cantơ: "Vẻ đẹp không nằm ở đôi má hồng của người thiếu nữ mà ở trong đôi mắt của kẻ si tình".)
-- **CNDT khách quan:** cũng thừa nhận tính thứ nhất của ý thức, nhưng coi đó là thứ tinh thần khách quan có trước và tồn tại độc lập với con người. Thực thể tinh thần khách quan này thường được gọi bằng những tên khác nhau như ý niệm, tinh thần tuyệt đối, lý tính thế giới,…
+- **CNDT chủ quan:** thừa nhận tính thứ nhất của ý thức con người, phủ nhận sự tồn tại khách quan của hiện thực, khẳng định mọi sự vật, hiện tượng chỉ là phức hợp của những cảm giác của cá nhân, của chủ thể. Đại biểu: Beccơly, Hium, Phichtơ, Makhơ. (Câu thường được dẫn để minh họa: "Vẻ đẹp không nằm ở đôi má hồng của người thiếu nữ mà ở trong đôi mắt của kẻ si tình".)
+- **CNDT khách quan:** cũng thừa nhận tính thứ nhất của ý thức, nhưng coi đó là thứ tinh thần khách quan có trước và tồn tại độc lập với con người. Thực thể tinh thần khách quan này thường được gọi bằng những tên khác nhau như ý niệm, tinh thần tuyệt đối, ý niệm tuyệt đối, lý tính thế giới,… Đại biểu: Platôn, Hêghen.
 + Hêghen là nhà triết học duy tâm khách quan, đại biểu xuất sắc của triết học cổ điển Đức. Nguyên lý xuất phát và xuyên suốt triết học Hêghen là sự đồng nhất giữa tư duy và tồn tại: toàn bộ thực tại khách quan (tự nhiên và lịch sử thế giới) là biểu hiện của "lý tính thế giới" hay "tinh thần thế giới", mà Hêghen gọi là "ý niệm tuyệt đối".
+=> Hai hình thức CNDT khác nhau ở quan niệm cụ thể về cái có trước, nhưng đều thống nhất rằng ý thức, tinh thần là cái có trước, sinh ra và quyết định vật chất.
 => Học thuyết triết học nào chỉ thừa nhận một trong hai thực thể (vật chất hoặc tinh thần) là bản nguyên (nguồn gốc) của thế giới, quyết định sự vận động của thế giới thì được gọi là **nhất nguyên luận** (nhất nguyên luận duy vật hoặc nhất nguyên luận duy tâm).
 ## 4. Nhị nguyên luận
-- Giải thích thế giới bằng cả hai bản nguyên vật chất và tinh thần, xem vật chất và tinh thần là hai bản nguyên có thể cùng quyết định nguồn gốc và sự vận động của thế giới (Đêcáctơ).
+- Giải thích thế giới bằng cả hai bản nguyên vật chất và tinh thần, xem vật chất và tinh thần là hai bản nguyên có thể cùng quyết định nguồn gốc và sự vận động của thế giới (Đêcáctơ). Vật chất và ý thức song song tồn tại, không có cái nào có trước.
 - Người theo nhị nguyên luận thường khi giải quyết một vấn đề nào đó, ở thời điểm này là duy vật, nhưng ở thời điểm khác lại là duy tâm.
-=> Xét cho cùng, chủ nghĩa nhị nguyên thuộc chủ nghĩa duy tâm.
+=> Nhị nguyên luận không triệt để trong việc giải quyết vấn đề cơ bản của triết học: muốn đứng ngoài, đứng trên cả CNDV và CNDT nhưng thường rơi vào chủ nghĩa duy tâm. Xét cho cùng, chủ nghĩa nhị nguyên thuộc chủ nghĩa duy tâm.
 ## 5. Cách giải quyết mặt thứ hai
-- **Thuyết khả tri (thuyết có thể biết):** đa số các nhà triết học thừa nhận khả năng nhận thức thế giới của con người. Về nguyên tắc, con người có thể hiểu được bản chất của sự vật, hiện tượng.
+- **Thuyết khả tri (thuyết có thể biết):** đa số các nhà triết học thừa nhận khả năng nhận thức thế giới của con người. Về nguyên tắc, con người có thể hiểu được bản chất của sự vật, hiện tượng. Cả nhà duy vật và duy tâm đều có thể là khả tri, nhưng cơ sở khác nhau:
++ Duy vật: nhận thức là sự phản ánh thế giới khách quan bởi ý thức con người, đi từ chưa biết đến biết, từ biết ít đến biết nhiều, từ hiện tượng bên ngoài đến bản chất bên trong.
++ Duy tâm: nhận thức chỉ là sự tự hồi tưởng, tự nhận thức của "ý niệm" (Platôn), của "ý niệm tuyệt đối" (Hêghen) về chính mình.
 - **Thuyết bất khả tri (thuyết không thể biết):** phủ nhận khả năng nhận thức của con người. Về nguyên tắc, con người không thể hiểu được bản chất của sự vật, hiện tượng mà chỉ hiểu được những cái thế giới biểu hiện ra: bề ngoài, hạn hẹp, cắt xén về đối tượng; dù có tính xác thực, những hiểu biết ấy không cho phép đồng nhất với đối tượng, không phải là cái tuyệt đối tin cậy (Hium, Cantơ).
-- **Trào lưu hoài nghi luận** (triết học Hy Lạp cổ đại): nâng sự hoài nghi lên thành nguyên tắc trong việc xem xét tri thức đã đạt được, cho rằng con người không thể đạt tới chân lý khách quan.
+- **Trào lưu hoài nghi luận** (đại biểu: Pirôn, nhà triết học Hy Lạp cổ đại; Hium): nâng sự hoài nghi lên thành nguyên tắc trong việc xem xét tri thức đã đạt được, cho rằng con người không thể đạt tới chân lý khách quan.
 
 @@ 6 | 2 | doc:6:2
 S: Định nghĩa vật chất của Lênin
@@ -78,7 +81,7 @@ M:    Cổ đại: nước, lửa, không khí, nguyên tử
 M:    TK XVII–XVIII: khối lượng, quảng tính
 M:    → đồng nhất VC với dạng cụ thể / thuộc tính
 M:  Hoàn cảnh ra đời
-M:    1895–1916: tia X, phóng xạ, điện tử, thuyết tương đối
+M:    1895–1905: tia X, phóng xạ, điện tử, thuyết tương đối
 M:    Khủng hoảng thế giới quan, CNDT xuyên tạc
 M:  Định nghĩa
 M:    Phạm trù triết học → thực tại khách quan
@@ -91,11 +94,11 @@ M:    3. Ý thức chỉ là phản ánh của vật chất
 M:  Ý nghĩa (3 ý)
 M:    Giải quyết triệt để 2 mặt VĐCB
 M:    Khắc phục CNDV siêu hình, chống CNDT
-M:    Cơ sở xác định vật chất trong xã hội
+M:    Cơ sở xác định vật chất trong xã hội (tồn tại xã hội)
 ---
 ## 1. Khái quát quan điểm về vật chất trước Mác
-- **Thời cổ đại:** khoa học kỹ thuật chưa phát triển, nhận thức con người còn hạn chế, nên các nhà triết học nhận thức thế giới một cách trực quan, cảm tính. Họ đồng nhất vật chất với nước (Talét), lửa (Hêraclít), không khí (Anaximen), nguyên tử (Lơxíp và Đêmôcrít),…
-- **Thế kỷ XVII, XVIII:** cơ học cổ điển của Niutơn thịnh hành, các nhà triết học đề cao vai trò của khối lượng, nên đồng nhất vật chất với khối lượng (Niutơn), với quảng tính (Đêcáctơ).
+- **Thời cổ đại:** khoa học kỹ thuật chưa phát triển, nhận thức con người còn hạn chế, nên các nhà triết học nhận thức thế giới một cách trực quan, cảm tính. Họ đồng nhất vật chất với nước (Talét), lửa (Hêraclít), không khí (Anaximen), nguyên tử (Lơxíp và Đêmôcrít); ở phương Đông là Tứ đại: đất, nước, lửa, gió (Ấn Độ), Ngũ hành: kim, mộc, thủy, hỏa, thổ (Trung Quốc),… Quan niệm này về cơ bản là đúng vì xuất phát từ vật chất để giải thích thế giới, nhưng còn thô sơ, phỏng đoán. Thuyết nguyên tử của Đêmôcrít là đỉnh cao của quan niệm duy vật cổ đại.
+- **Thế kỷ XVII, XVIII:** cơ học cổ điển của Niutơn thịnh hành, các nhà triết học đề cao vai trò của khối lượng, nên đồng nhất vật chất với khối lượng (Niutơn), với quảng tính (Đêcáctơ), với nguyên tử (Ph. Bêcơn) hay với các vật thể cụ thể (Hônbách).
 => Điểm chung của các quan điểm trước Mác: đồng nhất vật chất với những dạng cụ thể của vật chất hoặc với một thuộc tính nào đó của nó.
 ## 2. Hoàn cảnh ra đời của định nghĩa
 Cuối thế kỷ XIX – đầu thế kỷ XX, với những phát hiện mới trong khoa học tự nhiên, con người có những hiểu biết sâu sắc hơn về nguyên tử:
@@ -104,17 +107,18 @@ Cuối thế kỷ XIX – đầu thế kỷ XX, với những phát hiện mới
 - **1897:** Tômxơn phát hiện ra điện tử.
 - **1898 – 1902:** vợ chồng Mari Quyri khám phá ra chất phóng xạ mạnh là pôlôni và rađi. Những phát hiện đó chứng tỏ nguyên tử không phải là phần tử nhỏ nhất mà có thể phân chia, chuyển hóa.
 - **1901:** Kaufman chứng minh khối lượng của điện tử không phải bất biến mà thay đổi theo vận tốc vận động của điện tử.
-- **1905 và 1916:** thuyết tương đối hẹp và thuyết tương đối rộng của Anhxtanh chứng minh không gian, thời gian, khối lượng luôn biến đổi cùng sự vận động của vật chất.
+- **1905:** thuyết tương đối hẹp của Anhxtanh chứng minh không gian, thời gian, khối lượng luôn biến đổi cùng sự vận động của vật chất. (Thuyết tương đối rộng ra đời năm 1916, sau định nghĩa của Lênin, tiếp tục củng cố điều này.)
 Trước những phát hiện đó:
 - Không ít nhà khoa học và triết học đứng trên lập trường duy vật tự phát, siêu hình đã hoang mang, dao động, hoài nghi tính đúng đắn của chủ nghĩa duy vật. Nhiều nhà khoa học tự nhiên trượt từ chủ nghĩa duy vật máy móc, siêu hình sang chủ nghĩa tương đối, rồi rơi vào chủ nghĩa duy tâm, gây nên cuộc **khủng hoảng thế giới quan** trong vật lý học cũng như triết học.
 - Chủ nghĩa duy tâm xuyên tạc rằng vật chất đã tiêu tan, chỉ còn ý thức; duy vật mất đi, chỉ còn duy tâm.
 => Triết học duy vật lúc này cần đưa ra một quan niệm đúng đắn, khoa học về phạm trù vật chất. Lênin đã dựa vào các thành tựu khoa học để đưa ra định nghĩa khoa học, toàn diện về vật chất, giải quyết vấn đề này.
-## 3. Định nghĩa vật chất của Lênin
+## 3. Định nghĩa vật chất của Lênin (1908)
 "Vật chất là một phạm trù triết học dùng để chỉ **thực tại khách quan** được **đem lại cho con người trong cảm giác**, được **cảm giác của chúng ta chép lại, chụp lại, phản ánh** và **tồn tại không lệ thuộc vào cảm giác**."
+**Phương pháp định nghĩa** đặc biệt, không theo cách thông thường: Lênin đặt "vật chất" đối lập với "ý thức" và chỉ ra cái nào có trước và quyết định, cái nào có sau và bị quyết định.
 ## 4. Phân tích định nghĩa
 **Thứ nhất, vật chất là phạm trù triết học, là thực tại khách quan**, cái tồn tại hiện thực bên ngoài ý thức và không lệ thuộc vào ý thức. Lênin: "dùng để chỉ thực tại khách quan… không lệ thuộc vào cảm giác".
-- Nói vật chất là một phạm trù triết học, tức là phạm trù này là sản phẩm của sự trừu tượng hóa, không có sự tồn tại cảm tính. Theo Lênin, phạm trù này dùng để chỉ cái đặc tính duy nhất của vật chất mà CNDV triết học gắn liền với việc thừa nhận nó: đặc tính tồn tại với tư cách là hiện thực khách quan, tồn tại độc lập với ý thức chúng ta.
-- Tồn tại không lệ thuộc vào cảm giác tức là dù chúng ta đã nhận thức được nó hay chưa, nó vẫn tồn tại, tức là tồn tại khách quan.
+- Nói vật chất là một phạm trù triết học, tức là phạm trù này là sản phẩm của sự trừu tượng hóa, không có sự tồn tại cảm tính. Đây là phạm trù rộng nhất, khái quát nhất, nên không được đồng nhất vật chất với vật thể cụ thể; các vật thể chỉ là những dạng tồn tại cụ thể của vật chất. Theo Lênin, phạm trù này dùng để chỉ cái đặc tính duy nhất của vật chất mà CNDV triết học gắn liền với việc thừa nhận nó: đặc tính tồn tại với tư cách là hiện thực khách quan, tồn tại độc lập với ý thức chúng ta.
+- Tồn tại không lệ thuộc vào cảm giác tức là dù chúng ta đã nhận thức được nó hay chưa, nó vẫn tồn tại, tức là tồn tại khách quan. Đây là thuộc tính cơ bản nhất của vật chất, là tiêu chuẩn để phân biệt cái vật chất với cái không phải vật chất.
 VD: Trước năm 1895, khi Rơnghen chưa phát hiện ra, tia X đã tồn tại trong thế giới này, chỉ là chúng ta chưa biết đến nó. Tia X tồn tại khách quan, không phụ thuộc vào ý muốn của chúng ta.
 - Vật chất bao gồm cả những cái con người đã nhận thức được và những cái con người chưa nhận thức được. Thế giới vật chất là vô cùng, vô tận.
 **Thứ hai, vật chất là cái mà khi tác động vào các giác quan con người thì đem lại cho con người cảm giác.** Lênin: "được đem lại cho con người trong cảm giác".
@@ -129,8 +133,8 @@ VD: Ăn quả cam thấy ngọt, cảm giác đó chính là sự phản ánh th
 => Như vậy, cảm giác là cơ sở duy nhất của mọi sự hiểu biết, song bản thân nó lại không ngừng chép lại, chụp lại, phản ánh hiện thực khách quan, nên về nguyên tắc con người có thể nhận thức được thế giới vật chất.
 ## 5. Ý nghĩa của định nghĩa
 - Giải quyết triệt để **hai mặt vấn đề cơ bản của triết học** trên lập trường duy vật biện chứng.
-- Khắc phục được hạn chế, sai lầm trong quan niệm về vật chất của chủ nghĩa duy vật siêu hình; cung cấp nguyên tắc thế giới quan và phương pháp luận khoa học để **đấu tranh chống chủ nghĩa duy tâm, thuyết không thể biết, chủ nghĩa duy vật siêu hình** và mọi biểu hiện của chúng trong triết học tư sản hiện đại về phạm trù này.
-- Là **cơ sở khoa học để xác định vật chất trong lĩnh vực đời sống xã hội**: đó là điều kiện sinh hoạt vật chất, hoạt động vật chất và các quan hệ vật chất xã hội giữa người với người.
+- Khắc phục được hạn chế, sai lầm trong quan niệm về vật chất của chủ nghĩa duy vật siêu hình; cung cấp nguyên tắc thế giới quan và phương pháp luận khoa học để **đấu tranh chống chủ nghĩa duy tâm, thuyết không thể biết, chủ nghĩa duy vật siêu hình** và mọi biểu hiện của chúng trong triết học tư sản hiện đại về phạm trù này. Nhờ đó, định nghĩa góp phần đưa khoa học tự nhiên, nhất là vật lý học, thoát khỏi cuộc khủng hoảng, cổ vũ các nhà khoa học tin vào khả năng nhận thức của con người và tiếp tục khám phá những thuộc tính mới của vật chất.
+- Là **cơ sở khoa học để xác định vật chất trong lĩnh vực đời sống xã hội**: đó là điều kiện sinh hoạt vật chất, hoạt động vật chất và các quan hệ vật chất xã hội giữa người với người. Vật chất trong xã hội chính là **tồn tại xã hội**. Định nghĩa vì thế tạo cơ sở cho sự thống nhất giữa CNDV biện chứng và CNDV lịch sử.
 
 @@ 6 | 3 | doc:6:3
 S: Nguồn gốc và bản chất của ý thức
@@ -162,10 +166,10 @@ VD: Dấu chân in lên cát, soi gương, viết bảng,…
 - **Phản ánh sinh học:** đặc trưng cho vật chất hữu sinh, có tính định hướng, lựa chọn, giúp cơ thể sống thích nghi với môi trường để tồn tại. Thể hiện qua 3 trình độ: ở thực vật là tính kích thích; ở động vật có hệ thần kinh là sự phản xạ; ở động vật cấp cao có bộ óc là tâm lý.
 VD: Tính kích thích: cây hướng dương quay về phía mặt trời. Phản xạ: nghe ai gọi thì quay lại, chạm tay vào nước nóng thì rụt tay lại. Tâm lý: con vật cũng có tình cảm vui buồn, nhưng chỉ dừng ở bản năng.
 - **Phản ánh ý thức:** hình thức phản ánh cao nhất của thế giới vật chất, chỉ riêng có ở con người; là sự phản ánh thế giới hiện thực vào bộ óc người một cách năng động, sáng tạo.
-VD: Phản xạ có điều kiện ở người.
+VD: Thấy mây đen, con người không chỉ tìm chỗ trú mà còn hiểu vì sao có mưa, từ đó dự báo thời tiết, làm ra áo mưa, nhà cửa.
 => Do đó, sự xuất hiện con người và hình thành bộ óc người có năng lực phản ánh hiện thực khách quan là nguồn gốc tự nhiên của ý thức.
 ## 2. Nguồn gốc xã hội của ý thức
-**Vai trò của lao động:** (Lao động là quá trình con người sử dụng công cụ tác động vào giới tự nhiên nhằm cải biến nó cho phù hợp với nhu cầu của mình.)
+**Vai trò của lao động:** Lao động làm biến đổi thế giới khách quan, đồng thời làm biến đổi chính bản thân con người. (Lao động là quá trình con người sử dụng công cụ tác động vào giới tự nhiên nhằm cải biến nó cho phù hợp với nhu cầu của mình.)
 - Lao động đã giải phóng con người khỏi thế giới động vật; giúp con người có khả năng sáng tạo ra công cụ lao động và sử dụng công cụ ấy phục vụ mục đích sống của mình.
 - Lao động giúp con người tìm ra lửa, nấu chín thức ăn, làm cho bộ não người ngày càng phát triển và hoàn thiện về mặt sinh học.
 - Nhờ lao động, con người tác động vào thế giới khách quan, làm thế giới khách quan bộc lộ những thuộc tính, đặc điểm, nhờ đó con người nhận thức được tốt hơn.
@@ -191,11 +195,11 @@ Về bản chất, ý thức là hình ảnh chủ quan của thế giới khác
 + Chuyển hóa mô hình từ tư duy ra hiện thực khách quan.
 => Phản ánh và sáng tạo là hai mặt thuộc bản chất của ý thức.
 **Thứ ba, ý thức là một hiện tượng xã hội và mang bản chất xã hội.**
-- Sự ra đời và tồn tại của ý thức gắn liền với hoạt động thực tiễn, chịu sự chi phối của các quy luật tự nhiên và xã hội. Ý thức là hình thức phản ánh cao nhất, riêng có của óc người về hiện thực khách quan trên cơ sở thực tiễn lịch sử – xã hội.
+- Sự ra đời và tồn tại của ý thức gắn liền với hoạt động thực tiễn, không chỉ chịu sự chi phối của các quy luật sinh học (tự nhiên) mà chủ yếu là của các quy luật xã hội, do nhu cầu giao tiếp xã hội và các điều kiện sinh hoạt hiện thực của con người quy định. Ý thức là hình thức phản ánh cao nhất, riêng có của óc người về hiện thực khách quan trên cơ sở thực tiễn lịch sử – xã hội.
 
 @@ 6 | 4 | new
 S: Nguyên tắc toàn diện
-Q: Phân tích cơ sở lý luận của Nguyên tắc Mối liên hệ phổ biến (Nguyên tắc toàn diện)? ĐCSVN đã vận dụng nguyên tắc này như thế nào trong thời kỳ đổi mới?
+Q: Phân tích cơ sở lý luận của Nguyên tắc Toàn diện? ĐCSVN đã vận dụng nguyên tắc này như thế nào trong thời kỳ đổi mới?
 R:- Nguyên tắc Toàn diện (yêu cầu) (1,5đ)
 R:- Cơ sở lý luận: Nội dung Nguyên lý về Mối liên hệ phổ biến (3,5đ)
 R:+ Khái niệm & Phân tích khái niệm Mối liên hệ (1đ)
@@ -229,19 +233,21 @@ M:    Ba đột phá chiến lược
 - Cơ sở của mối liên hệ phổ biến là **tính thống nhất vật chất của thế giới**: các sự vật dù đa dạng đến đâu cũng chỉ là những dạng tồn tại khác nhau của một thế giới vật chất duy nhất.
 - Mối liên hệ không chỉ có giữa các sự vật với nhau mà còn có giữa các mặt, các yếu tố, các giai đoạn bên trong mỗi sự vật.
 ## 2. Tính chất của mối liên hệ
-**a. Tính khách quan:** Mối liên hệ là cái vốn có của sự vật, hiện tượng, tồn tại không phụ thuộc vào ý thức con người. Con người chỉ có thể nhận thức và vận dụng các mối liên hệ chứ không thể tạo ra hay xóa bỏ chúng.
+**a. Tính khách quan:** Mối liên hệ là cái vốn có của sự vật, hiện tượng, tồn tại không phụ thuộc vào ý thức con người: sự vật, hiện tượng tồn tại khách quan nên mối liên hệ giữa chúng cũng khách quan. Con người chỉ có thể nhận thức và vận dụng các mối liên hệ chứ không thể tạo ra hay xóa bỏ chúng.
 VD: Mối liên hệ giữa rừng đầu nguồn và lũ lụt: chặt phá rừng thì lũ quét, sạt lở xảy ra, dù con người có muốn hay không.
-**b. Tính phổ biến:** Mối liên hệ tồn tại ở mọi sự vật, hiện tượng, trong mọi lĩnh vực tự nhiên, xã hội và tư duy; tồn tại cả giữa các sự vật với nhau lẫn giữa các mặt, các yếu tố bên trong mỗi sự vật.
+**b. Tính phổ biến:** Mối liên hệ tồn tại ở mọi sự vật, hiện tượng, trong mọi lĩnh vực tự nhiên, xã hội và tư duy, trong mọi không gian, thời gian; tồn tại cả giữa các sự vật với nhau lẫn giữa các mặt, các yếu tố bên trong mỗi sự vật.
 VD: Trong cơ thể, các hệ tuần hoàn, hô hấp, tiêu hóa liên hệ chặt chẽ; trong xã hội, kinh tế – chính trị – văn hóa tác động qua lại; trong tư duy, các khái niệm liên hệ với nhau.
 **c. Tính đa dạng, phong phú:** Các sự vật khác nhau có những mối liên hệ khác nhau; một sự vật có nhiều mối liên hệ với vị trí, vai trò khác nhau; cùng một mối liên hệ nhưng trong điều kiện, giai đoạn khác nhau cũng có tính chất, vai trò khác nhau.
+- Mối liên hệ **bên trong** (giữa các yếu tố, các thuộc tính, các mặt của một sự vật) quy định sự tồn tại và phát triển của sự vật; mối liên hệ **bên ngoài** là mối liên hệ giữa các sự vật, hiện tượng với nhau.
 - Có thể phân chia: mối liên hệ bên trong – bên ngoài; chủ yếu – thứ yếu; bản chất – không bản chất; trực tiếp – gián tiếp; tất nhiên – ngẫu nhiên…
 VD: Một sinh viên có mối liên hệ với gia đình, bạn bè, thầy cô, nhà trường, xã hội; trong đó mối liên hệ với việc học tập (bên trong, chủ yếu) quyết định kết quả học tập hơn các mối liên hệ khác.
 ## 3. Nguyên tắc toàn diện (yêu cầu phương pháp luận)
 Từ nguyên lý về mối liên hệ phổ biến, trong nhận thức và hoạt động thực tiễn cần quán triệt nguyên tắc toàn diện:
-- **Thứ nhất,** khi nghiên cứu, xem xét một sự vật phải đặt nó trong tổng thể các mối liên hệ: xem xét các mặt, các yếu tố, các mối liên hệ của nó, kể cả những khâu trung gian, gián tiếp.
+- **Thứ nhất,** khi nghiên cứu, xem xét một sự vật phải coi nó là một chỉnh thể thống nhất, đặt nó trong tổng thể các mối liên hệ: xem xét các mặt, các yếu tố, các mối liên hệ của nó, kể cả những khâu trung gian, gián tiếp.
 - **Thứ hai,** phải rút ra được các mặt, các mối liên hệ tất yếu, bản chất, chủ yếu của sự vật; phân biệt vị trí, vai trò của từng mối liên hệ. Toàn diện không có nghĩa là dàn trải, cào bằng mà phải có trọng tâm, trọng điểm.
 - **Thứ ba,** phải xem xét sự vật trong mối liên hệ với các sự vật khác và với môi trường xung quanh, trong không gian, thời gian và điều kiện lịch sử cụ thể.
 - **Thứ tư,** chống quan điểm phiến diện, một chiều (chỉ thấy một mặt, một mối liên hệ); chống chủ nghĩa chiết trung (kết hợp vô nguyên tắc các mối liên hệ) và thuật ngụy biện (đánh tráo mối liên hệ cơ bản bằng mối liên hệ không cơ bản).
+- Trong hoạt động thực tiễn, muốn giải quyết vấn đề gì phải thực hiện các giải pháp một cách **đồng bộ, toàn diện**.
 ## 4. Sự vận dụng của Đảng Cộng sản Việt Nam trong thời kỳ đổi mới
 **a. Đổi mới toàn diện:**
 - Đại hội VI (1986) khởi xướng đường lối đổi mới **toàn diện** đất nước: đổi mới kinh tế, chính trị, văn hóa, xã hội, quốc phòng – an ninh, đối ngoại và đổi mới tư duy, đổi mới công tác xây dựng Đảng.
@@ -286,23 +292,27 @@ M:    Vận dụng linh hoạt các bước nhảy
 **Phân biệt chất với thuộc tính:**
 - Thuộc tính là những tính chất, trạng thái, yếu tố cấu thành sự vật, được bộc lộ ra qua quan hệ với sự vật khác. Mỗi sự vật có rất nhiều thuộc tính, gồm thuộc tính cơ bản và thuộc tính không cơ bản.
 - Chỉ những **thuộc tính cơ bản** mới hợp thành chất của sự vật; khi thuộc tính cơ bản thay đổi thì chất thay đổi. Thuộc tính chỉ là một mặt biểu hiện, còn chất là sự thống nhất của các thuộc tính cơ bản.
+- Mỗi sự vật có nhiều chất, tùy theo mối quan hệ được xem xét.
 - Chất của sự vật không chỉ do các yếu tố cấu thành quyết định mà còn do **phương thức liên kết (kết cấu)** giữa các yếu tố quy định.
 VD: Kim cương và than chì đều do nguyên tố cacbon tạo nên, nhưng do cách liên kết các nguyên tử khác nhau nên chất của chúng hoàn toàn khác nhau (kim cương rất cứng, than chì mềm).
 **Lượng** là phạm trù triết học dùng để chỉ tính quy định khách quan vốn có của sự vật về mặt số lượng, quy mô, trình độ, nhịp điệu của sự vận động và phát triển cũng như các thuộc tính của sự vật.
 **Đặc điểm của lượng:**
 - Lượng mang tính khách quan, vốn có của sự vật.
 - Lượng có thể được biểu thị bằng con số, đại lượng cụ thể (VD: phân tử nước gồm 2 nguyên tử H và 1 nguyên tử O; một lớp học có 50 sinh viên), hoặc bằng sự trừu tượng, khái quát (VD: trình độ nhận thức, ý thức trách nhiệm của một người).
+- Có lượng biểu thị yếu tố quy định kết cấu bên trong, có lượng chỉ vạch ra yếu tố quy định bên ngoài của sự vật.
 - Lượng thường xuyên biến đổi; sự phân biệt giữa chất và lượng chỉ là tương đối, tùy theo mối quan hệ cụ thể.
 ## 3. Mối quan hệ biện chứng giữa chất và lượng
 Mỗi sự vật là sự thống nhất giữa chất và lượng. Sự thay đổi về lượng và về chất diễn ra cùng với sự vận động của sự vật, nhưng không tách rời mà tác động lẫn nhau.
 **a. Các khái niệm độ, điểm nút, bước nhảy**
-- **Độ** là khoảng giới hạn trong đó sự thay đổi về lượng chưa làm thay đổi căn bản về chất của sự vật.
+- **Độ** là phạm trù chỉ sự thống nhất giữa lượng và chất, là khoảng giới hạn trong đó sự thay đổi về lượng (tăng lên hoặc giảm đi) chưa làm thay đổi căn bản về chất của sự vật.
 VD: Ở áp suất bình thường, nước trong khoảng 0°C – 100°C vẫn ở trạng thái lỏng.
 - **Điểm nút** là thời điểm mà tại đó sự thay đổi về lượng đã đủ làm thay đổi về chất của sự vật.
 VD: 0°C và 100°C là các điểm nút của nước.
-- **Bước nhảy** là sự chuyển hóa về chất của sự vật do sự thay đổi về lượng trước đó gây nên. Bước nhảy kết thúc một giai đoạn phát triển và mở đầu một giai đoạn mới. Có các hình thức: bước nhảy đột biến và bước nhảy dần dần; bước nhảy toàn bộ và bước nhảy cục bộ.
+- **Bước nhảy** là sự chuyển hóa về chất của sự vật do sự thay đổi về lượng trước đó gây nên. Bước nhảy kết thúc một giai đoạn phát triển và mở đầu một giai đoạn mới, là sự gián đoạn trong quá trình phát triển liên tục của sự vật. Các hình thức:
++ Căn cứ vào nhịp điệu: bước nhảy đột biến và bước nhảy dần dần.
++ Căn cứ vào quy mô: bước nhảy cục bộ và bước nhảy toàn bộ.
 **b. Lượng biến đổi dẫn đến chất đổi**
-- Sự thay đổi về lượng diễn ra dần dần, liên tục. Khi lượng tích lũy vượt quá giới hạn của độ, đạt tới điểm nút thì sẽ diễn ra bước nhảy, chất cũ mất đi, chất mới ra đời.
+- Sự biến đổi của bất kỳ sự vật nào cũng bắt đầu từ sự biến đổi về lượng. Sự thay đổi về lượng diễn ra dần dần, liên tục. Khi lượng tích lũy vượt quá giới hạn của độ, đạt tới điểm nút thì sẽ diễn ra bước nhảy, chất cũ mất đi, chất mới ra đời.
 VD: Sinh viên tích lũy kiến thức qua từng học kỳ (lượng). Khi đủ tín chỉ và bảo vệ thành công khóa luận (điểm nút) thì tốt nghiệp, trở thành cử nhân (bước nhảy, chất mới).
 **c. Sự tác động trở lại của chất đối với lượng**
 - Chất mới ra đời lại tác động trở lại lượng: làm thay đổi quy mô, kết cấu, nhịp điệu, tốc độ vận động của sự vật, tạo ra một độ mới, điểm nút mới.
@@ -311,7 +321,7 @@ VD: Khi đã trở thành cử nhân, người đó có trình độ mới, làm
 ## 4. Ý nghĩa phương pháp luận
 - Trong nhận thức và hoạt động thực tiễn phải biết **từng bước tích lũy về lượng** để làm biến đổi về chất; tránh tư tưởng nôn nóng, đốt cháy giai đoạn, chủ quan duy ý chí (**"tả khuynh"**).
 - Khi lượng đã tích lũy đủ đến điểm nút thì phải **kiên quyết thực hiện bước nhảy**; tránh tư tưởng bảo thủ, trì trệ, ngại khó (**"hữu khuynh"**).
-- Phải vận dụng linh hoạt các hình thức bước nhảy cho phù hợp với từng điều kiện, lĩnh vực cụ thể.
+- Phải vận dụng linh hoạt các hình thức bước nhảy cho phù hợp với từng lĩnh vực và từng điều kiện khách quan, chủ quan cụ thể.
 - Vì chất phụ thuộc vào phương thức liên kết giữa các yếu tố, nên cần biết lựa chọn, thay đổi **kết cấu, phương thức liên kết** để thay đổi về chất của sự vật.
 
 @@ 6 | 6 | doc:6:13
@@ -338,7 +348,8 @@ M:    Cảm tính là cơ sở
 M:    Lý tính định hướng, làm sâu sắc
 M:  Trở về thực tiễn
 M:    Mục đích của nhận thức
-M:    Cơ sở và tiêu chuẩn của chân lý
+M:    Cơ sở, động lực của nhận thức
+M:    Tiêu chuẩn của chân lý
 M:  Ý nghĩa
 M:    Xuất phát từ thực tiễn
 M:    Chống duy cảm, duy lý
@@ -358,7 +369,7 @@ Là giai đoạn đầu tiên của quá trình nhận thức, con người nh�
 ## 3. Nhận thức lý tính (tư duy trừu tượng)
 Là giai đoạn cao của nhận thức, bắt nguồn từ nhận thức cảm tính nhưng sâu sắc hơn; ở giai đoạn này con người nhận thức được những thuộc tính, mối liên hệ bản chất, mang tính quy luật của sự vật. Gồm ba hình thức cơ bản:
 - **Khái niệm:** phản ánh những thuộc tính bản chất, chung của một nhóm sự vật, hiện tượng trong thế giới khách quan, được biểu đạt bằng một từ hay một cụm từ. Khái niệm là kết quả của quá trình trừu tượng hóa, khái quát hóa những hiểu biết do nhận thức cảm tính đem lại; là cơ sở để xây dựng hệ thống tri thức khoa học, hệ thống lý luận. Khái niệm thường xuyên vận động, phát triển, là cơ sở để hình thành phán đoán và tư duy khoa học.
-- **Phán đoán:** liên kết các khái niệm đã biết nhằm khẳng định hoặc phủ định một thuộc tính nào đó của sự vật. Gồm 3 loại: phán đoán đơn nhất, phán đoán đặc thù, phán đoán phổ biến; trong đó phán đoán phổ biến phản ánh sự vật bao quát, rộng lớn nhất. Tuy nhiên, phán đoán mới giúp nhận thức mối liên hệ giữa cái đơn nhất với cái phổ biến, chưa cho biết được mối liên hệ giữa các phán đoán khác nhau, nên chưa đáp ứng đủ yêu cầu nhận thức của con người.
+- **Phán đoán:** liên kết các khái niệm đã biết nhằm khẳng định hoặc phủ định một thuộc tính nào đó của sự vật; được biểu hiện dưới hình thức ngôn ngữ thành một mệnh đề hoặc câu. Gồm 3 loại: phán đoán đơn nhất, phán đoán đặc thù, phán đoán phổ biến; trong đó phán đoán phổ biến phản ánh sự vật bao quát, rộng lớn nhất. Tuy nhiên, phán đoán mới giúp nhận thức mối liên hệ giữa cái đơn nhất với cái phổ biến, chưa cho biết được mối liên hệ giữa các phán đoán khác nhau, nên chưa đáp ứng đủ yêu cầu nhận thức của con người.
 - **Suy luận:** từ một số phán đoán đã biết làm tiền đề để rút ra phán đoán mới làm kết luận. Trong suy luận, ta nhận thức thế giới một cách gián tiếp, dùng tri thức đã có để suy ra tri thức mới. Tùy trật tự kết hợp các phán đoán mà có các hình thức suy luận khác nhau, phổ biến nhất là suy luận diễn dịch và suy luận quy nạp. Ngoài ra, trực giác lý tính cũng giúp con người phát hiện ra tri thức mới đúng đắn và nhanh chóng.
 **Đặc điểm:**
 + Khái niệm, phán đoán, suy luận không tách rời nhau mà liên hệ biện chứng, tác động và quy định lẫn nhau.
@@ -366,15 +377,189 @@ Là giai đoạn cao của nhận thức, bắt nguồn từ nhận thức cảm
 ## 4. Quan hệ giữa nhận thức cảm tính và nhận thức lý tính
 - Nhận thức cảm tính là cơ sở cho nhận thức lý tính; không có nhận thức cảm tính thì không có nhận thức lý tính. Tư duy trừu tượng nếu không bắt nguồn từ cảm tính thì không có cơ sở để phản ánh đúng đắn sự vật.
 - Nhận thức lý tính giúp nhận thức cảm tính có sự định hướng đúng đắn và trở nên sâu sắc hơn; nhờ nhận thức lý tính, con người mới nhận thức được bản chất của sự vật.
+- Tuy nhiên, nhận thức lý tính chứa đựng khả năng xa rời hiện thực, nên phải trở về thực tiễn để kiểm tra.
 => Hai giai đoạn có đặc điểm khác nhau nhưng thống nhất với nhau; mỗi giai đoạn có vị trí, vai trò riêng, bổ sung, hỗ trợ lẫn nhau, là hai yếu tố không thể tách rời của một quá trình nhận thức thống nhất. Chuyển từ nhận thức cảm tính lên lý tính là sự chuyển hóa biện chứng, là bước nhảy vọt từ hiểu biết cụ thể, cảm tính đến hiểu biết khái quát về bản chất sự vật.
 ## 5. Từ tư duy trừu tượng đến thực tiễn
-- Mục đích của nhận thức là phục vụ thực tiễn, để cải tạo hiện thực.
+- **Thực tiễn là mục đích của nhận thức:** mục đích của nhận thức là phục vụ thực tiễn, để cải tạo hiện thực. Tri thức chỉ có ý nghĩa khi được áp dụng vào đời sống; nếu không vì thực tiễn, nhận thức sẽ mất phương hướng.
 - Hiện thực khách quan luôn vận động, biến đổi; muốn bổ sung tri thức mới về sự vật phải thông qua hoạt động thực tiễn.
-- Thực tiễn đóng vai trò là cơ sở của toàn bộ quá trình nhận thức và của mỗi giai đoạn trong quá trình ấy.
-- Thực tiễn kiểm tra tính đúng đắn của tri thức mới; là tiêu chuẩn duy nhất, không gì thay thế được, để đánh giá tính xác thực của kết quả nhận thức, của những tri thức thu được.
+- **Thực tiễn là cơ sở, động lực của nhận thức:** là cơ sở của toàn bộ quá trình nhận thức và của mỗi giai đoạn trong quá trình ấy; làm cho các thuộc tính của sự vật bộc lộ ra, làm giác quan con người tinh tế hơn và tạo ra công cụ, phương tiện nghiên cứu ngày càng tinh vi.
+- **Thực tiễn là tiêu chuẩn của chân lý:** thực tiễn kiểm tra tính đúng đắn của tri thức mới; là tiêu chuẩn duy nhất, không gì thay thế được, để đánh giá tính xác thực của kết quả nhận thức, của những tri thức thu được. Tiêu chuẩn này vừa có tính tuyệt đối, vừa có tính tương đối.
 ## 6. Ý nghĩa
 - Trong hoạt động nhận thức phải xuất phát từ thực tiễn, lấy thực tiễn làm thước đo giá trị của những tri thức mới.
 - Là cơ sở lý luận chống lại các quan điểm duy cảm, duy lý, duy ý chí.
+
+@@ 6 | 7 | doc:6:14
+S: Quy luật QHSX phù hợp với LLSX
+Q: Phân tích nội dung quy luật về sự phù hợp của QHSX với trình độ phát triển của LLSX? Đảng CSVN đã vận dụng quy luật này như thế nào trong thời kỳ đổi mới?
+R:- Định nghĩa (2đ)
+R:+ LLSX? Kết cấu LLSX?
+R:+ QHSX? Kết cấu QHSX?
+R:+ Trình độ của LLSX?
+R:- Nội dung quy luật (3đ)
+R:+ Vai trò quyết định của LLSX
+R:+ Sự tác động trở lại của QHSX
+R:- Sự vận dụng của ĐCSVN (1đ)
+R:+ Trước đổi mới
+R:+ Từ khi đổi mới đến nay (Phát triển LLSX? Thay đổi QHSX cho phù hợp?)
+M:Quan hệ sản xuất ⇄ Lực lượng sản xuất
+M:  LLSX (nội dung)
+M:    Quan hệ người – tự nhiên
+M:    Người lao động (quyết định)
+M:    Tư liệu sản xuất
+M:      Đối tượng lao động
+M:      Tư liệu lao động: công cụ, phương tiện
+M:  QHSX (hình thức)
+M:    Quan hệ người – người
+M:    Sở hữu TLSX (quyết định)
+M:    Tổ chức, quản lý
+M:    Phân phối sản phẩm
+M:  LLSX quyết định QHSX
+M:    Nội dung quyết định hình thức
+M:    LLSX động, QHSX ổn định tương đối
+M:    LLSX đổi → QHSX mới ra đời
+M:  QHSX tác động trở lại
+M:    Phù hợp → thúc đẩy
+M:    Không phù hợp (lạc hậu / vượt trước) → kìm hãm
+M:  Đảng vận dụng
+M:    Trước 1986: QHSX vượt trước LLSX
+M:    Từ 1986: CNH, HĐH; đa dạng sở hữu, phân phối
+---
+## 1. Khái niệm và kết cấu
+**Lực lượng sản xuất** là sự kết hợp giữa người lao động với tư liệu sản xuất, tạo ra sức sản xuất và năng lực thực tiễn làm biến đổi các đối tượng vật chất của giới tự nhiên theo nhu cầu nhất định của con người và xã hội. LLSX biểu hiện mối quan hệ giữa con người với tự nhiên.
+**Kết cấu của lực lượng sản xuất:**
+- **Người lao động:** là con người có tri thức, kinh nghiệm, kỹ năng lao động và năng lực sáng tạo nhất định trong quá trình sản xuất của xã hội. Người lao động là chủ thể sáng tạo, đồng thời là chủ thể tiêu dùng mọi của cải vật chất của xã hội. Đây là nguồn lực cơ bản, vô tận và đặc biệt của sản xuất.
+- **Tư liệu sản xuất:** là điều kiện vật chất cần thiết để tổ chức sản xuất, bao gồm đối tượng lao động và tư liệu lao động.
++ **Đối tượng lao động:** những yếu tố vật chất của sản xuất mà người lao động dùng tư liệu lao động tác động lên, nhằm biến đổi chúng cho phù hợp với mục đích sử dụng của con người. Gồm loại có sẵn trong tự nhiên (than, gỗ, quặng,…) và loại đã qua chế biến (sắt, thép, vải,…).
++ **Tư liệu lao động:** những yếu tố vật chất của sản xuất mà con người dựa vào đó để tác động lên đối tượng lao động, nhằm biến đổi đối tượng lao động thành sản phẩm đáp ứng yêu cầu sản xuất của con người. Gồm **công cụ lao động** và **phương tiện lao động**.
++ **Công cụ lao động** là những phương tiện vật chất mà con người trực tiếp sử dụng để tác động vào đối tượng lao động nhằm biến đổi chúng, tạo ra của cải vật chất phục vụ nhu cầu của con người trong xã hội; giữ vai trò quyết định đến năng suất lao động và chất lượng sản phẩm.
++ **Phương tiện lao động** là những yếu tố vật chất của sản xuất, cùng với công cụ lao động mà con người sử dụng để tác động lên đối tượng lao động trong quá trình sản xuất vật chất.
+=> Trong kết cấu của LLSX, người lao động và công cụ lao động là hai yếu tố cơ bản, trong đó người lao động giữ vai trò quyết định nhất.
+**Quan hệ sản xuất** là tổng hợp các quan hệ kinh tế – vật chất giữa người với người trong quá trình sản xuất vật chất.
+**Kết cấu của quan hệ sản xuất:**
+- **Quan hệ về sở hữu đối với tư liệu sản xuất:** quan hệ giữa các tập đoàn người trong việc chiếm hữu, sử dụng tư liệu sản xuất. Đây là quan hệ xuất phát, cơ bản, trung tâm, luôn có vai trò quyết định các quan hệ khác.
+VD: Địa chủ sở hữu đất – tá điền không sở hữu đất; tư sản có nhà máy – công nhân không có nhà máy.
+- **Quan hệ trong tổ chức, quản lý quá trình sản xuất:** quan hệ giữa các tập đoàn người trong việc tổ chức sản xuất và phân công lao động; quyết định trực tiếp đến quy mô, tốc độ, hiệu quả của nền sản xuất.
+- **Quan hệ về phân phối sản phẩm lao động:** quan hệ giữa các tập đoàn người trong việc phân phối sản phẩm lao động xã hội, nói lên cách thức và quy mô của cải vật chất mà các tập đoàn người được hưởng.
+VD: Quan hệ giữa ông chủ – người trả lương và công nhân – người nhận lương. Nếu mức lương hợp lý sẽ kích thích người lao động tăng năng suất, góp phần tăng hiệu quả kinh doanh.
+=> Các mặt trong QHSX có mối quan hệ hữu cơ, tác động qua lại, chi phối lẫn nhau, trong đó quan hệ về sở hữu đối với tư liệu sản xuất giữ vai trò quyết định nhất.
+**Trình độ của lực lượng sản xuất** là trình độ phát triển của công cụ lao động, của kỹ thuật, kinh nghiệm, kỹ năng của người lao động, quy mô sản xuất và phân công lao động xã hội. Trình độ của LLSX càng cao thì phân công lao động càng sâu sắc.
+## 2. Nội dung quy luật
+LLSX và QHSX là hai mặt của một phương thức sản xuất, tác động qua lại lẫn nhau: LLSX quyết định QHSX, đồng thời QHSX tác động trở lại đối với LLSX.
+**a. Vai trò quyết định của LLSX đối với QHSX**
+- **LLSX là nội dung, QHSX là hình thức xã hội** của quá trình sản xuất; nội dung quyết định hình thức. LLSX như thế nào thì QHSX như thế ấy.
+- LLSX có tính năng động, cách mạng, thường xuyên vận động, phát triển; QHSX có tính ổn định tương đối. Vì vậy, sự vận động và phát triển của phương thức sản xuất bắt đầu từ sự biến đổi của LLSX.
+- Cơ sở khách quan quy định sự vận động, phát triển không ngừng của LLSX:
++ Biện chứng giữa sản xuất và nhu cầu con người.
++ Tính năng động và cách mạng của sự phát triển công cụ lao động.
++ Vai trò của người lao động là chủ thể sáng tạo, là LLSX hàng đầu.
++ Tính kế thừa khách quan của sự phát triển LLSX trong tiến trình lịch sử.
+- LLSX quyết định sự ra đời của một kiểu QHSX mới trong lịch sử, quyết định nội dung và tính chất của QHSX.
+**b. Sự tác động trở lại của QHSX đối với LLSX**
+- QHSX là hình thức xã hội của quá trình sản xuất, mang tính độc lập tương đối nên tác động mạnh mẽ trở lại LLSX. QHSX quy định mục đích của sản xuất, hình thức, phương pháp, quy mô sản xuất và phương thức phân phối sản phẩm.
+- Sự tác động này được thực hiện thông qua **sự phù hợp biện chứng** giữa QHSX với trình độ phát triển của LLSX, diễn ra theo hai chiều hướng:
++ **Phù hợp:** thúc đẩy các yếu tố trong LLSX phát triển, quy định mục đích, xu hướng phát triển của nền sản xuất, hình thành hệ thống động lực thúc đẩy sản xuất phát triển.
++ **Không phù hợp** (QHSX lạc hậu hơn hoặc vượt trước so với trình độ của LLSX): kìm hãm sự phát triển của các yếu tố trong LLSX, tạo thành mâu thuẫn giữa LLSX và QHSX.
+=> Đây là một trong những quy luật quan trọng nhất; chính sự vận động nội tại của quy luật này làm cho các hình thái kinh tế – xã hội vận động, thay thế nhau từ thấp đến cao.
+## 3. Sự vận dụng của Đảng Cộng sản Việt Nam
+**a. Trước đổi mới (trước 1986)**
+- LLSX kém phát triển: nhiều người lao động đã hy sinh trên chiến trường, số còn lại có trình độ lao động thấp; công cụ lao động chủ yếu là con trâu, cái cày.
+- QHSX lại xác lập theo hướng công hữu, có những yếu tố vượt trước quá xa so với LLSX: sở hữu nhà nước chi phối; quản lý theo cơ chế kế hoạch hóa tập trung quan liêu, bao cấp; phân phối bình quân, tem phiếu.
+=> Đây là sai lầm chủ quan duy ý chí: QHSX không phù hợp với LLSX, dẫn tới trì trệ kinh tế và khủng hoảng.
+**b. Từ khi đổi mới (1986) đến nay:** Đảng nhận thức lại quy luật, tập trung phát triển LLSX rồi mới từng bước tiến lên QHSX công hữu; đổi mới toàn diện nền kinh tế, từng bước đổi mới về chính trị.
+**Phát triển LLSX:**
+- Đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước, nhất là nông nghiệp, nông thôn; xây dựng cơ sở vật chất kỹ thuật.
+- Ứng dụng công nghệ vào sản xuất, phát triển kinh tế tri thức, nâng cao sức cạnh tranh; chủ động, tích cực hội nhập quốc tế để tiếp thu thành tựu khoa học công nghệ.
+- Nâng cao dân trí, phát triển nguồn nhân lực, đặc biệt là nguồn nhân lực chất lượng cao.
+**Thay đổi QHSX cho phù hợp:**
+- **Về sở hữu:** đa dạng hóa các hình thức sở hữu (nhà nước, tập thể, tư nhân, hỗn hợp, tư bản nhà nước, vốn đầu tư nước ngoài,…), phát triển nền kinh tế hàng hóa nhiều thành phần. Tổ chức lại kinh tế nhà nước thành các tập đoàn, tổng công ty mạnh; cổ phần hóa và tái cơ cấu các tập đoàn kinh tế, tổ chức tín dụng lớn của nhà nước.
+- **Về tổ chức, quản lý:** xóa bỏ cơ chế kế hoạch hóa tập trung quan liêu, bao cấp, chuyển sang cơ chế thị trường có sự quản lý của Nhà nước theo định hướng xã hội chủ nghĩa; sản xuất kinh doanh tuân theo các quy luật của thị trường, không lấy ý muốn chủ quan thay cho quy luật.
+- **Về phân phối:** thực hiện nhiều hình thức phân phối, trong đó lấy phân phối theo lao động làm cơ bản.
+=> Nhờ đó, QHSX dần phù hợp với trình độ phát triển của LLSX, kinh tế ngày càng phát triển, đời sống nhân dân được nâng cao. Bài học: phải nhận thức đúng quy luật và căn cứ vào điều kiện, hoàn cảnh thực tiễn của Việt Nam để vận dụng cho phù hợp.
+
+@@ 6 | 8 | doc:6:15
+S: Tồn tại xã hội và ý thức xã hội
+Q: Phân tích mối quan hệ biện chứng giữa tồn tại xã hội và ý thức xã hội. Đảng Cộng sản Việt Nam đã vận dụng mối quan hệ này như thế nào trong thời kỳ đổi mới?
+R:- Khái niệm và kết cấu của TTXH & YTXH (1,5đ)
+R:- Nội dung mối quan hệ tồn tại xã hội và ý thức xã hội (4đ)
+R:+ Vai trò quyết định của tồn tại xã hội đối với ý thức xã hội (1đ)
+R:+ Tính độc lập tương đối của ý thức xã hội (5 biểu hiện) (3đ)
+R:- Sự vận dụng của ĐCSVN (0,5đ)
+R:+ Phát triển kinh tế, nâng cao đời sống vật chất của xã hội
+R:+ Phát triển đời sống tinh thần xã hội (giáo dục, khoa học, đạo đức, pháp quyền…)
+M:Tồn tại xã hội ⇄ Ý thức xã hội
+M:  Tồn tại xã hội
+M:    Phương thức sản xuất (cơ bản nhất)
+M:    Điều kiện tự nhiên, địa lý
+M:    Dân số
+M:  Ý thức xã hội
+M:    Thông thường / lý luận
+M:    Tâm lý xã hội / hệ tư tưởng
+M:    Các hình thái: chính trị, pháp quyền, đạo đức…
+M:  TTXH quyết định YTXH
+M:    TTXH nào, YTXH ấy
+M:    TTXH đổi → YTXH đổi (sớm hay muộn)
+M:  Độc lập tương đối (5 biểu hiện)
+M:    1. Thường lạc hậu hơn
+M:    2. Có thể vượt trước
+M:    3. Có tính kế thừa
+M:    4. Các hình thái tác động lẫn nhau
+M:    5. Tác động trở lại TTXH
+M:  Đảng vận dụng
+M:    Phát triển kinh tế
+M:    Phát triển đời sống tinh thần: "xây" và "chống"
+---
+## 1. Khái niệm và kết cấu
+**Tồn tại xã hội** là toàn bộ sinh hoạt vật chất và những điều kiện sinh hoạt vật chất của xã hội.
+- Các yếu tố cơ bản: phương thức sản xuất vật chất; điều kiện tự nhiên, hoàn cảnh địa lý; dân số, mật độ dân số,… Trong đó **phương thức sản xuất vật chất** là yếu tố cơ bản nhất.
+**Ý thức xã hội** là mặt tinh thần của đời sống xã hội, bao gồm các quan điểm, tư tưởng, tình cảm, phong tục, truyền thống,… của cộng đồng xã hội, nảy sinh từ tồn tại xã hội và phản ánh tồn tại xã hội trong những giai đoạn lịch sử nhất định.
+**Kết cấu của ý thức xã hội:**
+- Căn cứ vào trình độ phản ánh: YTXH thông thường, YTXH lý luận.
+- Căn cứ vào tính tự giác, tự phát của quá trình phản ánh: tâm lý xã hội, hệ tư tưởng.
+- Căn cứ vào lĩnh vực phản ánh: ý thức chính trị, pháp quyền, đạo đức, tôn giáo, nghệ thuật, khoa học, triết học.
+- YTXH được biểu hiện thông qua ý thức cá nhân.
+## 2. Tồn tại xã hội quyết định ý thức xã hội
+- TTXH nào thì có YTXH ấy. TTXH quyết định nguồn gốc, nội dung, tính chất, đặc điểm, xu hướng vận động, sự biến đổi và phát triển của các hình thái YTXH.
+- Khi TTXH, nhất là phương thức sản xuất, thay đổi thì những tư tưởng, quan điểm chính trị, pháp luật, triết học, thẩm mỹ, đạo đức sớm hay muộn cũng thay đổi theo, với mức độ và nhịp điệu khác nhau.
+- Khi TTXH có sự phân chia giai cấp thì YTXH cũng mang tính giai cấp.
+VD: TTXH phong kiến → YTXH phong kiến; TTXH tư bản → YTXH tư bản.
+## 3. Tính độc lập tương đối của ý thức xã hội (5 biểu hiện)
+**Thứ nhất, ý thức xã hội thường lạc hậu hơn so với tồn tại xã hội**, do:
+- Hoạt động thực tiễn của con người tác động mạnh mẽ và nhiều mặt nên TTXH biến đổi với tốc độ nhanh hơn khả năng phản ánh của YTXH.
+- Sức mạnh của thói quen, tập quán, truyền thống và tính bảo thủ của hình thái YTXH. Hơn nữa, những điều kiện TTXH mới cũng chưa đủ để làm cho những thói quen, tập quán, truyền thống cũ hoàn toàn mất đi.
+- YTXH gắn liền với lợi ích của những tập đoàn người, giai cấp nhất định. Các tập đoàn, giai cấp lạc hậu thường níu kéo, bám chặt vào những tư tưởng lạc hậu để bảo vệ quyền lợi ích kỷ của họ, chống lại các lực lượng tiến bộ.
+VD: Xã hội Việt Nam đang trong thời kỳ quá độ lên chủ nghĩa xã hội (TTXH mới), nhưng vẫn tồn tại nhiều quan niệm cổ hủ của thời phong kiến như tư tưởng gia trưởng, tâm lý tiểu nông, tâm lý làng xã (YTXH cũ).
+**Thứ hai, ý thức xã hội có thể vượt trước tồn tại xã hội.**
+- Trong những điều kiện nhất định, nhiều tư tưởng khoa học và triết học có thể vượt trước TTXH của thời đại rất xa. Nhiều dự báo của các nhà tư tưởng lớn phải sau một thời gian ngắn hoặc rất dài mới được thực tiễn xác nhận; nhiều dự báo của C. Mác đang trở thành sự thật trong thời đại chúng ta.
+- Có hai xu hướng: **vượt trước khoa học** (xuất phát từ sự phân tích đúng đắn hiện thực) và **vượt trước ảo tưởng** (xuất phát từ mong muốn chủ quan hoặc phân tích không đúng hiện thực).
+VD: Chủ nghĩa Mác – Lênin là hệ tư tưởng của giai cấp công nhân, tuy ra đời vào thế kỷ XIX trong lòng chủ nghĩa tư bản nhưng đã chỉ ra những quy luật vận động tất yếu của xã hội loài người, qua đó chỉ ra rằng xã hội tư bản nhất định sẽ bị thay thế bằng xã hội cộng sản. Ngày nay, chủ nghĩa Mác – Lênin vẫn là thế giới quan và phương pháp luận chung nhất cho nhận thức và cải tạo thế giới, là cơ sở lý luận cho sự nghiệp xây dựng chủ nghĩa xã hội.
+**Thứ ba, ý thức xã hội có tính kế thừa.**
+- Các quan điểm lý luận, tư tưởng lớn của thời đại sau bao giờ cũng dựa vào những tiền đề đã có từ các giai đoạn lịch sử trước. Vì vậy, không thể giải thích một tư tưởng nếu chỉ dựa vào trình độ, hiện trạng phát triển kinh tế và các quan hệ kinh tế – xã hội.
+- Trong xã hội có giai cấp, các giai cấp khác nhau kế thừa những di sản khác nhau: giai cấp tiến bộ đang lên kế thừa những tư tưởng tiến bộ; giai cấp lỗi thời, đi xuống tiếp thu những tư tưởng bảo thủ, phản tiến bộ để duy trì sự thống trị của mình.
+- Kế thừa là sự thống nhất giữa giữ gìn và loại bỏ, nên phải chống hai khuynh hướng: bảo thủ và phủ định sạch trơn.
+VD: Chủ nghĩa Mác ra đời là sự kế thừa các tiền đề lý luận: triết học cổ điển Đức, kinh tế chính trị cổ điển Anh, chủ nghĩa xã hội không tưởng Pháp và Anh.
+**Thứ tư, các hình thái ý thức xã hội tác động qua lại lẫn nhau.**
+- Các hình thái YTXH phản ánh TTXH theo cách khác nhau, có vai trò khác nhau trong xã hội và trong đời sống con người, nhưng luôn xâm nhập, ảnh hưởng, tác động qua lại với nhau.
+- Ở mỗi thời kỳ lịch sử thường có một hình thái nổi lên đóng vai trò chủ đạo, chi phối các hình thái khác.
+VD: Ý thức đạo đức thường tác động qua lại với ý thức pháp quyền, ý thức chính trị. Ở Pháp nửa sau thế kỷ XVIII và ở Đức cuối thế kỷ XIX, triết học và văn học là công cụ quan trọng nhất để tuyên truyền những tư tưởng chính trị, là vũ đài đấu tranh chính trị của các lực lượng xã hội tiên tiến.
+**Thứ năm, ý thức xã hội tác động trở lại tồn tại xã hội** theo hai xu hướng:
+- **Tích cực:** YTXH tiến bộ, phản ánh đúng quy luật vận động của TTXH thì thúc đẩy TTXH phát triển.
+- **Tiêu cực:** YTXH lạc hậu, phản ánh không đúng quy luật vận động của TTXH thì kìm hãm TTXH phát triển.
+- Tác động mạnh hay yếu phụ thuộc vào:
++ Điều kiện lịch sử cụ thể.
++ Các quan hệ kinh tế vốn là cơ sở hình thành các hình thái YTXH.
++ Trình độ phản ánh và sức lan tỏa của ý thức đối với các nhu cầu phát triển xã hội.
++ Đặc biệt là vai trò lịch sử của giai cấp đại diện cho ngọn cờ tư tưởng đó.
+## 4. Sự vận dụng của Đảng Cộng sản Việt Nam
+TTXH và YTXH là hai phương diện thống nhất biện chứng của đời sống xã hội, nên cải tạo xã hội cũ, xây dựng xã hội mới phải tiến hành đồng thời trên cả hai mặt. Thay đổi TTXH là điều kiện cơ bản nhất để thay đổi YTXH; ngược lại, những tác động của đời sống tinh thần, trong những điều kiện xác định, cũng có thể tạo ra những biến đổi mạnh mẽ, sâu sắc trong TTXH.
+**a. Phát triển kinh tế, nâng cao đời sống vật chất của xã hội**
+- Đẩy mạnh công nghiệp hóa, hiện đại hóa, xác lập và phát triển phương thức sản xuất mới, cải tạo triệt để phương thức sinh hoạt vật chất tiểu nông truyền thống. Chỉ trên cơ sở đó mới thực sự tạo dựng được đời sống tinh thần của xã hội XHCN.
+- Tránh tái phạm sai lầm chủ quan duy ý chí trong việc xây dựng văn hóa, xây dựng con người mới.
+**b. Phát triển đời sống tinh thần xã hội (giáo dục, khoa học, đạo đức, pháp quyền,…)**
+- Coi trọng cách mạng tư tưởng, văn hóa; phát huy vai trò tác động tích cực của đời sống tinh thần đối với phát triển kinh tế và công nghiệp hóa, hiện đại hóa đất nước.
+- Xây dựng YTXH mới là vấn đề bức thiết, là sự nghiệp của toàn dân dưới sự lãnh đạo của Đảng, vận dụng sáng tạo và phát triển chủ nghĩa Mác – Lênin, tư tưởng Hồ Chí Minh, đáp ứng nhu cầu phát triển đất nước thời kỳ đổi mới và hội nhập, gắn với xây dựng nền kinh tế mới, con người mới và nền văn hóa tiên tiến, đậm đà bản sắc dân tộc. Đó là quá trình kết hợp giữa "xây" và "chống":
++ **Xây:** bồi dưỡng quan điểm, tình cảm, lý tưởng, tri thức mới; phát huy lòng yêu nước, tinh thần đoàn kết; tăng cường giáo dục chủ nghĩa Mác – Lênin, tư tưởng Hồ Chí Minh.
++ **Chống:** suy thoái về tư tưởng chính trị, dao động về lý tưởng, mục tiêu và con đường phát triển của dân tộc; phủ nhận thành quả cách mạng và giá trị truyền thống; tàn dư phong tục, tập quán lạc hậu.
+- Vận dụng tính kế thừa của YTXH: Lênin nhấn mạnh văn hóa XHCN cần phát huy những thành tựu và truyền thống tốt đẹp nhất của nhân loại từ cổ chí kim trên cơ sở thế giới quan mácxít. Trong nền kinh tế thị trường và mở rộng giao lưu quốc tế, Đảng khẳng định phát triển văn hóa dân tộc đi đôi với mở rộng giao lưu văn hóa với nước ngoài, vừa giữ gìn và phát huy bản sắc văn hóa dân tộc, vừa tiếp thu tinh hoa văn hóa thế giới.
 
 @@ 4 | 1 | doc:4:1
 S: Vì sao vật chất – ý thức là vấn đề cơ bản
@@ -401,9 +586,9 @@ Vấn đề cơ bản của triết học có hai mặt, trả lời cho 2 câu 
 - **Mặt thứ hai** trả lời câu hỏi: con người có khả năng nhận thức được thế giới hay không?
 ## 2. Mối quan hệ giữa vật chất và ý thức là vấn đề cơ bản của triết học vì (2đ):
 - **Đây là mối quan hệ rộng nhất, chung nhất**, trả lời cho hai câu hỏi khái quát nhất, định hướng để giải quyết các vấn đề khác.
-- **Là cơ sở để phân chia các trường phái triết học trong lịch sử:** việc quyết định vấn đề cơ bản của triết học là tiêu chuẩn khách quan, khoa học để xác định lập trường tư tưởng của các nhà triết học trong lịch sử.
-- **Là nền tảng và điểm xuất phát để giải quyết các vấn đề khác của triết học:** việc quyết định mối quan hệ giữa vật chất và ý thức là cơ sở xuất phát cho các quyết định triết học nảy sinh sau đó.
-- **Tất cả các trường phái triết học đều phải giải quyết vấn đề này** (trực tiếp hoặc gián tiếp): trước khi đi vào quyết định của mình, các trường phái đều phải giải thích mối quan hệ giữa tư duy và tồn tại, hay giữa vật chất và ý thức.
+- **Là cơ sở để phân chia các trường phái triết học trong lịch sử:** việc giải quyết vấn đề cơ bản của triết học là tiêu chuẩn khách quan, khoa học để xác định lập trường tư tưởng của các nhà triết học trong lịch sử.
+- **Là nền tảng và điểm xuất phát để giải quyết các vấn đề khác của triết học:** việc giải quyết mối quan hệ giữa vật chất và ý thức là cơ sở xuất phát để giải quyết các vấn đề triết học nảy sinh sau đó.
+- **Tất cả các trường phái triết học đều phải giải quyết vấn đề này** (trực tiếp hoặc gián tiếp): trước khi đi vào giải quyết các vấn đề của mình, các trường phái đều phải giải thích mối quan hệ giữa tư duy và tồn tại, hay giữa vật chất và ý thức.
 
 @@ 4 | 2 | new
 S: Nhận thức cảm tính và lý tính
@@ -448,9 +633,208 @@ Nhận thức cảm tính và nhận thức lý tính là **hai giai đoạn kh�
 - **Nhận thức cảm tính là cơ sở, tiền đề của nhận thức lý tính:** nó cung cấp tài liệu, dữ kiện cho tư duy. Không có nhận thức cảm tính thì không có nhận thức lý tính.
 - **Nhận thức lý tính tác động trở lại nhận thức cảm tính:** nhờ tính khái quát, nó định hướng cho nhận thức cảm tính, giúp con người biết cần quan sát cái gì, quan sát như thế nào, từ đó cảm nhận sự vật chính xác, sâu sắc hơn.
 - Hai giai đoạn **không tách rời mà đan xen, bổ sung cho nhau**; nhận thức lý tính phải dựa vào cảm tính, cảm tính phải được nâng lên thành lý tính mới hiểu được bản chất sự vật.
-- Cả hai giai đoạn đều phải **trở về thực tiễn** để được kiểm nghiệm, bổ sung và phát triển.
+- Nhận thức lý tính đi sâu vào bản chất nhưng chứa đựng khả năng xa rời hiện thực. Vì vậy, cả hai giai đoạn đều phải **trở về thực tiễn** để được kiểm nghiệm, bổ sung và phát triển.
 => Cần chống hai khuynh hướng sai lầm: **chủ nghĩa duy cảm** (tuyệt đối hóa nhận thức cảm tính, xem nhẹ lý tính) và **chủ nghĩa duy lý** (tuyệt đối hóa nhận thức lý tính, xem nhẹ cảm tính, kinh nghiệm).
 ## 4. Ví dụ (1đ)
 VD: Bác sĩ khám bệnh. **Giai đoạn cảm tính:** bác sĩ quan sát, nghe bệnh nhân kể (sốt cao, ho, đau ngực), nghe phổi, xem phim X-quang và kết quả xét nghiệm. Đó là những hiểu biết trực tiếp, bề ngoài về triệu chứng.
 VD: **Giai đoạn lý tính:** từ những dữ kiện đó, bác sĩ so sánh, phân tích, dựa vào kiến thức y học để đưa ra phán đoán và kết luận (chẩn đoán) "bệnh nhân bị viêm phổi", tức là nắm được bản chất của hiện tượng bệnh.
 VD: **Mối quan hệ:** không có triệu chứng (cảm tính) thì không thể chẩn đoán; ngược lại, nhờ kiến thức y học (lý tính), bác sĩ biết phải kiểm tra những dấu hiệu nào. Chẩn đoán đúng hay sai được kiểm nghiệm qua quá trình điều trị (thực tiễn).
+
+@@ 4 | 3 | doc:4:6
+S: Yếu tố quyết định nhất của LLSX
+Q: Trong kết cấu của LLSX, yếu tố nào giữ vai trò quyết định nhất? Tại sao?
+R:- Người lao động là yếu tố giữ vai trò quyết định nhất
+R:- LLSX (Định nghĩa, Kết cấu LLSX) (2đ)
+R:- Lý giải tại sao? (2đ)
+M:Người lao động quyết định nhất
+M:  LLSX là gì?
+M:    Người lao động + tư liệu sản xuất
+M:    Quan hệ người – tự nhiên
+M:  Kết cấu
+M:    Người lao động
+M:    Đối tượng lao động
+M:    Tư liệu lao động: công cụ, phương tiện
+M:  Vì sao quyết định nhất? (3 ý)
+M:    1. Sáng tạo ra và sử dụng công cụ
+M:    2. Là chủ thể của quá trình sản xuất
+M:    3. Kỹ năng, hàm lượng trí tuệ ngày càng tăng
+---
+=> Trong kết cấu của LLSX, **người lao động** là yếu tố giữ vai trò quyết định nhất.
+## 1. Lực lượng sản xuất: định nghĩa, kết cấu (2đ)
+**Lực lượng sản xuất** là sự kết hợp giữa người lao động với tư liệu sản xuất, tạo ra sức sản xuất và năng lực thực tiễn làm biến đổi các đối tượng vật chất của giới tự nhiên theo nhu cầu nhất định của con người và xã hội. LLSX biểu hiện mối quan hệ giữa con người với tự nhiên.
+**Kết cấu của lực lượng sản xuất:**
+- **Người lao động:** là con người có tri thức, kinh nghiệm, kỹ năng lao động và năng lực sáng tạo nhất định trong quá trình sản xuất của xã hội. Người lao động là chủ thể sáng tạo, đồng thời là chủ thể tiêu dùng mọi của cải vật chất của xã hội. Đây là nguồn lực cơ bản, vô tận và đặc biệt của sản xuất.
+- **Tư liệu sản xuất:** là điều kiện vật chất cần thiết để tổ chức sản xuất, bao gồm đối tượng lao động và tư liệu lao động.
++ **Đối tượng lao động:** những yếu tố vật chất của sản xuất mà người lao động dùng tư liệu lao động tác động lên, nhằm biến đổi chúng cho phù hợp với mục đích sử dụng của con người. Gồm loại có sẵn trong tự nhiên (than, gỗ, quặng,…) và loại đã qua chế biến (sắt, thép, vải,…).
++ **Tư liệu lao động:** những yếu tố vật chất của sản xuất mà con người dựa vào đó để tác động lên đối tượng lao động, nhằm biến đổi đối tượng lao động thành sản phẩm đáp ứng yêu cầu sản xuất của con người. Gồm **công cụ lao động** và **phương tiện lao động**.
++ Công cụ lao động là yếu tố con người luôn tìm cách cải tiến, phát minh mới nhằm tăng năng suất lao động nhưng giảm thời gian, giảm công sức lao động; sự phát triển của nó khiến LLSX phát triển không ngừng, kéo theo sự thay đổi QHSX, từ đó làm thay đổi phương thức sản xuất.
+## 2. Vì sao người lao động giữ vai trò quyết định nhất? (2đ)
+- **Người lao động là lực lượng cơ bản sáng tạo ra công cụ lao động và trực tiếp sử dụng công cụ lao động** để tạo ra của cải vật chất cho xã hội. Giá trị và hiệu quả thực tế của công cụ lao động phụ thuộc vào trình độ sử dụng và sáng tạo của người lao động.
+- **Người lao động là chủ thể của quá trình sản xuất**, quyết định tới mục đích, nhiệm vụ, phương hướng, quy mô, trình độ, năng suất, hiệu quả… của quá trình sản xuất.
+- **Cùng với quá trình lao động sản xuất, sức mạnh và kỹ năng lao động của con người ngày càng tăng lên**, đặc biệt là hàm lượng trí tuệ, làm cho họ trở thành yếu tố quyết định của lực lượng sản xuất xã hội.
+
+@@ 4 | 4 | doc:4:7
+S: Yếu tố động nhất, cách mạng nhất của LLSX
+Q: Trong kết cấu của LLSX, yếu tố nào động nhất, cách mạng nhất? Tại sao?
+R:- CCLĐ là yếu tố động nhất, cách mạng nhất
+R:- LLSX (Định nghĩa, Kết cấu LLSX) (2đ)
+R:- Lý giải tại sao? (2đ)
+M:Công cụ lao động: động nhất, cách mạng nhất
+M:  LLSX là gì?
+M:    Người lao động + tư liệu sản xuất
+M:    Quan hệ người – tự nhiên
+M:  Kết cấu
+M:    Người lao động
+M:    Đối tượng lao động
+M:    Tư liệu lao động: công cụ, phương tiện
+M:  Động nhất
+M:    Luôn được cải tiến, phát minh mới
+M:    Tăng năng suất, giảm thời gian, công sức
+M:  Cách mạng nhất
+M:    Công cụ đổi → LLSX đổi → QHSX đổi → PTSX đổi
+---
+=> Trong kết cấu của LLSX, **công cụ lao động** là yếu tố động nhất, cách mạng nhất.
+## 1. Lực lượng sản xuất: định nghĩa, kết cấu (2đ)
+**Lực lượng sản xuất** là sự kết hợp giữa người lao động với tư liệu sản xuất, tạo ra sức sản xuất và năng lực thực tiễn làm biến đổi các đối tượng vật chất của giới tự nhiên theo nhu cầu nhất định của con người và xã hội. LLSX biểu hiện mối quan hệ giữa con người với tự nhiên.
+**Kết cấu của lực lượng sản xuất:**
+- **Người lao động:** là con người có tri thức, kinh nghiệm, kỹ năng lao động và năng lực sáng tạo nhất định trong quá trình sản xuất của xã hội. Người lao động là chủ thể sáng tạo, đồng thời là chủ thể tiêu dùng mọi của cải vật chất của xã hội. Đây là nguồn lực cơ bản, vô tận và đặc biệt của sản xuất.
+- **Tư liệu sản xuất:** là điều kiện vật chất cần thiết để tổ chức sản xuất, bao gồm đối tượng lao động và tư liệu lao động.
++ **Đối tượng lao động:** những yếu tố vật chất của sản xuất mà người lao động dùng tư liệu lao động tác động lên, nhằm biến đổi chúng cho phù hợp với mục đích sử dụng của con người. Gồm loại có sẵn trong tự nhiên (than, gỗ, quặng,…) và loại đã qua chế biến (sắt, thép, vải,…).
++ **Tư liệu lao động:** những yếu tố vật chất của sản xuất mà con người dựa vào đó để tác động lên đối tượng lao động, nhằm biến đổi đối tượng lao động thành sản phẩm đáp ứng yêu cầu sản xuất của con người. Gồm **công cụ lao động** và **phương tiện lao động**.
+## 2. Vì sao công cụ lao động động nhất, cách mạng nhất? (2đ)
+Công cụ lao động là những phương tiện vật chất mà con người trực tiếp sử dụng để tác động vào đối tượng lao động nhằm biến đổi chúng, tạo ra của cải vật chất phục vụ nhu cầu của con người và xã hội. Công cụ lao động giữ vai trò quyết định đến năng suất lao động và chất lượng sản phẩm.
+- **Là yếu tố động nhất** vì con người luôn tìm cách cải tiến và phát minh mới không ngừng nhằm thỏa mãn những nhu cầu của con người trong sản xuất: tăng năng suất lao động nhưng giảm thời gian lao động, giảm công sức lao động,…
+- **Là yếu tố cách mạng nhất** vì sự thay đổi, phát triển của nó khiến LLSX phát triển không ngừng, kéo theo sự thay đổi QHSX, từ đó làm thay đổi phương thức sản xuất.
+
+@@ 4 | 5 | doc:4:8
+S: Khoa học là LLSX trực tiếp
+Q: Tại sao khoa học là LLSX trực tiếp của xã hội hiện nay? Cho ví dụ?
+R:- LLSX (Định nghĩa, Kết cấu LLSX) (2đ)
+R:- Lý giải tại sao? Ví dụ (2đ)
+M:Khoa học là LLSX trực tiếp
+M:  LLSX là gì?
+M:    Người lao động + tư liệu sản xuất
+M:    Quan hệ người – tự nhiên
+M:  Kết cấu
+M:    Người lao động
+M:    Đối tượng lao động
+M:    Tư liệu lao động: công cụ, phương tiện
+M:  Vì sao? (5 ý)
+M:    1. Trực tiếp tạo ra hàng hóa đặc biệt
+M:    2. Thâm nhập vào mọi thành tố của LLSX
+M:    3. Hợp lý hóa tổ chức, quản lý
+M:    4. Tạo ngành, máy móc, vật liệu, năng lượng mới
+M:    5. Phát triển trí lực người lao động
+M:  Ví dụ
+M:    Robot, AI điều hành nhà máy
+M:    Ô tô điện, vật liệu nano
+---
+## 1. Lực lượng sản xuất: định nghĩa, kết cấu (2đ)
+**Lực lượng sản xuất** là sự kết hợp giữa người lao động với tư liệu sản xuất, tạo ra sức sản xuất và năng lực thực tiễn làm biến đổi các đối tượng vật chất của giới tự nhiên theo nhu cầu nhất định của con người và xã hội. LLSX biểu hiện mối quan hệ giữa con người với tự nhiên.
+**Kết cấu của lực lượng sản xuất:**
+- **Người lao động:** là con người có tri thức, kinh nghiệm, kỹ năng lao động và năng lực sáng tạo nhất định trong quá trình sản xuất của xã hội. Người lao động là chủ thể sáng tạo, đồng thời là chủ thể tiêu dùng mọi của cải vật chất của xã hội. Đây là nguồn lực cơ bản, vô tận và đặc biệt của sản xuất.
+- **Tư liệu sản xuất:** là điều kiện vật chất cần thiết để tổ chức sản xuất, bao gồm đối tượng lao động và tư liệu lao động.
++ **Đối tượng lao động:** những yếu tố vật chất của sản xuất mà người lao động dùng tư liệu lao động tác động lên, nhằm biến đổi chúng cho phù hợp với mục đích sử dụng của con người. Gồm loại có sẵn trong tự nhiên (than, gỗ, quặng,…) và loại đã qua chế biến (sắt, thép, vải,…).
++ **Tư liệu lao động:** những yếu tố vật chất của sản xuất mà con người dựa vào đó để tác động lên đối tượng lao động, nhằm biến đổi đối tượng lao động thành sản phẩm đáp ứng yêu cầu sản xuất của con người. Gồm **công cụ lao động** và **phương tiện lao động**.
++ Công cụ lao động là yếu tố con người luôn tìm cách cải tiến, phát minh mới nhằm tăng năng suất lao động nhưng giảm thời gian, giảm công sức lao động; sự phát triển của nó khiến LLSX phát triển không ngừng, kéo theo sự thay đổi QHSX, từ đó làm thay đổi phương thức sản xuất.
+## 2. Vì sao khoa học là lực lượng sản xuất trực tiếp? (2đ)
+- **Khoa học trực tiếp sản xuất ra các loại hàng hóa đặc biệt**, như phát minh, sáng chế, quy trình công nghệ, và trở thành ngành sản xuất với đầu tư ngày càng tăng.
+VD: Các phát minh về cánh tay robot tự động hóa quy trình sản xuất, các công nghệ tối ưu hóa dây chuyền,…
+- **Khoa học ngày càng thâm nhập sâu vào mọi thành tố của LLSX**, trở thành mắt khâu bên trong của quá trình sản xuất, là nguyên nhân của mọi biến đổi trong sản xuất.
+VD: Các doanh nghiệp hiện nay đều ứng dụng một hay nhiều thành tựu khoa học vào các khâu sản xuất của mình.
+- **Khoa học đi vào hợp lý hóa quá trình tổ chức, quản lý sản xuất**, nâng cao năng suất lao động.
+VD: Trí tuệ nhân tạo điều hành các chuỗi dây chuyền, máy móc, quản lý cả một nhà máy mà không cần sự can thiệp trực tiếp của con người.
+- **Phát minh khoa học làm xuất hiện những ngành sản xuất mới**, những máy móc thiết bị mới, công nghệ mới, nguyên vật liệu mới, năng lượng mới.
+VD: Ngành sản xuất ô tô điện với nhiều công nghệ mới như cảnh báo nguy hiểm, lái tự động; vật liệu nano; năng lượng địa nhiệt, hạt nhân.
+- **Tri thức khoa học giúp phát triển trí lực của người lao động hiện đại**, tạo ra những năng lực lao động, kỹ xảo lao động và tri thức quản lý cho người lao động.
+
+@@ 4 | 6 | doc:4:10
+S: Vì sao YTXH thường lạc hậu hơn TTXH
+Q: Tại sao ý thức xã hội thường lạc hậu hơn so với tồn tại xã hội? Cho ví dụ minh họa?
+R:- Định nghĩa: TTXH & YTXH (1đ)
+R:- Lý giải tại sao? (3 nguyên nhân dẫn đến sự lạc hậu của YTXH) (1,5đ)
+R:- Ví dụ và lý giải (1,5đ)
+M:YTXH thường lạc hậu hơn TTXH
+M:  Tồn tại xã hội
+M:    Sinh hoạt vật chất + điều kiện vật chất
+M:    PTSX là yếu tố cơ bản nhất
+M:  Ý thức xã hội
+M:    Mặt tinh thần, phản ánh TTXH
+M:  3 nguyên nhân
+M:    1. TTXH đổi nhanh hơn khả năng phản ánh
+M:    2. Sức ỳ của thói quen, tập quán
+M:    3. Lợi ích của giai cấp lạc hậu
+M:  Ví dụ
+M:    Trọng nam khinh nữ, tảo hôn, hủ tục
+M:  Rút ra
+M:    Xóa tàn dư cũ, xây YTXH mới
+M:    Không nóng vội, không áp đặt hành chính
+---
+## 1. Khái niệm tồn tại xã hội và ý thức xã hội (1đ)
+**Tồn tại xã hội** là toàn bộ sinh hoạt vật chất và những điều kiện sinh hoạt vật chất của xã hội.
+- Các yếu tố cơ bản: phương thức sản xuất vật chất; điều kiện tự nhiên, hoàn cảnh địa lý; dân số, mật độ dân số,… Trong đó **phương thức sản xuất vật chất** là yếu tố cơ bản nhất.
+**Ý thức xã hội** là mặt tinh thần của đời sống xã hội, bao gồm các quan điểm, tư tưởng, tình cảm, phong tục, truyền thống,… của cộng đồng xã hội, nảy sinh từ tồn tại xã hội và phản ánh tồn tại xã hội trong những giai đoạn lịch sử nhất định.
+**Kết cấu của ý thức xã hội:**
+- Căn cứ vào trình độ phản ánh: YTXH thông thường, YTXH lý luận.
+- Căn cứ vào tính tự giác, tự phát của quá trình phản ánh: tâm lý xã hội, hệ tư tưởng.
+- Căn cứ vào lĩnh vực phản ánh: ý thức chính trị, pháp quyền, đạo đức, tôn giáo, nghệ thuật, khoa học, triết học.
+## 2. Vì sao ý thức xã hội thường lạc hậu hơn tồn tại xã hội? (1,5đ)
+Lịch sử cho thấy, nhiều khi xã hội cũ đã mất đi rất lâu rồi, song YTXH do xã hội đó sản sinh ra vẫn tiếp tục tồn tại. Có ba nguyên nhân cơ bản:
+- **Thứ nhất, do bản chất của YTXH là sự phản ánh TTXH** nên nó có sau TTXH. Hoạt động thực tiễn của con người tác động mạnh mẽ và nhiều mặt, làm TTXH biến đổi với tốc độ nhanh hơn khả năng phản ánh của YTXH.
+- **Thứ hai, do sức mạnh (sức ỳ) của thói quen, tập quán, truyền thống** và do cả tính bảo thủ của hình thái YTXH. Hơn nữa, những điều kiện TTXH mới cũng chưa đủ để làm cho những thói quen, tập quán và truyền thống cũ hoàn toàn mất đi.
+- **Thứ ba, do YTXH gắn liền với lợi ích** của những tập đoàn người, của các giai cấp nào đó trong xã hội. Các tập đoàn hay giai cấp lạc hậu thường níu kéo, bám chặt vào những tư tưởng lạc hậu để bảo vệ và duy trì quyền lợi ích kỷ của họ, chống lại các lực lượng tiến bộ trong xã hội.
+## 3. Ví dụ và lý giải (1,5đ)
+VD: Một số vùng quê ở Việt Nam tuy có điều kiện kinh tế phát triển nhưng vẫn còn phong tục, tập quán lạc hậu như tảo hôn, trọng nam khinh nữ, những hủ tục trong lễ hội, thờ cúng,…
+**Lý giải:**
+- Kinh tế, khoa học (TTXH) phát triển nhanh nhưng ý thức con người chưa thay đổi kịp (nguyên nhân thứ nhất).
+- Những quan niệm này đã ăn sâu thành thói quen, truyền thống qua nhiều thế hệ từ thời phong kiến, nên dù cơ sở kinh tế phong kiến không còn, chúng vẫn tồn tại (nguyên nhân thứ hai).
+- Vẫn có những người được lợi từ quan niệm cũ nên muốn duy trì nó; giống như giai cấp phong kiến từng dùng tôn giáo để thực thi quyền lực cai trị (nguyên nhân thứ ba).
+=> Muốn xây dựng xã hội mới thì phải từng bước xóa bỏ những tàn dư, tư tưởng và YTXH cũ, song song với việc bồi đắp, xây dựng và phát triển YTXH mới. Khi thực hiện không được nóng vội, không được dùng các biện pháp hành chính như đã từng xảy ra ở các nước XHCN và cả ở nước ta nhiều năm trước đây.
+
+@@ 4 | 7 | doc:4:4
+S: Tính vượt trước của ý thức xã hội
+Q: Tính vượt trước của ý thức xã hội so với tồn tại xã hội? Ý nghĩa của nó trong việc xây dựng đời sống tinh thần ở Việt Nam hiện nay?
+R:- Khái niệm TTXH và ý thức xã hội (1đ)
+R:- Tính vượt trước (2đ)
+R:+ Trong những điều kiện nhất định, tư tưởng con người, đặc biệt là tư tưởng tiên tiến khoa học, có thể vượt trước TTXH, dự báo tương lai, tổ chức chỉ đạo hoạt động thực tiễn; ví dụ
+R:+ Chỉ có tác dụng khi phản ánh đúng những mối liên hệ bản chất, tất yếu, khách quan của TTXH
+R:+ Vượt trước được là do YTXH có tính độc lập tương đối, phát huy được tính sáng tạo
+R:- Ý nghĩa (1đ)
+M:Tính vượt trước của YTXH
+M:  Khái niệm
+M:    TTXH: mặt vật chất
+M:    YTXH: mặt tinh thần, phản ánh TTXH
+M:  Tính vượt trước
+M:    Tư tưởng khoa học dự báo tương lai, chỉ đạo thực tiễn
+M:    Chỉ có tác dụng khi phản ánh đúng TTXH
+M:    Do tính độc lập tương đối, sáng tạo
+M:  Hai xu hướng
+M:    Vượt trước khoa học
+M:    Vượt trước ảo tưởng
+M:  Ví dụ
+M:    Chủ nghĩa Mác – Lênin
+M:  Ý nghĩa
+M:    Phát huy tính sáng tạo, nhân tố con người
+M:    Khơi dậy lòng yêu nước, ý chí
+M:    Chống bảo thủ, trì trệ
+---
+## 1. Khái niệm tồn tại xã hội và ý thức xã hội (1đ)
+**Tồn tại xã hội** là toàn bộ sinh hoạt vật chất và những điều kiện sinh hoạt vật chất của xã hội.
+- Các yếu tố cơ bản: phương thức sản xuất vật chất; điều kiện tự nhiên, hoàn cảnh địa lý; dân số, mật độ dân số,… Trong đó **phương thức sản xuất vật chất** là yếu tố cơ bản nhất.
+**Ý thức xã hội** là mặt tinh thần của đời sống xã hội, bao gồm các quan điểm, tư tưởng, tình cảm, phong tục, truyền thống,… của cộng đồng xã hội, nảy sinh từ tồn tại xã hội và phản ánh tồn tại xã hội trong những giai đoạn lịch sử nhất định.
+**Kết cấu của ý thức xã hội:**
+- Căn cứ vào trình độ phản ánh: YTXH thông thường, YTXH lý luận.
+- Căn cứ vào tính tự giác, tự phát của quá trình phản ánh: tâm lý xã hội, hệ tư tưởng.
+- Căn cứ vào lĩnh vực phản ánh: ý thức chính trị, pháp quyền, đạo đức, tôn giáo, nghệ thuật, khoa học, triết học.
+## 2. Tính vượt trước của ý thức xã hội (2đ)
+- **Trong những điều kiện nhất định, tư tưởng của con người, đặc biệt là những tư tưởng khoa học tiên tiến, có thể vượt trước sự phát triển của TTXH**, dự báo tương lai, có tác dụng tổ chức, chỉ đạo hoạt động thực tiễn.
+VD: Các tư tưởng khoa học tiên tiến, các dự báo, giả thuyết khoa học,…
+- **Sự vượt trước chỉ có tác dụng khi nó phản ánh đúng những mối liên hệ bản chất, tất yếu, khách quan của TTXH.** Vì vậy cần phân biệt hai xu hướng:
++ **Vượt trước khoa học:** xuất phát từ sự phân tích đúng đắn hiện thực.
++ **Vượt trước ảo tưởng:** xuất phát từ mong muốn chủ quan hoặc từ sự phân tích không đúng hiện thực.
+- **YTXH có khả năng vượt trước là do nó có tính độc lập tương đối**, có khả năng phát huy tính sáng tạo trong quá trình phản ánh TTXH.
+VD: Chủ nghĩa Mác – Lênin là hệ tư tưởng của giai cấp cách mạng nhất của thời đại – giai cấp công nhân, tuy ra đời vào thế kỷ XIX trong lòng chủ nghĩa tư bản nhưng đã chỉ ra được những quy luật vận động tất yếu của xã hội loài người nói chung, của xã hội tư bản nói riêng, qua đó chỉ ra rằng xã hội tư bản nhất định sẽ bị thay thế bằng xã hội cộng sản. Ngày nay, chủ nghĩa Mác – Lênin vẫn là thế giới quan và phương pháp luận chung nhất cho nhận thức và cải tạo thế giới trên mọi lĩnh vực, vẫn là cơ sở lý luận và phương pháp khoa học cho sự nghiệp xây dựng chủ nghĩa xã hội.
+## 3. Ý nghĩa trong việc xây dựng đời sống tinh thần ở Việt Nam hiện nay (1đ)
+- YTXH mới đòi hỏi phát huy tính năng động, sáng tạo, tích cực của YTXH; phát huy nhân tố con người.
+- Trong sự nghiệp đổi mới toàn diện, Đảng ta chủ trương lấy việc phát huy nguồn lực con người làm yếu tố cơ bản cho sự phát triển bền vững; khơi dậy trong nhân dân lòng yêu nước, ý chí quật cường, tài trí,…
+- Tính vượt trước của YTXH đòi hỏi khắc phục triệt để bệnh bảo thủ, trì trệ, thái độ tiêu cực, thụ động, thiếu sáng tạo trong cuộc sống.

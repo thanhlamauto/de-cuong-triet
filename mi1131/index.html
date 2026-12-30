@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MI1131 formula sheet</title>
+<meta name="claude:search" content="A one-page formula sheet for MI1131 covering three chapters: series (convergence tests, power series, Fourier), ordinary differential equations (first-order, second-order, systems) and the Laplace transform. Each type has its method and a short worked answer, in lecture order.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1217);--ink:light-dark(#10131a,#eceef2);--soft:light-dark(#555c69,#a9b0bd);--line:light-dark(#d5dae2,#303743);--blue:light-dark(#0b4f8a,#8cc4f5);--red:light-dark(#c1121f,#ff8a8f);--field:light-dark(#0b4f8a,#0a355c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Literata,Georgia,serif;overflow-x:clip}
+section,.band,.cc,nav div{padding-inline:max(16px,calc((100% - 1160px)/2))}
+.band,.cc{background:var(--field);color:#fff;padding-block:32px}.band{margin-top:36px}main>.band:first-child{margin-top:0}.cc{margin-top:28px}.cc>h2{font-size:30px;line-height:1.1;margin:0 0 8px}.cc>p{margin:0 0 24px;max-width:68ch}a{color:var(--blue)}
+.band ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 28px}.band li{margin:0;border-top:2px solid #ffffff90;padding-top:10px}
+.links{display:flex;flex-wrap:wrap;gap:4px 22px;margin:20px 0 0}.links a{color:#fff;padding:6px 0;text-underline-offset:3px}
+figure{margin:8px 0 18px}figcaption{font-weight:600;font-size:18px;color:var(--blue);margin-bottom:6px}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;max-width:820px}th{text-align:left;font-weight:600}th,td{border-bottom:1px solid var(--line);padding:9px 16px 9px 0}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 12px;font-weight:600;text-wrap:balance}
+.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.cases h3{color:#fff;font-size:19px;margin:10px 0 0;line-height:1.3}
+.cases>div>svg{display:block;width:100%;height:110px}
+.cases>div>svg path{fill:none;stroke:#fff;stroke-width:2.5}.cases>div>svg line{stroke:#ffffff70}
+.cases p{margin:4px 0}
+nav{border-bottom:1px solid var(--line);background:var(--bg)}
+nav div{display:flex;gap:24px;overflow-x:auto}
+nav b{flex:none;padding:11px 0}nav a{flex:none;color:var(--blue);padding:11px 0;text-decoration:none}
+nav a:hover{text-decoration:underline}a:focus-visible{outline:2px solid var(--red)}
+section{padding-block:36px 8px}
+section>h2{font-size:30px;line-height:1.1;margin:0 0 6px}
+section>p{margin:0 0 14px;max-width:70ch}
+article{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:6px 36px;border-top:1px solid var(--line);padding:16px 0;break-inside:avoid}
+article h3{font-size:18px;margin:0 0 4px;color:var(--blue)}
+article p{margin:0 0 6px}
+.ex{color:var(--soft);font-size:15px}.ex b{color:var(--ink)}
+.key,strong{color:var(--red);font-weight:600}
+.m{overflow-x:auto;overflow-y:hidden;padding:3px 0}
+.katex{font-size:1.08em}.katex-display{margin:.35em 0;overflow-x:auto;overflow-y:hidden;padding:3px 0;text-align:left}.katex-display>.katex{text-align:left}
+ul{padding-left:20px;margin:0 0 32px;max-width:78ch}li{margin:7px 0}
+@media(min-width:900px){nav{position:sticky;top:0;z-index:2}}
+@media(max-width:900px){.band ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.cases,article,.band ol{grid-template-columns:minmax(0,1fr)}td,th{padding-right:10px}.cases{gap:18px}.cases>div>svg{height:80px}}
+@media print{nav{display:none}.band,.cc{background:none;color:#000}.links{display:none}.cases h3{color:#000}.cases>div>svg path{stroke:#000}.cases>div>svg line{stroke:#999}body{font-size:12px}section{padding-block:14px 0}}
+</style></head><body>
+<nav><div><b>MI1131 formula sheet</b><a href="#series">1. Series</a><a href="#equations">2. Differential equations</a><a href="#laplace">3. Laplace transform</a></div></nav>
+
+<main>
+<div class="band" id="series"><h1>Chapter 1: Series</h1>
+<ol><li><b>Limit.</b> If $a_n\not\to0$, the series diverges. Stop.</li><li><b>Alternating signs.</b> Test $\sum|a_n|$ first, then Leibniz.</li><li><b>Factorials.</b> Use the ratio test. <b>n-th powers.</b> Use the root test.</li><li><b>Fractions and roots.</b> Compare with $\tfrac1{n^s}$. <b>ln n.</b> Try the integral test.</li></ol>
+<p class="links"><a href="#basics">Number series: basics</a><a href="#positive">Positive series</a><a href="#signs">Series with terms of any sign</a><a href="#functions">Series of functions</a><a href="#power">Power series</a><a href="#fourier">Fourier series</a><a href="#ch1-mistakes">Common mistakes</a></p></div>
+<section id="basics"><h2>Number series: basics</h2>
+<article><div><h3>Geometric series</h3><div class="m">$\displaystyle \sum_{n=1}^{\infty}aq^{n-1}$</div></div>
+<div><p>If $|q|\lt1$ it converges, with sum $\dfrac{a}{1-q}$. If $|q|\ge1$ (and $a\ne0$) it diverges.</p></div></article>
+<article><div><h3>Telescoping sum</h3></div>
+<div><p>Split $a_n$ into partial fractions, cancel terms in $S_n$, then take $\lim S_n$.</p>
+<p class="ex"><b>Example.</b> $\sum\dfrac1{n(n+2)}$: $a_n=\tfrac12\big(\tfrac1n-\tfrac1{n+2}\big)$, so the sum is $\tfrac34$.</p></div></article>
+<article><div><h3>Necessary condition</h3><div class="m">$\displaystyle \sum a_n\text{ converges}\Rightarrow\lim a_n=0$</div></div>
+<div><p>Use it to prove divergence: if $\lim a_n\ne0$ or does not exist, the series diverges.</p>
+<p><strong>The converse is false:</strong> $\lim a_n=0$ proves nothing. $\sum\tfrac1n$ diverges.</p>
+<p class="ex"><b>Example.</b> $\sum\Big(\dfrac{n+2}{n+1}\Big)^n$ diverges because $\lim a_n=e\ne0$.</p></div></article>
+</section>
+
+<section id="positive"><h2>Positive series</h2>
+<article><div><h3>Reference series (Riemann)</h3><div class="m">$\displaystyle \sum\dfrac1{n^s}$</div></div>
+<div><p>Converges if $s\gt1$, diverges if $s\le1$. Compare with this or with a geometric series.</p></div></article>
+<article><div><h3>Comparison by inequality</h3><div class="m">$\displaystyle 0\lt a_n\le b_n\ \ (n\ge N_0)$</div></div>
+<div><p>$\sum b_n$ converges $\Rightarrow\sum a_n$ converges. $\;\sum a_n$ diverges $\Rightarrow\sum b_n$ diverges.</p>
+<p class="ex"><b>Example.</b> $\sum\dfrac1{\ln n}$ diverges because $\dfrac1{\ln n}\gt\dfrac1n$.</p></div></article>
+<article><div><h3>Comparison by limit</h3><div class="m">$\displaystyle L=\lim\dfrac{a_n}{b_n}$</div></div>
+<div><p>$0\lt L\lt\infty$: both series behave the same way.</p>
+<p>$L=0$: $\sum b_n$ converges $\Rightarrow\sum a_n$ converges.</p>
+<p>$L=\infty$: $\sum b_n$ diverges $\Rightarrow\sum a_n$ diverges.</p>
+<p class="ex"><b>Example.</b> $\sum\dfrac{1+2^n}{3^n-2^n}$: compare with $\big(\tfrac23\big)^n$, $L=1$, so it converges.</p></div></article>
+<article><div><h3>D'Alembert (ratio)</h3><div class="m">$\displaystyle L=\lim\dfrac{a_{n+1}}{a_n}$</div></div>
+<div><p>$L\lt1$ converges, $L\gt1$ diverges, $L=1$ gives no conclusion. Best with factorials.</p>
+<p class="ex"><b>Example.</b> $\sum\dfrac{3^nn!}{n^n}$: $L=\dfrac3e\gt1$, so it diverges.</p></div></article>
+<article><div><h3>Cauchy (root)</h3><div class="m">$\displaystyle L=\lim\sqrt[n]{a_n}$</div></div>
+<div><p>Same conclusions as the ratio test. Best with $n$-th powers.</p>
+<p class="ex"><b>Example.</b> $\sum\Big(\dfrac{n+2}{n+3}\Big)^{n(n+4)}$: $L=e^{-1}\lt1$, so it converges.</p></div></article>
+<article><div><h3>Integral test</h3><div class="m">$\displaystyle a_n=f(n)$</div></div>
+<div><p>If $f$ is continuous, positive and decreasing on $[N_0,\infty)$, then $\sum a_n$ and $\displaystyle\int_{N_0}^{\infty}f(x)\,dx$ behave the same way. Best with $\ln n$.</p>
+<p class="ex"><b>Example.</b> $\sum\dfrac1{n\sqrt{\ln n}}$: $\int_2^\infty\dfrac{dx}{x\sqrt{\ln x}}=2\sqrt{\ln x}\,\Big|_2^\infty=\infty$, so it diverges.</p></div></article>
+</section>
+
+<section id="signs"><h2>Series with terms of any sign</h2>
+<article><div><h3>Absolute or conditional</h3></div>
+<div><p>$\sum|a_n|$ converges: $\sum a_n$ is <strong>absolutely convergent</strong>, hence convergent.</p>
+<p>$\sum|a_n|$ diverges but $\sum a_n$ converges: <strong>conditionally convergent</strong>.</p>
+<p class="ex"><b>Example.</b> $\sum\dfrac{\sin n}{\sqrt{n^3+1}}$ converges absolutely because $|a_n|\le\dfrac1{n^{3/2}}$.</p></div></article>
+<article><div><h3>Ratio and root tests on |aₙ|</h3><div class="m">$\displaystyle L=\lim\dfrac{|a_{n+1}|}{|a_n|}\ \text{or}\ \lim\sqrt[n]{|a_n|}$</div></div>
+<div><p>$L\lt1$: absolutely convergent. $\;L\gt1$: $\sum a_n$ itself also diverges.</p></div></article>
+<article><div><h3>Alternating series (Leibniz)</h3><div class="m">$\displaystyle \sum(-1)^{n-1}a_n,\quad a_n\gt0$</div></div>
+<div><p>If $a_n$ decreases and $\lim a_n=0$, the series converges and $0\le S\le a_1$.</p>
+<p class="ex"><b>Example.</b> $\sum\dfrac{(-1)^{n-1}}n$ converges by Leibniz, but $\sum\tfrac1n$ diverges, so it is conditionally convergent.</p></div></article>
+<article><div><h3>Product of two series</h3><div class="m">$\displaystyle c_n=\sum_{k=1}^na_kb_{n+1-k}$</div></div>
+<div><p>If both series converge absolutely, then $\sum c_n$ converges absolutely and $\sum c_n=\big(\sum a_n\big)\big(\sum b_n\big)$.</p></div></article>
+</section>
+
+<section id="functions"><h2>Series of functions</h2>
+<article><div><h3>Domain of convergence</h3><div class="m">$\displaystyle \sum u_n(x)$</div></div>
+<div><p>Fix $x$ and treat it as a number series. Apply the ratio or root test to $|u_n(x)|$, solve $L(x)\lt1$, then test each point where $L(x)=1$ separately.</p>
+<p class="ex"><b>Example.</b> $\sum\dfrac1{n^x}$ converges for $x\in(1,\infty)$.</p></div></article>
+<article><div><h3>Uniform convergence (Weierstrass)</h3><div class="m">$\displaystyle |u_n(x)|\le a_n\ \ \forall x\in D$</div></div>
+<div><p>If $\sum a_n$ converges, then $\sum u_n(x)$ converges absolutely and uniformly on $D$.</p>
+<p class="ex"><b>Example.</b> $\sum\dfrac{\cos nx}{(n+1)4^n}$ converges uniformly on $\mathbb R$ because $|u_n|\le\dfrac1{4^n}$.</p></div></article>
+<article><div><h3>What uniform convergence gives</h3><div class="m">$\displaystyle S(x)=\sum u_n(x)$</div></div>
+<div><p><b>Continuity:</b> $u_n$ continuous and $\sum u_n$ uniform $\Rightarrow S$ continuous.</p>
+<p><b>Integration:</b> under the same conditions on $[a,b]$, $\int_a^bS\,dx=\sum\int_a^bu_n\,dx$.</p>
+<p><b>Differentiation:</b> $u_n'$ continuous, $\sum u_n$ convergent and <strong>$\sum u_n'$ uniform</strong> $\Rightarrow S'=\sum u_n'$.</p></div></article>
+</section>
+
+<section id="power"><h2>Power series</h2>
+<article><div><h3>Radius and domain</h3><div class="m">$\displaystyle \sum a_nx^n$</div></div>
+<div><p>Find $L=\lim\Big|\dfrac{a_{n+1}}{a_n}\Big|$ or $\lim\sqrt[n]{|a_n|}$. Then $R=\dfrac1L$, with $R=\infty$ if $L=0$ and $R=0$ if $L=\infty$.</p>
+<p>It converges on $(-R,R)$. <strong>Test $x=\pm R$ separately.</strong> For $(x-x_0)^n$, set $X=x-x_0$ first.</p>
+<p class="ex"><b>Example.</b> $\sum\dfrac{x^n}{(n+2)3^n}$: $R=3$. It converges at $x=-3$ (Leibniz) and diverges at $x=3$, so the domain is $[-3,3)$.</p></div></article>
+<article><div><h3>Finding the sum</h3><div class="m">$\displaystyle S(x)=\sum a_nx^n$</div></div>
+<div><p>Inside $(-R,R)$ you may differentiate or integrate term by term. A factor $\tfrac1n$: differentiate. A factor $n+1$: integrate. Reach a geometric series, then undo the step.</p>
+<p class="ex"><b>Example.</b> $\sum_{n\ge1}(-1)^{n-1}(n+1)(x-1)^n$: integrating from $1$ gives $\tfrac1x+x-2$, so $S=1-\dfrac1{x^2}$ on $(0,2)$.</p></div></article>
+<article><div><h3>Taylor series</h3><div class="m">$\displaystyle \sum_{n=0}^\infty\dfrac{f^{(n)}(x_0)}{n!}(x-x_0)^n$</div></div>
+<div><p>$x_0=0$ gives the Maclaurin series. It equals $f$ near $x_0$ if the remainder $R_n(x)\to0$, for example when all $|f^{(n)}|\le M$ there.</p>
+<p>In exercises, rewrite $f$ using the table below instead of computing derivatives.</p>
+<p class="ex"><b>Example.</b> $\ln(3+x)=\ln3+\ln\big(1+\tfrac x3\big)=\ln3+\sum_{n\ge1}\dfrac{(-1)^{n-1}}{n\,3^n}x^n$ on $(-3,3)$.</p></div></article>
+<figure><figcaption>Maclaurin series to memorise</figcaption><div class="scroll"><table><thead><tr><th>Function</th><th>Series</th><th>Valid for</th></tr></thead><tbody><tr><td>$\frac1{1-x}$</td><td>$\sum_{n=0}^\infty x^n$</td><td>$|x|\lt1$</td></tr>
+<tr><td>$\frac1{1+x}$</td><td>$\sum_{n=0}^\infty(-1)^nx^n$</td><td>$|x|\lt1$</td></tr>
+<tr><td>$(1+x)^\alpha$</td><td>$1+\sum_{n=1}^\infty\tfrac{\alpha(\alpha-1)\cdots(\alpha-n+1)}{n!}x^n$</td><td>$|x|\lt1$</td></tr>
+<tr><td>$e^x$</td><td>$\sum_{n=0}^\infty\tfrac{x^n}{n!}$</td><td>$\mathbb R$</td></tr>
+<tr><td>$\sin x$</td><td>$\sum_{n=1}^\infty\tfrac{(-1)^{n-1}}{(2n-1)!}x^{2n-1}$</td><td>$\mathbb R$</td></tr>
+<tr><td>$\cos x$</td><td>$1+\sum_{n=1}^\infty\tfrac{(-1)^n}{(2n)!}x^{2n}$</td><td>$\mathbb R$</td></tr>
+<tr><td>$\ln(1+x)$</td><td>$\sum_{n=1}^\infty\tfrac{(-1)^{n-1}}nx^n$</td><td>$-1\lt x\le1$</td></tr>
+<tr><td>$\arctan x$</td><td>$\sum_{n=1}^\infty\tfrac{(-1)^{n-1}}{2n-1}x^{2n-1}$</td><td>$|x|\le1$</td></tr></tbody></table></div></figure>
+</section>
+
+<section id="fourier"><h2>Fourier series</h2>
+<article><div><h3>Period 2π</h3><div class="m">$\displaystyle f(x)\sim\dfrac{a_0}2+\sum_{n=1}^\infty(a_n\cos nx+b_n\sin nx)$</div></div>
+<div><div class="m">$$a_0=\frac1\pi\int_{-\pi}^{\pi}f\,dx,\quad a_n=\frac1\pi\int_{-\pi}^{\pi}f\cos nx\,dx,\quad b_n=\frac1\pi\int_{-\pi}^{\pi}f\sin nx\,dx$$</div>
+<p>Useful: $\cos n\pi=(-1)^n$ and $\sin n\pi=0$.</p>
+<p class="ex"><b>Example.</b> $f=x^2$ on $(-\pi,\pi)$: $f=\dfrac{\pi^2}3+\sum\dfrac{4(-1)^n}{n^2}\cos nx$.</p></div></article>
+<article><div><h3>Dirichlet's theorem</h3></div>
+<div><p>If $f$ is periodic, piecewise monotonic and bounded, its Fourier series converges to $f(x)$ where $f$ is continuous. At a jump it converges to the average $\dfrac{f(x^+)+f(x^-)}2$.</p></div></article>
+<article><div><h3>Even and odd functions</h3></div>
+<div><p>$f$ even: $\;b_n=0,\quad a_n=\dfrac2\pi\displaystyle\int_0^\pi f\cos nx\,dx$ (including $n=0$).</p>
+<p>$f$ odd: $\;a_0=a_n=0,\quad b_n=\dfrac2\pi\displaystyle\int_0^\pi f\sin nx\,dx$.</p>
+<p class="ex"><b>Example.</b> $f=|x|$: $\dfrac\pi2+\sum\dfrac{2[(-1)^n-1]}{\pi n^2}\cos nx$. $\;f=x$: $\sum\dfrac{2(-1)^{n+1}}n\sin nx$.</p></div></article>
+<article><div><h3>Period 2T</h3><div class="m">$\displaystyle \dfrac{a_0}2+\sum\Big(a_n\cos\dfrac{n\pi x}T+b_n\sin\dfrac{n\pi x}T\Big)$</div></div>
+<div><div class="m">$$a_n=\frac1T\int_{-T}^{T}f\cos\frac{n\pi x}T\,dx,\qquad b_n=\frac1T\int_{-T}^{T}f\sin\frac{n\pi x}T\,dx$$</div>
+<p>$a_0=\dfrac1T\displaystyle\int_{-T}^Tf\,dx$.</p>
+<p class="ex"><b>Example.</b> $f=x$ on $[-2,2)$, period $4$: $f=\sum\dfrac{4(-1)^{n+1}}{n\pi}\sin\dfrac{n\pi x}2$.</p></div></article>
+<article><div><h3>Function given only on [a, b]</h3></div>
+<div><p>Extend it to a periodic $g$ with period $2T\ge b-a$ and $g=f$ on $[a,b]$, then expand $g$.</p>
+<p>On $[0,T]$: an <strong>even</strong> extension gives only cosines, an <strong>odd</strong> extension gives only sines.</p>
+<p class="ex"><b>Example.</b> $f=\tfrac x2$ on $[0,2]$, even extension, $T=2$: $f=\dfrac12+\sum\dfrac{2[(-1)^n-1]}{n^2\pi^2}\cos\dfrac{n\pi x}2$.</p></div></article>
+</section>
+
+<section id="ch1-mistakes"><h2>Common mistakes</h2>
+<ul>
+<li><strong>Using lim aₙ = 0 as proof.</strong> It never proves convergence.</li>
+<li><strong>Concluding when L = 1.</strong> Ratio and root tests fail there. Use comparison, the integral test or Leibniz.</li>
+<li><strong>Forgetting the endpoints.</strong> The radius alone is not the domain of convergence.</li>
+<li><strong>Forgetting the ½.</strong> The constant term of a Fourier series is $\tfrac{a_0}2$.</li>
+<li><strong>Error on slide 35.</strong> For a product of two series, the slide states $\sum|c_n|=S_1S_2$. In general only $\sum|c_n|\le S_1S_2$ holds.</li>
+</ul></section>
+
+<div class="band" id="equations"><h1>Chapter 2: Differential equations</h1>
+<ol><li><b>Order.</b> Find the highest derivative.</li><li><b>Type.</b> Match the equation with a form below.</li><li><b>Solve.</b> Apply its method and check for lost solutions.</li><li><b>Constants.</b> Use the initial conditions last.</li></ol>
+<p class="links"><a href="#first">First-order</a><a href="#second">Second-order</a><a href="#constant">Constant coefficients</a><a href="#rhs">Right-hand side f(x)</a><a href="#euler">Euler</a><a href="#systems">Systems</a><a href="#checks">Common mistakes</a></p></div>
+<section id="first"><h2>First-order equations</h2>
+<article><div><h3>Missing y</h3><div class="m">$F(x,y')=0$</div></div><div><p>If $y'=f(x)$: $\;y=\int f(x)\,dx$.</p><p>If $x=f(y')$: set $t=y'$, then $x=f(t),\ \;y=\int t f'(t)\,dt$.</p>
+<p class="ex"><b>Example.</b> $2y'^2+3y'-x=0$ gives $x=2t^2+3t,\ \;y=\tfrac43t^3+\tfrac32t^2+C$.</p></div></article>
+<article><div><h3>Missing x</h3><div class="m">$F(y,y')=0$</div></div><div><p>If $y'=f(y)$: $\;x=\int\dfrac{dy}{f(y)}$. Check $f(y)=0$ separately.</p><p>If $y=f(y')$: set $t=y'$, then $y=f(t),\ \;x=\int\dfrac{f'(t)}t\,dt$.</p><p>If $y=f(t),\ y'=g(t)$: $\;x=\int\dfrac{f'(t)}{g(t)}\,dt$.</p>
+<p class="ex"><b>Example.</b> $y'^2+y^2=4$ gives $x=\pm\arcsin\dfrac y2+C$, plus the singular solutions $y=\pm2$.</p></div></article>
+<article><div><h3>Separable</h3><div class="m">$f(x)\,dx=g(y)\,dy$</div></div><div><p>Integrate both sides. Check the values of $y$ lost when dividing.</p>
+<p class="ex"><b>Example.</b> $y'=1+x+y+xy=(1+x)(1+y)$ gives $\ln|1+y|=x+\tfrac{x^2}2+C$, and also $y=-1$.</p></div></article>
+<article><div><h3>Homogeneous</h3><div class="m">$y'=F\!\left(\dfrac yx\right)$</div></div><div><p>Set $u=\dfrac yx$, so $y'=u'x+u$. It becomes separable: $x\dfrac{du}{dx}=F(u)-u$. Check $F(u)=u$ separately.</p>
+<p class="ex"><b>Example.</b> $(x+2y)dx-x\,dy=0$: $xu'=1+u$, so $y=Cx^2-x$.</p></div></article>
+<article><div><h3>Linear</h3><div class="m">$y'+p(x)y=q(x)$</div></div><div><div class="m">$$y=e^{-\int p\,dx}\left(\int q\,e^{\int p\,dx}\,dx+C\right)$$</div>
+<p class="ex"><b>Example.</b> $y'-y=\dfrac{e^x}x,\ y(1)=e$ gives $y=e^x(1+\ln|x|)$.</p></div></article>
+<article><div><h3>Bernoulli</h3><div class="m">$y'+p(x)y=q(x)y^\alpha$</div><p>$\alpha\ne0,1$</p></div><div><p>Divide by $y^\alpha$ and set $u=y^{1-\alpha}$. It becomes linear:</p><div class="m">$$u'+(1-\alpha)p\,u=(1-\alpha)q$$</div><p>If $\alpha>0$, $y=0$ is also a solution.</p>
+<p class="ex"><b>Example.</b> $xy'+y=x^3y^4,\ y(1)=1$: $u=y^{-3}$ gives $y^{-3}=x^3(1-3\ln x)$.</p></div></article>
+<article><div><h3>Exact</h3><div class="m">$P\,dx+Q\,dy=0$</div><p>Test: $\dfrac{\partial P}{\partial y}=\dfrac{\partial Q}{\partial x}$</p></div><div><p>The solution is $u(x,y)=C$, where</p><div class="m">$$u=\int_{x_0}^xP(t,y_0)\,dt+\int_{y_0}^yQ(x,t)\,dt$$</div><p>Choose an easy point $(x_0,y_0)$ where $P,Q$ are continuous, often $(0,0)$.</p>
+<p class="ex"><b>Example.</b> $e^{-y}dx+(1-xe^{-y})dy=0$ gives $y+xe^{-y}=C$.</p></div></article>
+</section>
+
+<section id="second"><h2>Second-order equations</h2>
+<article><div><h3>Missing y</h3><div class="m">$F(x,y',y'')=0$</div></div><div><p>Set $u=y'$, so $y''=u'$. Solve the first-order equation $F(x,u,u')=0$, then integrate $u$.</p>
+<p class="ex"><b>Example.</b> $2xy''-6y'+x^2=0,\ y(1)=0,\ y'(1)=1$ gives $y=\tfrac18x^4+\tfrac16x^3-\tfrac7{24}$.</p></div></article>
+<article><div><h3>Missing x</h3><div class="m">$F(y,y',y'')=0$</div></div><div><p>Set $u=y'$ as a function of $y$, so $y''=u\dfrac{du}{dy}$. Solve for $u(y)$, then $y'=u(y)$. Check $u=0$ separately.</p>
+<p class="ex"><b>Example.</b> $yy''=y'^2-y'^3$ gives $y=C$, $\;y=x+C$, and $x=y-C_1\ln|y|+C_2$.</p></div></article>
+<article><div><h3>Only x and y″</h3><div class="m">$F(x,y'')=0$</div></div><div><p>If $y''=g(x)$: integrate twice.</p><p>If $x=f(y'')$: set $t=y''$. Then $dy'=t f'(t)\,dt$ gives $y'$, and $dy=y'f'(t)\,dt$ gives $y$. The answer is parametric in $t$.</p></div></article>
+<article><div><h3>Variable coefficients, homogeneous</h3><div class="m">$y''+p(x)y'+q(x)y=0$</div></div><div><p>Guess one solution $y_1\neq0$, then use Liouville's formula:</p><div class="m">$$y_2=y_1\int\frac{1}{y_1^2}\,e^{-\int p\,dx}\,dx,\qquad \bar y=C_1y_1+C_2y_2$$</div>
+<p>Quick guesses: $y_1=x$ if $p+xq=0$; $\;y_1=e^x$ if $1+p+q=0$; $\;y_1=e^{-x}$ if $1-p+q=0$.</p>
+<p class="ex"><b>Example.</b> $x^2y''+xy'-y=0$: $y_1=x$ gives $\bar y=C_1x+\dfrac{C_2}x$.</p></div></article>
+<article><div><h3>Variation of constants (Lagrange)</h3><div class="m">$y''+p(x)y'+q(x)y=f(x)$</div><p>Works for any $f$ once $y_1,y_2$ are known. The coefficient of $y''$ must be 1.</p></div><div><p>Take $Y=C_1(x)y_1+C_2(x)y_2$ and solve</p><div class="m">$$\begin{cases}C_1'y_1+C_2'y_2=0\\C_1'y_1'+C_2'y_2'=f(x)\end{cases}$$</div><p>With $W=y_1y_2'-y_1'y_2$: $\;C_1'=-\dfrac{y_2f}{W},\quad C_2'=\dfrac{y_1f}{W}$.</p>
+<p class="ex"><b>Example.</b> $x^2y''+xy'-y=x^2$. Divide by $x^2$, so $f=1$. This gives $y=C_1x+\dfrac{C_2}x+\dfrac{x^2}3$.</p></div></article>
+<article><div><h3>Sum of different types</h3><div class="m">$f=f_1+f_2$</div></div>
+<div><p>Superposition: find $Y_1$ for $f_1$ and $Y_2$ for $f_2$ separately. Then $Y=Y_1+Y_2$.</p>
+<p class="ex"><b>Example.</b> $y''-6y'+9y=3x-8e^{3x}\cos3x$ gives $Y_1=\tfrac x3+\tfrac29$ and $Y_2=\tfrac89e^{3x}\cos3x$.</p></div></article>
+</section>
+
+<div class="cc" id="constant"><h2>Constant coefficients: three cases</h2>
+<p>For $y''+py'+qy=0$ with constant $p,q$, solve the characteristic equation $\lambda^2+p\lambda+q=0$. The sign of $\Delta=p^2-4q$ picks the case.</p>
+<div class="cases">
+<div><svg viewBox="0 0 300 110" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="95" x2="300" y2="95"/><path d="M0 8C35 70 90 92 300 94"/></svg>
+<h3>$\Delta>0$: two real roots $\lambda_1\ne\lambda_2$</h3><div class="m">$$\bar y=C_1e^{\lambda_1x}+C_2e^{\lambda_2x}$$</div><p>$y''+3y'+2y=0$<br>$\lambda=-1,-2$<br>$y=C_1e^{-x}+C_2e^{-2x}$</p></div>
+<div><svg viewBox="0 0 300 110" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="95" x2="300" y2="95"/><path d="M0 95C30 -10 65 -10 110 45S200 92 300 94"/></svg>
+<h3>$\Delta=0$: double root $\lambda_0$</h3><div class="m">$$\bar y=(C_1+C_2x)\,e^{\lambda_0x}$$</div><p>$4y''+4y'+y=0$<br>$\lambda=-\tfrac12$ (double)<br>$y=(C_1+C_2x)e^{-x/2}$</p></div>
+<div><svg viewBox="0 0 300 110" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="55" x2="300" y2="55"/><path id="wave"/></svg>
+<h3>$\Delta\lt0$: complex roots $a\pm bi$</h3><div class="m">$$\bar y=e^{ax}(C_1\cos bx+C_2\sin bx)$$</div><p>$y''+y'+3y=0$<br>$\lambda=\tfrac{-1\pm\sqrt{11}\,i}{2}$<br>$y=e^{-x/2}\big(C_1\cos\tfrac{\sqrt{11}}2x+C_2\sin\tfrac{\sqrt{11}}2x\big)$</p></div>
+</div>
+</div>
+
+<section id="rhs"><h2>Constant coefficients with a right-hand side</h2>
+<p>For $y''+py'+qy=f(x)$, the general solution is $y=\bar y+Y$: the homogeneous solution above plus one particular solution $Y$. Choose the form of $Y$, substitute it, then match coefficients.</p>
+<article><div><h3>Polynomial × exponential</h3><div class="m">$f=e^{\alpha x}P_n(x)$</div><p>Compare $\alpha$ with the roots $\lambda$.</p></div>
+<div><p>$\alpha$ is not a root: $\;Y=e^{\alpha x}Q_n(x)$</p><p>$\alpha$ is a simple root: $\;Y=\class{key}{x}\,e^{\alpha x}Q_n(x)$</p><p>$\alpha$ is a double root: $\;Y=\class{key}{x^2}e^{\alpha x}Q_n(x)$</p>
+<p class="ex"><b>Example.</b> $y''+4y'+3y=(x+2)e^{-x}$. Roots $-1,-3$, so $\alpha=-1$ is simple. Take $Y=xe^{-x}(Ax+B)$, which gives $A=\tfrac14,\ B=\tfrac34$.</p></div></article>
+<article><div><h3>Polynomial × sine and cosine</h3><div class="m">$f=P_m\cos\beta x+P_n\sin\beta x$</div><p>Compare $\pm i\beta$ with the roots. Let $\ell=\max\{m,n\}$.</p></div>
+<div><p>$\pm i\beta$ are not roots: $\;Y=Q_\ell\cos\beta x+R_\ell\sin\beta x$</p><p>$\pm i\beta$ are roots: $\;Y=\class{key}{x}\,(Q_\ell\cos\beta x+R_\ell\sin\beta x)$</p>
+<p class="ex"><b>Example.</b> $y''-3y'+2y=(x+1)\cos x$. Take $Y=(Ax+B)\cos x+(Cx+D)\sin x$, which gives $A=\tfrac1{10},\ B=-\tfrac1{50},\ C=-\tfrac3{10},\ D=-\tfrac{16}{25}$.</p></div></article>
+<article><div><h3>All three together</h3><div class="m">$f=e^{\alpha x}(P_m\cos\beta x+P_n\sin\beta x)$</div></div>
+<div><p>Substitute $y=e^{\alpha x}z$. The exponential cancels and leaves the sine and cosine case for $z$.</p><p>Equivalent shortcut: $Y=x^s e^{\alpha x}(Q_\ell\cos\beta x+R_\ell\sin\beta x)$ for $\beta\ne0$, with $s=1$ if $\alpha\pm i\beta$ are roots, otherwise $s=0$.</p></div></article>
+<article><div><h3>Any other f(x)</h3><p>For example $\dfrac{e^x}{x}$, $\tan x$, $\dfrac1{\cos x}$.</p></div><div><p>Use variation of constants (Lagrange), under second-order equations above.</p></div></article>
+<article id="euler"><div><h3>Euler equation</h3><div class="m">$x^2y''+axy'+by=0$</div></div><div><p>Set $t=\ln|x|$ to get constant coefficients:</p><div class="m">$$y_{tt}''+(a-1)y_t'+by=0$$</div><p>Solve by the three cases, then put $t=\ln|x|$ back. Any right-hand side must also be rewritten in $t$.</p>
+<p class="ex"><b>Example.</b> $x^2y''-9xy'+21y=0$: $\lambda^2-10\lambda+21=0$, $\lambda=3,7$, so $y=C_1|x|^3+C_2|x|^7$.</p></div></article>
+</section>
+
+<section id="systems"><h2>Systems: elimination</h2>
+<article><div><h3>Two unknown functions</h3><div class="m">$\begin{cases}x'=ax+by\\y'=cx+dy\end{cases}$</div><p>Here $b\ne0$ and the variable is $t$.</p></div><div><p>From the first equation, $y=\dfrac{x'-ax}b$. Substitute into the second:</p><div class="m">$$x''-(a+d)x'+(ad-bc)x=0$$</div><p>Solve for $x$ by the three cases, then compute $y$ from the first equation. Do not add new constants.</p>
+<p class="ex"><b>Example.</b> $x'=2x+y,\ y'=3x+4y$: $x''-6x'+5x=0$, so $x=C_1e^t+C_2e^{5t}$ and $y=-C_1e^t+3C_2e^{5t}$.</p></div></article>
+</section>
+
+<section id="checks"><h2>Common mistakes</h2>
+<ul>
+<li><strong>Lost solutions.</strong> Before dividing by an expression in $y$ or $u$, test whether setting it to zero gives a solution.</li>
+<li><strong>Wrong standard form.</strong> Make the coefficient of $y'$ (first-order linear) or $y''$ (Liouville, Lagrange) equal to 1 before reading $p,q,f$.</li>
+<li><strong>Missing sine or cosine.</strong> $Y$ needs both, even if $f$ contains only one.</li>
+<li><strong>Initial conditions too early.</strong> Find the full $y=\bar y+Y$ first, then solve for $C_1,C_2$.</li>
+<li><strong>Error on slide 44, example c.</strong> For $y''+y'+3y=0$ the slide gives $\lambda=-1\pm\sqrt{11}\,i$. The factor $\tfrac12$ is missing; the correct result is in <a href="#constant">the three cases</a>.</li>
+</ul></section>
+
+<div class="band" id="laplace"><h1>Chapter 3: Laplace transform</h1>
+<ol><li><b>Transform</b> both sides of the equation.</li><li><b>Insert</b> the initial conditions.</li><li><b>Solve</b> the algebraic equation for $X(s)$.</li><li><b>Invert</b> with partial fractions and the table.</li></ol>
+<p class="links"><a href="#transform">The transform and its inverse</a><a href="#derivatives">Transforms of derivatives and integrals</a><a href="#shift">Shifting and partial fractions</a><a href="#products">Products, derivatives and integrals of transforms</a><a href="#ch3-mistakes">Common mistakes</a></p></div>
+<section id="transform"><h2>The transform and its inverse</h2>
+<article><div><h3>Definition</h3><div class="m">$\displaystyle F(s)=\mathcal L\{f\}(s)=\int_0^\infty e^{-st}f(t)\,dt$</div></div>
+<div><p>It exists for $s\gt\alpha$ if $f$ is piecewise continuous and $|f(t)|\le Me^{\alpha t}$. In that case $\lim\limits_{s\to\infty}F(s)=0$.</p></div></article>
+<figure><figcaption>Laplace transforms to memorise</figcaption><div class="scroll"><table><thead><tr><th>f(t)</th><th>F(s)</th><th>Valid for</th></tr></thead><tbody><tr><td>$1$</td><td>$\frac1s$</td><td>$s\gt0$</td></tr>
+<tr><td>$t^n$</td><td>$\frac{n!}{s^{n+1}}$</td><td>$s\gt0$</td></tr>
+<tr><td>$t^a\ (a\gt-1)$</td><td>$\frac{\Gamma(a+1)}{s^{a+1}}$</td><td>$s\gt0$</td></tr>
+<tr><td>$e^{at}$</td><td>$\frac1{s-a}$</td><td>$s\gt a$</td></tr>
+<tr><td>$\cos kt$</td><td>$\frac s{s^2+k^2}$</td><td>$s\gt0$</td></tr>
+<tr><td>$\sin kt$</td><td>$\frac k{s^2+k^2}$</td><td>$s\gt0$</td></tr>
+<tr><td>$\cosh kt$</td><td>$\frac s{s^2-k^2}$</td><td>$s\gt|k|$</td></tr>
+<tr><td>$\sinh kt$</td><td>$\frac k{s^2-k^2}$</td><td>$s\gt|k|$</td></tr></tbody></table></div></figure><p class="ex">Gamma function: $\Gamma(\alpha+1)=\alpha\,\Gamma(\alpha)$, $\;\Gamma(n+1)=n!$, $\;\Gamma\big(\tfrac12\big)=\sqrt\pi$.</p>
+<article><div><h3>Linearity</h3><div class="m">$\displaystyle \mathcal L\{\alpha f+\beta g\}=\alpha F+\beta G$</div></div>
+<div><p>Reduce powers of sine and cosine first, for example $2\sin^2 3t=1-\cos6t$.</p>
+<p class="ex"><b>Example.</b> $\mathcal L\{3e^{2t}+2\sin^23t\}=\dfrac3{s-2}+\dfrac1s-\dfrac s{s^2+36}$.</p></div></article>
+<article><div><h3>Inverse transform</h3><div class="m">$\displaystyle f=\mathcal L^{-1}\{F\}$</div></div>
+<div><p>Also linear. Split $F$ into pieces from the table and fix the constants.</p>
+<p class="ex"><b>Example.</b> $\mathcal L^{-1}\Big\{\dfrac{3s-1}{s^2+5}\Big\}=3\cos\sqrt5\,t-\dfrac1{\sqrt5}\sin\sqrt5\,t$.</p></div></article>
+</section>
+
+<section id="derivatives"><h2>Transforms of derivatives and integrals</h2>
+<article><div><h3>Derivatives</h3><div class="m">$\displaystyle f',\ f'',\ f^{(n)}$</div></div>
+<div><p>$\mathcal L\{f'\}=sF(s)-f(0)$</p>
+<p>$\mathcal L\{f''\}=s^2F(s)-sf(0)-f'(0)$</p>
+<div class="m">$$\mathcal L\{f^{(n)}\}=s^nF(s)-s^{n-1}f(0)-s^{n-2}f'(0)-\cdots-f^{(n-1)}(0)$$</div></div></article>
+<article><div><h3>Initial value problem</h3></div>
+<div><p>Transform both sides, insert the initial conditions, solve for $X(s)$, then invert.</p>
+<p class="ex"><b>Example.</b> $x''+4x=\sin3t,\ x(0)=x'(0)=0$: $X=\dfrac3{(s^2+4)(s^2+9)}$, so $x=\tfrac3{10}\sin2t-\tfrac15\sin3t$.</p></div></article>
+<article><div><h3>System of equations</h3><div class="m">$\displaystyle \begin{cases}aX+bY=c\\a'X+b'Y=c'\end{cases}$</div></div>
+<div><p>Transform each equation. Solve the linear system by Cramer's rule, then invert $X$ and $Y$:</p>
+<div class="m">$$X=\frac{cb'-c'b}{ab'-a'b},\qquad Y=\frac{ac'-a'c}{ab'-a'b}$$</div>
+<p class="ex"><b>Example.</b> $x'+2y'+x=0,\ x'-y'+y=0,\ x(0)=0,\ y(0)=1$: $x=-\tfrac2{\sqrt3}\sinh\tfrac t{\sqrt3}$, $\;y=\cosh\tfrac t{\sqrt3}+\tfrac1{\sqrt3}\sinh\tfrac t{\sqrt3}$.</p></div></article>
+<article><div><h3>Functions multiplied by t</h3><div class="m">$\displaystyle t^ne^{at},\ t\sin kt,\ \dots$</div></div>
+<div><p>$\mathcal L\{t^ne^{at}\}=\dfrac{n!}{(s-a)^{n+1}}$</p>
+<p>$\mathcal L\{t\sin kt\}=\dfrac{2ks}{(s^2+k^2)^2},\quad\mathcal L\{t\cos kt\}=\dfrac{s^2-k^2}{(s^2+k^2)^2}$</p>
+<p>$\mathcal L\{t\sinh kt\}=\dfrac{2ks}{(s^2-k^2)^2},\quad\mathcal L\{t\cosh kt\}=\dfrac{s^2+k^2}{(s^2-k^2)^2}$</p></div></article>
+<article><div><h3>Integrals</h3><div class="m">$\displaystyle \mathcal L\Big\{\int_0^tf(r)\,dr\Big\}=\dfrac{F(s)}s$</div></div>
+<div><p>In reverse, a factor $\tfrac1s$ means integrate: $\mathcal L^{-1}\Big\{\dfrac{F(s)}s\Big\}=\displaystyle\int_0^tf(r)\,dr$.</p>
+<p class="ex"><b>Example.</b> $\mathcal L^{-1}\Big\{\dfrac1{s^2(s-a)}\Big\}=\dfrac{e^{at}-1}{a^2}-\dfrac ta$.</p></div></article>
+</section>
+
+<section id="shift"><h2>Shifting and partial fractions</h2>
+<article><div><h3>Shift in s</h3><div class="m">$\displaystyle \mathcal L\{e^{at}f(t)\}=F(s-a)$</div></div>
+<div><p>$\mathcal L\{e^{at}\cos kt\}=\dfrac{s-a}{(s-a)^2+k^2},\quad\mathcal L\{e^{at}\sin kt\}=\dfrac k{(s-a)^2+k^2}$</p>
+<p>To invert, complete the square, then write the numerator in terms of $s-a$.</p>
+<p class="ex"><b>Example.</b> $\mathcal L\{e^{2t}(\sin3t+2\cos3t)\}=\dfrac{2s-1}{(s-2)^2+9}$.</p></div></article>
+<article><div><h3>Linear factors</h3><div class="m">$\displaystyle Q\text{ contains }(s-a)^n$</div></div>
+<div><div class="m">$$\frac{A_1}{s-a}+\frac{A_2}{(s-a)^2}+\cdots+\frac{A_n}{(s-a)^n}$$</div>
+<p class="ex"><b>Example.</b> $\dfrac{s^2+1}{s(s-4)(s+2)}$ gives $f=-\tfrac18+\tfrac{17}{24}e^{4t}+\tfrac5{12}e^{-2t}$.</p></div></article>
+<article><div><h3>Quadratic factors</h3><div class="m">$\displaystyle Q\text{ contains }[(s-a)^2+b^2]^n$</div></div>
+<div><div class="m">$$\frac{A_1s+B_1}{(s-a)^2+b^2}+\cdots+\frac{A_ns+B_n}{[(s-a)^2+b^2]^n}$$</div>
+<p class="ex"><b>Example.</b> $\dfrac{s^2+2s}{(s^2+1)(s^2+4)}$ gives $f=\tfrac23\cos t-\tfrac13\sin t-\tfrac23\cos2t+\tfrac23\sin2t$.</p></div></article>
+<article><div><h3>Higher-order equations</h3></div>
+<div><p>Same steps as above: transform, solve for $X(s)$, partial fractions, invert.</p>
+<p class="ex"><b>Example.</b> $x^{(3)}+x''-6x'=0,\ x(0)=0,\ x'(0)=x''(0)=1$: $X=\dfrac{s+2}{s(s+3)(s-2)}$, so $x=-\tfrac13-\tfrac1{15}e^{-3t}+\tfrac25e^{2t}$.</p></div></article>
+<article><div><h3>Repeated quadratic (resonance)</h3><div class="m">$\displaystyle (s^2+k^2)^2$</div></div>
+<div><p>$\mathcal L^{-1}\Big\{\dfrac s{(s^2+k^2)^2}\Big\}=\dfrac1{2k}\,t\sin kt$</p>
+<p>$\mathcal L^{-1}\Big\{\dfrac1{(s^2+k^2)^2}\Big\}=\dfrac1{2k^3}(\sin kt-kt\cos kt)$</p>
+<p class="ex"><b>Example.</b> $x''+9x=2\sin3t,\ x(0)=x'(0)=0$: $X=\dfrac6{(s^2+9)^2}$, so $x=\tfrac19\sin3t-\tfrac13t\cos3t$.</p></div></article>
+</section>
+
+<section id="products"><h2>Products, derivatives and integrals of transforms</h2>
+<article><div><h3>Convolution</h3><div class="m">$\displaystyle (f*g)(t)=\int_0^tf(r)\,g(t-r)\,dr$</div></div>
+<div><p>$\mathcal L\{f*g\}=F(s)G(s)$, so $\mathcal L^{-1}\{F\,G\}=f*g$. Use it when the expression to invert is a product of two known transforms.</p>
+<p class="ex"><b>Example.</b> $\mathcal L^{-1}\Big\{\dfrac2{(s-1)(s^2+4)}\Big\}=e^t*\sin2t=\tfrac25e^t-\tfrac25\cos2t-\tfrac15\sin2t$.</p></div></article>
+<article><div><h3>Derivative of a transform</h3><div class="m">$\displaystyle \mathcal L\{t^nf(t)\}=(-1)^nF^{(n)}(s)$</div></div>
+<div><p>In reverse: $f(t)=-\dfrac1t\,\mathcal L^{-1}\{F'(s)\}$. Use it when $F$ contains $\ln$ or $\arctan$.</p>
+<p class="ex"><b>Example.</b> $\mathcal L^{-1}\Big\{\ln\dfrac{s^2+1}{s^2+4}\Big\}=\dfrac2t(\cos2t-\cos t)$.</p></div></article>
+<article><div><h3>Equations with coefficients in t</h3><div class="m">$\displaystyle tx'',\ tx'$</div></div>
+<div><p>$\mathcal L\{tx'\}=-X-sX'$ and, if $x(0)=0$, $\mathcal L\{tx''\}=-2sX-s^2X'$.</p>
+<p>This gives a separable first-order equation for $X(s)$.</p>
+<p class="ex"><b>Example.</b> $tx''+(3t-1)x'+3x=0,\ x(0)=0$: $(s+3)X'+3X=0$, so $X=\dfrac C{(s+3)^3}$ and $x=Kt^2e^{-3t}$.</p></div></article>
+<article><div><h3>Integral of a transform</h3><div class="m">$\displaystyle \mathcal L\Big\{\dfrac{f(t)}t\Big\}=\int_s^\infty F(\lambda)\,d\lambda$</div></div>
+<div><p>Requires that $\lim\limits_{t\to0^+}\dfrac{f(t)}t$ exists and is finite.</p>
+<p class="ex"><b>Example.</b> $\mathcal L\Big\{\dfrac{\sinh t}t\Big\}=\dfrac12\ln\dfrac{s+1}{s-1}$ for $s\gt1$.</p></div></article>
+<article><div><h3>Step function and shift in t</h3><div class="m">$\displaystyle u(t-a)=\begin{cases}0,&t\lt a\\1,&t\ge a\end{cases}$</div></div>
+<div><div class="m">$$\mathcal L\{u(t-a)f(t-a)\}=e^{-as}F(s),\qquad\mathcal L^{-1}\{e^{-as}F(s)\}=u(t-a)f(t-a)$$</div>
+<p>A function equal to $g$ for $t\lt a$ and $h$ for $t\ge a$ is $g+u(t-a)(h-g)$. Rewrite $h-g$ in terms of $t-a$ first.</p>
+<p class="ex"><b>Example.</b> $g=t$ on $[0,1]$, $0$ after: $G(s)=\dfrac{1-e^{-s}(s+1)}{s^2}$.</p></div></article>
+<article><div><h3>Piecewise right-hand side</h3><div class="m">$\displaystyle x''+px'+qx=f(t)$</div></div>
+<div><p>Write $f$ with step functions, transform, then invert the terms without and with $e^{-as}$ separately.</p>
+<p class="ex"><b>Example.</b> $x''+9x=1-u(t-\pi),\ x(0)=x'(0)=0$: $x=\tfrac19(1-\cos3t)-\tfrac19u(t-\pi)(1+\cos3t)$.</p></div></article>
+</section>
+
+<section id="ch3-mistakes"><h2>Common mistakes</h2>
+<ul>
+<li><strong>Dropping initial values.</strong> $\mathcal L\{f''\}$ contains both $-sf(0)$ and $-f'(0)$.</li>
+<li><strong>Missing constant for sine.</strong> $\dfrac1{s^2+k^2}$ inverts to $\dfrac1k\sin kt$, not $\sin kt$.</li>
+<li><strong>Shifting only half.</strong> With $e^{-as}$, both the step and the function use $t-a$.</li>
+<li><strong>Multiplying transforms.</strong> $\mathcal L\{fg\}\ne F\,G$. The product $F\,G$ belongs to the convolution.</li>
+</ul></section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>{
+let d='';for(let x=0;x<=300;x+=3)d+=(x?'L':'M')+x+' '+(55-50*Math.exp(-x/110)*Math.cos(x/14)).toFixed(1);
+document.getElementById('wave').setAttribute('d',d);
+renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],macros:{'\\class':'\\htmlClass'},trust:c=>c.command==='\\htmlClass',strict:false,throwOnError:false});
+}</script>
+</body></html>

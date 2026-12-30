@@ -38,6 +38,7 @@ a{color:inherit}
 .bar .sp{flex:1}
 .bar button{font:500 13px var(--font);color:var(--ink-soft);background:var(--sheet);border:1px solid var(--rule);border-radius:999px;padding:6px 13px;cursor:pointer;min-height:34px}
 .bar button:hover{color:var(--acc-ink);border-color:var(--acc)}
+.bar .subj{font-size:14px;font-weight:500;color:var(--acc-ink);white-space:nowrap;padding:6px 8px 6px 0}
 #menuBtn{display:none}
 
 /* hero */
@@ -162,6 +163,8 @@ footer{max-width:46rem;font-size:13px;line-height:1.6;color:var(--ink-soft);padd
   :root{--fs:17px}
 }
 @media (max-width:560px){
+  .bar .brand{display:none}
+  .bar .subj{padding-left:6px}
   .q{border-radius:18px}
   details.mm,details.rubric{padding:4px 14px}
   .mm-grid::before{display:none}
@@ -177,6 +180,7 @@ footer{max-width:46rem;font-size:13px;line-height:1.6;color:var(--ink-soft);padd
 <div id="progress"></div>
 <div class="bar" id="top">
   <button id="menuBtn" aria-label="Mở mục lục">Mục lục</button>
+  <a class="subj" href="../">Đổi môn</a>
   <a class="brand" href="#top">Ôn thi Triết học</a>
   <div class="sp"></div>
   <button id="fsDown" aria-label="Chữ nhỏ hơn">A−</button>

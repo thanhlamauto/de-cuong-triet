@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Probability and Statistics formula sheet</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1217);--ink:light-dark(#10131a,#eceef2);--soft:light-dark(#555c69,#a9b0bd);--line:light-dark(#d5dae2,#303743);--blue:light-dark(#0b4f8a,#8cc4f5);--red:light-dark(#c1121f,#ff8a8f);--field:light-dark(#0b4f8a,#0a355c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Literata,Georgia,serif;overflow-x:clip}
+section,.band,.cc,nav div{padding-inline:max(16px,calc((100% - 1160px)/2))}
+.band,.cc{background:var(--field);color:#fff;padding-block:32px}.band{margin-top:36px}main>.band:first-child{margin-top:0}.cc{margin-top:28px}.cc>h2{font-size:30px;line-height:1.1;margin:0 0 8px}.cc>p{margin:0 0 24px;max-width:68ch}a{color:var(--blue)}
+.band ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 28px}.band li{margin:0;border-top:2px solid #ffffff90;padding-top:10px}
+.links{display:flex;flex-wrap:wrap;gap:4px 22px;margin:20px 0 0}.links a{color:#fff;padding:6px 0;text-underline-offset:3px}
+figure{margin:8px 0 18px}figcaption{font-weight:600;font-size:18px;color:var(--blue);margin-bottom:6px}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;max-width:820px}th{text-align:left;font-weight:600}th,td{border-bottom:1px solid var(--line);padding:9px 16px 9px 0}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 12px;font-weight:600;text-wrap:balance}
+.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.cases h3{color:#fff;font-size:19px;margin:10px 0 0;line-height:1.3}
+.cases>div>svg{display:block;width:100%;height:110px}
+.cases>div>svg path{fill:none;stroke:#fff;stroke-width:2.5}.cases>div>svg line{stroke:#ffffff70}
+.cases p{margin:4px 0}
+nav{border-bottom:1px solid var(--line);background:var(--bg)}
+nav div{display:flex;gap:24px;overflow-x:auto}
+nav b{flex:none;padding:11px 0}nav a{flex:none;color:var(--blue);padding:11px 0;text-decoration:none}
+nav a:hover{text-decoration:underline}a:focus-visible{outline:2px solid var(--red)}
+section{padding-block:36px 8px}
+section>h2{font-size:30px;line-height:1.1;margin:0 0 6px}
+section>p{margin:0 0 14px;max-width:70ch}
+article{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:6px 36px;border-top:1px solid var(--line);padding:16px 0;break-inside:avoid}
+article h3{font-size:18px;margin:0 0 4px;color:var(--blue)}
+article p{margin:0 0 6px}
+.ex{color:var(--soft);font-size:15px}.ex b{color:var(--ink)}
+.key,strong{color:var(--red);font-weight:600}
+.m{overflow-x:auto;overflow-y:hidden;padding:3px 0}
+.katex{font-size:1.08em}.katex-display{margin:.35em 0;overflow-x:auto;overflow-y:hidden;padding:3px 0;text-align:left}.katex-display>.katex{text-align:left}
+ul{padding-left:20px;margin:0 0 32px;max-width:78ch}li{margin:7px 0}
+@media(min-width:900px){nav{position:sticky;top:0;z-index:2}}
+@media(max-width:900px){.band ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.cases,article,.band ol{grid-template-columns:minmax(0,1fr)}td,th{padding-right:10px}.cases{gap:18px}.cases>div>svg{height:80px}}
+@media print{nav{display:none}.band,.cc{background:none;color:#000}.links{display:none}.cases h3{color:#000}.cases>div>svg path{stroke:#000}.cases>div>svg line{stroke:#999}body{font-size:12px}section{padding-block:14px 0}}
+.cases>div>svg path.f{fill:#ffffff66;stroke:none}.cases h3 .katex{font-size:1em}.slide-err{border:1px solid var(--red);padding:10px 14px;max-width:78ch}.slide-err p{margin:0}
+@media print{.cases>div>svg path.f{fill:#bbb}}
+</style>
+<script>try{const t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script></head><body>
+<nav><div><a href="../">All subjects</a><b>Probability and Statistics</b><a href="#probability">1. Probability</a><a href="#variables">2. Random variables</a><a href="#vectors">3. Random vectors</a><a href="#estimation">4. Estimation</a><a href="#testing">5. Testing</a></div></nav>
+
+<main>
+<div class="band" id="probability"><h1>Chapter 1: Probability</h1>
+<ol><li><b>Name the events.</b> Write $A,B,\dots$ and the given numbers as $P(A)$, $P(AB)$ or $P(B|A)$.</li><li><b>“Or”, “at least one”.</b> Addition rule, or one minus the complement.</li><li><b>“Given that”.</b> Conditional probability. If the cause comes first and you know the effect: Bayes.</li><li><b>Same trial repeated $n$ times.</b> Bernoulli rule.</li></ol>
+<p class="links"><a href="#events">Events</a><a href="#counting">Counting</a><a href="#prob">Probability of events</a><a href="#conditional">Conditional probability</a><a href="#bayes">Total probability and Bayes</a><a href="#bernoulli">Bernoulli rule</a><a href="#ch1-mistakes">Common mistakes</a></p></div>
+<section id="events"><h2>Sample space and events</h2>
+<article><div><h3>Operations on events</h3><div class="m">$\displaystyle AB=A\cap B$</div><div class="m">$\displaystyle A+B=A\cup B$</div><div class="m">$\displaystyle A-B=A\bar B$</div></div>
+<div><p>$AB$: both occur. $A+B$: at least one occurs. $A-B$: $A$ occurs and $B$ does not. $\bar A$: $A$ does not occur.</p>
+<p class="ex"><b>Example.</b> One die, $A=\{3,6\}$, $B=\{2,4,6\}$: $AB=\{6\}$, $A+B=\{2,3,4,6\}$, $A-B=\{3\}$.</p></div></article>
+<article><div><h3>Exclusive and exhaustive</h3><div class="m">$\displaystyle A_iA_j=\varnothing,\quad A_1+\dots+A_n=S$</div></div>
+<div><p><b>Mutually exclusive:</b> no two can occur together. <b>Exhaustive:</b> together they cover $S$. You need both for the total probability rule.</p>
+<p>$\{A,\bar A\}$ always works.</p></div></article>
+<article><div><h3>De Morgan's laws</h3><div class="m">$\displaystyle \overline{AB}=\bar A+\bar B$</div><div class="m">$\displaystyle \overline{A+B}=\bar A\,\bar B$</div></div>
+<div><p>“Not both” means at least one fails. “Neither” means both fail.</p>
+<p>Distributive: $(A+B)C=AC+BC$ and $AB+C=(A+C)(B+C)$.</p></div></article>
+</section>
+
+<section id="counting"><h2>Counting outcomes</h2>
+<article><div><h3>Multiplication rule</h3><div class="m">$\displaystyle n_1n_2\cdots n_k$</div></div>
+<div><p>A job done in $k$ steps, with $n_i$ ways for step $i$.</p>
+<p class="ex"><b>Example.</b> 4 colors, 3 fonts, 3 positions: $4\cdot3\cdot3=36$ designs.</p></div></article>
+<article><div><h3>Permutations of n items</h3><div class="m">$\displaystyle P_n=n!$</div></div>
+<div><p>Arrange all $n$ distinct items. $0!=1$.</p></div></article>
+<article><div><h3>Choose r, order matters</h3><div class="m">$\displaystyle A_n^r=\frac{n!}{(n-r)!}$</div></div>
+<div><p>Different positions or roles.</p>
+<p class="ex"><b>Example.</b> 4 different components in 8 locations: $A_8^4=1680$.</p></div></article>
+<article><div><h3>Permutations with identical items</h3><div class="m">$\displaystyle \frac{n!}{n_1!\,n_2!\cdots n_r!}$</div></div>
+<div><p>$n=n_1+\dots+n_r$, where $n_i$ items are of kind $i$.</p>
+<p class="ex"><b>Example.</b> 3 knee and 2 hip surgeries: $\dfrac{5!}{3!\,2!}=10$ orders.</p></div></article>
+<article><div><h3>Choose r, order does not matter</h3><div class="m">$\displaystyle C_n^r=\frac{n!}{r!\,(n-r)!}$</div></div>
+<div><p>A sample or a group, without replacement.</p>
+<p class="ex"><b>Example.</b> 50 parts, 3 defective. Samples of 6 with exactly 2 defective: $C_3^2C_{47}^4=535\,095$.</p></div></article>
+</section>
+
+<section id="prob"><h2>Probability of events</h2>
+<article><div><h3>Classical</h3><div class="m">$\displaystyle P(A)=\frac{\#A}{n}$</div></div>
+<div><p>Only when all $n$ outcomes are <strong>equally likely</strong>. Otherwise add the outcome probabilities: $P(A)=\sum_{\omega\in A}P(\omega)$.</p>
+<p class="ex"><b>Practice 2.1.</b> Draw 2 balls from 4 red and 6 white. Both red: $\dfrac{C_4^2}{C_{10}^2}=\dfrac2{15}$. Exactly one red: $\dfrac{4\cdot6}{45}=\dfrac8{15}$. At least one red: $1-\dfrac{C_6^2}{45}=\dfrac23$.</p></div></article>
+<article><div><h3>Empirical</h3><div class="m">$\displaystyle P(A)\approx\frac{\text{times }A\text{ occurs}}{\text{number of trials}}$</div></div>
+<div><p>Use when only data are given. It gets closer to $P(A)$ as the number of trials grows.</p></div></article>
+<article><div><h3>Complement</h3><div class="m">$\displaystyle P(\bar A)=1-P(A)$</div></div>
+<div><p>First choice for “at least one”.</p></div></article>
+<article><div><h3>Addition rule</h3><div class="m">$\displaystyle P(A+B)=P(A)+P(B)-P(AB)$</div><div class="m">$\displaystyle P(A\bar B)=P(A)-P(AB)$</div></div>
+<div><p>If $A,B$ are mutually exclusive, $P(AB)=0$.</p>
+<div class="m">$P(A+B+C)=P(A)+P(B)+P(C)-P(AB)-P(BC)-P(CA)+P(ABC)$</div>
+<p class="ex"><b>Example.</b> $P(A)=0.4,\ P(B)=0.2,\ P(AB)=0.08$: $P(A+B)=0.52$, $P(A\bar B)=0.32$.</p>
+<p class="ex"><b>Practice 1.</b> $P(A)=P(B)=0.5,\ P(A\bar B)=0.125$: $P(AB)=0.375$, so $P(\bar A+\bar B)=0.625$, $P(\bar AB)=0.125$, $P(A+\bar B)=0.875$.</p></div></article>
+</section>
+
+<section id="conditional"><h2>Conditional probability</h2>
+<article><div><h3>Definition</h3><div class="m">$\displaystyle P(A|B)=\frac{P(AB)}{P(B)}$</div></div>
+<div><p>Probability of $A$ once $B$ is known to have occurred.</p>
+<p class="ex"><b>Practice 2.2.</b> $P(\text{ask})=0.3,\ P(\text{buy})=0.2,\ P(\text{both})=0.15$: neither is $1-0.35=0.65$. Did not buy, given asked: $\dfrac{0.15}{0.3}=0.5$.</p></div></article>
+<article><div><h3>Multiplication rule</h3><div class="m">$\displaystyle P(AB)=P(A)P(B|A)=P(B)P(A|B)$</div></div>
+<div><div class="m">$P(A_1\cdots A_n)=P(A_1)P(A_2|A_1)\cdots P(A_n|A_1\cdots A_{n-1})$</div>
+<p class="ex"><b>Example.</b> Win the first contract 40%, then the second 70%: both $0.4\cdot0.7=0.28$.</p></div></article>
+<article><div><h3>Independence</h3><div class="m">$\displaystyle P(AB)=P(A)P(B)$</div></div>
+<div><p><b>To test it,</b> compute both sides and compare. Same as $P(A|B)=P(A)$.</p>
+<p>Several events are <b>totally independent</b> only if the product rule holds for every subgroup. Pairwise is not enough.</p>
+<p class="ex"><b>Example.</b> Two coin tosses, $A$: first is head, $B$: second is head, $C$: both the same. Every pair is independent, but $P(ABC)=0.25\ne0.125$.</p></div></article>
+</section>
+
+<section id="bayes"><h2>Total probability and Bayes</h2>
+<article><div><h3>Total probability</h3><div class="m">$\displaystyle P(B)=\sum_{i=1}^nP(A_i)P(B|A_i)$</div></div>
+<div><p>Use it when $B$ can happen through several causes $A_1,\dots,A_n$ that are mutually exclusive and exhaustive.</p>
+<p><b>Tree:</b> multiply along a branch, add the branches that end in $B$.</p>
+<p class="ex"><b>Example.</b> Machines make 30%, 45%, 25% of the products, with 2%, 3%, 2% defective: $P(D)=0.3\cdot0.02+0.45\cdot0.03+0.25\cdot0.02=0.0245$.</p></div></article>
+<article><div><h3>Bayes' rule</h3><div class="m">$\displaystyle P(A_j|B)=\frac{P(A_j)P(B|A_j)}{P(B)}$</div></div>
+<div><p>The effect $B$ is known, find the cause. Compute $P(B)$ first, then divide one branch by it.</p>
+<p class="ex"><b>Example.</b> Defective product, made by machine 3: $\dfrac{0.25\cdot0.02}{0.0245}=\dfrac{10}{49}\approx0.204$.</p>
+<p class="ex"><b>Practice 2.4.</b> Paint store: $P(\text{latex}|\text{roller})=\dfrac{0.75\cdot0.6}{0.75\cdot0.6+0.25\cdot0.3}\approx0.857$.</p>
+<p class="ex"><b>Practice 2.5.</b> Bankruptcy model: $P(\text{predicts})=0.08\cdot0.85+0.92\cdot0.26=0.3072$ and $P(\text{fails}|\text{predicts})=\dfrac{0.068}{0.3072}\approx0.221$.</p></div></article>
+</section>
+
+<section id="bernoulli"><h2>Bernoulli rule</h2>
+<article><div><h3>Exactly k successes in n trials</h3><div class="m">$\displaystyle P_n(k)=C_n^kp^kq^{n-k},\quad q=1-p$</div></div>
+<div><p>Conditions: two outcomes, same $p$ each time, independent trials.</p>
+<p class="ex"><b>Example.</b> 5% defective, 10 items: $P_{10}(2)=C_{10}^2\,0.05^2\,0.95^8=0.075$.</p></div></article>
+<article><div><h3>At least one success</h3><div class="m">$\displaystyle 1-P_n(0)=1-q^n$</div></div>
+<div><p>To find $n$, solve $1-q^n\gt c$ with logarithms and round <strong>up</strong>.</p>
+<p class="ex"><b>Example.</b> $p=0.7$, want more than $0.99$: $0.3^n\lt 0.01$, $n\gt 3.82$, so $n=4$.</p></div></article>
+</section>
+
+<section id="ch1-mistakes"><h2>Common mistakes</h2>
+<ul>
+<li><strong>Mixing $P(A|B)$ and $P(AB)$.</strong> “Of those who…” and “given that” are conditional. “Both” is an intersection.</li>
+<li><strong>Mixing exclusive and independent.</strong> Exclusive means $P(AB)=0$. Independent means $P(AB)=P(A)P(B)$. With positive probabilities they cannot both hold.</li>
+<li><strong>Counting unequal outcomes as equal.</strong> Coin then die: $HH$ has probability $\tfrac14$ but $T1$ has $\tfrac1{12}$.</li>
+<li><strong>Reversing Bayes.</strong> $P(\text{defective}|\text{machine})$ is given. $P(\text{machine}|\text{defective})$ is what you compute.</li>
+</ul></section>
+
+<div class="band" id="variables"><h1>Chapter 2: Random variables</h1>
+<ol><li><b>Fixed $n$, constant $p$, count successes.</b> Binomial.</li><li><b>Drawn without replacement from $N$.</b> Hypergeometric.</li><li><b>Count per time or area, mean given.</b> Poisson.</li><li><b>Measured quantity.</b> Normal if stated, exponential for lifetime with rate $\lambda$, otherwise use the given density.</li></ol>
+<p class="links"><a href="#discrete">Discrete variables</a><a href="#continuous">Continuous variables</a><a href="#expectation">Expectation and variance</a><a href="#discrete-laws">Discrete distributions</a><a href="#continuous-laws">Continuous distributions</a><a href="#ch2-mistakes">Common mistakes</a></p></div>
+<section id="discrete"><h2>Discrete random variables</h2>
+<article><div><h3>Distribution table</h3><div class="m">$\displaystyle p_i=P(X=x_i)\ge0,\quad\sum p_i=1$</div></div>
+<div><p>List the values, find each probability, check that the sum is 1. For an unknown constant, use the sum.</p>
+<p class="ex"><b>Example.</b> $0.41+0.37+c+0.05+0.01=1$ gives $c=0.16$. Then $P(1\lt Y\le3)=0.16+0.05=0.21$.</p></div></article>
+<article><div><h3>Cumulative distribution function (cdf)</h3><div class="m">$\displaystyle F(t)=P(X\lt t)=\sum_{x_i\lt t}p_i$</div></div>
+<div><p><strong>In this course $F$ uses $X\lt t$, not $X\le t$.</strong> So $F$ is left continuous and $P(a\le X\lt b)=F(b)-F(a)$.</p>
+<p>It is a non-decreasing step function from 0 to 1. The jump at $x_i$ equals $P(X=x_i)$.</p>
+<p class="ex"><b>Example.</b> $F=0,\ 0.09,\ c,\ 0.79,\ 1$ with jumps at $0,1,2,3$ and $P(X=1)=0.33$: $c=0.09+0.33=0.42$.</p></div></article>
+</section>
+
+<section id="continuous"><h2>Continuous random variables</h2>
+<article><div><h3>Density (pdf)</h3><div class="m">$\displaystyle f(x)\ge0,\quad\int_{-\infty}^{\infty}f(x)\,dx=1$</div><div class="m">$\displaystyle P(a\lt X\lt b)=\int_a^bf(x)\,dx$</div></div>
+<div><p>Find an unknown constant from the total integral. $P(X=c)=0$, so $\lt $ and $\le$ give the same result.</p>
+<p class="ex"><b>Example.</b> $f=A(x-2)(8-x)$ on $[2,8]$: $36A=1$, $A=\tfrac1{36}$ and $P(3\le X\le5)=\tfrac{23}{54}$.</p></div></article>
+<article><div><h3>From density to cdf and back</h3><div class="m">$\displaystyle F(t)=\int_{-\infty}^tf(x)\,dx$</div><div class="m">$\displaystyle f(t)=F'(t)$</div></div>
+<div><p>Compute $F$ on each interval: 0 before the range, the integral inside, 1 after.</p>
+<p>For unknown constants in $F$, use $F(-\infty)=0$ and $F(+\infty)=1$.</p>
+<p class="ex"><b>Example.</b> $F=a+b\arctan x$: $a=\tfrac12,\ b=\tfrac1\pi$, $f=\dfrac1{\pi(1+x^2)}$, $P(-1\le Y\le1)=0.5$.</p></div></article>
+<article><div><h3>“k times out of n” with a density</h3><div class="m">$\displaystyle p=\int_a^bf\,dx\ \to\ P_n(k)=C_n^kp^kq^{n-k}$</div></div>
+<div><p>First find $p$ for one trial, then apply the Bernoulli rule.</p>
+<p class="ex"><b>Example.</b> $p=0.5$, 3 times out of 5: $C_5^3\,0.5^5=0.3125$.</p></div></article>
+</section>
+
+<section id="expectation"><h2>Expectation and variance</h2>
+<article><div><h3>Expected value</h3><div class="m">$\displaystyle E(X)=\sum x_ip_i$</div><div class="m">$\displaystyle E(X)=\int_{-\infty}^{\infty}xf(x)\,dx$</div></div>
+<div><p>For a function: $E[g(X)]=\sum g(x_i)p_i$ or $\int g(x)f(x)\,dx$. You do not need the distribution of $g(X)$.</p>
+<p class="ex"><b>Example.</b> $f=\tfrac1{36}(x-2)(8-x)$ on $[2,8]$: $E(X)=5$.</p></div></article>
+<article><div><h3>Distribution of Y = g(X)</h3><div class="m">$\displaystyle F_Y(y)=P(g(X)\lt y)$</div></div>
+<div><p>Rewrite the inequality in terms of $X$, use $F_X$, then differentiate.</p>
+<p class="ex"><b>Example.</b> $Y=\sqrt X$, $X\gt 0$: $F_Y(y)=F_X(y^2)$, so $f_Y(y)=2y\,f_X(y^2)$ for $y\gt 0$.</p></div></article>
+<article><div><h3>Variance and standard deviation</h3><div class="m">$\displaystyle V(X)=E(X^2)-[E(X)]^2$</div><div class="m">$\displaystyle \sigma=\sqrt{V(X)}$</div></div>
+<div><p>Compute $E(X)$, then $E(X^2)$, then subtract.</p>
+<p class="ex"><b>Example.</b> Table $0,1,2,3,4$ with $0.41,0.37,0.16,0.05,0.01$: $E(X)=0.88$, $E(X^2)=1.62$, $V=0.8456$, $\sigma\approx0.92$.</p></div></article>
+<article><div><h3>Rules</h3><div class="m">$\displaystyle E(aX+b)=aE(X)+b$</div><div class="m">$\displaystyle V(aX+b)=a^2V(X)$</div></div>
+<div><p>$E(X+Y)=E(X)+E(Y)$ always. $\sigma(aX+b)=|a|\,\sigma(X)$.</p>
+<p class="ex"><b>Example.</b> Sales: mean 25000, sd 4000. Profit $Y=0.3X-6000$: mean 1500, sd $0.3\cdot4000=1200$.</p></div></article>
+</section>
+
+<section id="discrete-laws"><h2>Important discrete distributions</h2>
+<figure><figcaption>Discrete distributions to memorise</figcaption><div class="scroll"><table><thead><tr><th>Name</th><th>P(X = x)</th><th>Mean</th><th>Variance</th></tr></thead><tbody><tr><td>Uniform on $n$ values</td><td>$\dfrac1n$</td><td>$\dfrac1n\sum x_i$</td><td>$\dfrac1n\sum x_i^2-\mu^2$</td></tr>
+<tr><td>Hypergeometric</td><td>$\dfrac{C_k^xC_{N-k}^{n-x}}{C_N^n}$</td><td>$\dfrac{nk}N$</td><td>$\dfrac{N-n}{N-1}\,n\,\dfrac kN\big(1-\dfrac kN\big)$</td></tr>
+<tr><td>Binomial $B(n,p)$</td><td>$C_n^xp^xq^{n-x}$</td><td>$np$</td><td>$npq$</td></tr>
+<tr><td>Poisson $P(\lambda)$</td><td>$e^{-\lambda}\dfrac{\lambda^x}{x!}$</td><td>$\lambda$</td><td>$\lambda$</td></tr></tbody></table></div></figure>
+<article><div><h3>Hypergeometric</h3></div>
+<div><p>$N$ items, $k$ of them successes, draw $n$ <strong>without replacement</strong>.</p>
+<p class="ex"><b>Example.</b> $N=40,\ k=3,\ n=5$: $P(X=1)=\dfrac{C_3^1C_{37}^4}{C_{40}^5}=0.3011$, $\mu=0.375$, $\sigma^2=0.3113$.</p></div></article>
+<article><div><h3>Binomial</h3><div class="m">$\displaystyle X\sim B(n,p)$</div></div>
+<div><p>“At least” and “from … to …”: add terms, or use the complement if it is shorter.</p>
+<p><b>Mode</b> (most likely value): if $np-q$ is an integer, both $np-q$ and $np-q+1$. Otherwise $[np-q]+1$.</p>
+<p class="ex"><b>Example.</b> $B(15,0.4)$: $P(X=5)=0.186$, $P(X\ge10)=0.034$, $\mu=6$, $\sigma^2=3.6$. $np-q=5.4$, so the mode is 6.</p></div></article>
+<article><div><h3>Poisson</h3><div class="m">$\displaystyle X\sim P(\lambda)$</div></div>
+<div><p>$\lambda$ is the mean for <strong>the interval in the question</strong>. Scale it if the interval changes.</p>
+<p class="ex"><b>Example.</b> 4 particles per ms. In 1 ms: $P(X=6)=e^{-4}\dfrac{4^6}{6!}=0.104$. In 3 ms use $\lambda=12$: $P(Y=10)=0.105$.</p></div></article>
+<article><div><h3>Binomial to Poisson</h3><div class="m">$\displaystyle B(n,p)\approx P(np)$</div></div>
+<div><p>Use when $n$ is very large and $p$ very small.</p>
+<p class="ex"><b>Example.</b> $B(400,0.005)\approx P(2)$: $P(X=1)\approx0.271$, $P(X\le3)\approx0.857$.</p></div></article>
+</section>
+
+<section id="continuous-laws"><h2>Important continuous distributions</h2>
+<figure><figcaption>Continuous distributions to memorise</figcaption><div class="scroll"><table><thead><tr><th>Name</th><th>Density</th><th>Mean</th><th>Variance</th></tr></thead><tbody><tr><td>Uniform $U([a,b])$</td><td>$\dfrac1{b-a}$ on $[a,b]$</td><td>$\dfrac{a+b}2$</td><td>$\dfrac{(b-a)^2}{12}$</td></tr>
+<tr><td>Normal $N(\mu,\sigma^2)$</td><td>$\dfrac1{\sqrt{2\pi\sigma^2}}e^{-\frac{(x-\mu)^2}{2\sigma^2}}$</td><td>$\mu$</td><td>$\sigma^2$</td></tr>
+<tr><td>Exponential $E(\lambda)$</td><td>$\lambda e^{-\lambda x}$ for $x\gt 0$</td><td>$\dfrac1\lambda$</td><td>$\dfrac1{\lambda^2}$</td></tr></tbody></table></div></figure>
+<article><div><h3>Uniform</h3><div class="m">$\displaystyle P(c\lt X\lt d)=\frac{d-c}{b-a}$</div></div>
+<div><p>Length of the part divided by the whole length, for $[c,d]\subset[a,b]$.</p>
+<p class="ex"><b>Example.</b> $U([2000,5000])$: $P(2500\le X\le3000)=\tfrac16$, $\mu=3500$, $\sigma^2=750\,000$.</p></div></article>
+<article><div><h3>Normal: standardize</h3><div class="m">$\displaystyle Z=\frac{X-\mu}\sigma\sim N(0,1)$</div></div>
+<div><p>$P(X\lt x)=\Phi\big(\tfrac{x-\mu}\sigma\big)$ and $P(X\gt x)=1-\Phi\big(\tfrac{x-\mu}\sigma\big)$.</p>
+<p>$P(x_1\lt X\lt x_2)=\Phi\big(\tfrac{x_2-\mu}\sigma\big)-\Phi\big(\tfrac{x_1-\mu}\sigma\big)$. For negative values, $\Phi(-z)=1-\Phi(z)$.</p>
+<p class="ex"><b>Example.</b> $N(3,0.5^2)$: $P(X\lt 2.3)=\Phi(-1.4)=0.081$. $P(2.5\lt X\lt 3.5)=2\Phi(1)-1=0.6826$.</p></div></article>
+<article><div><h3>Normal: find x from a probability</h3><div class="m">$\displaystyle x=\mu+\sigma z$</div></div>
+<div><p>Write $P(X\lt x)=c$, read $z$ with $\Phi(z)=c$ from the table, then convert back.</p>
+<p class="ex"><b>Example.</b> $N(7.4,0.7^2)$, top 12%: $\Phi(z)=0.88$, $z=1.18$, $x=7.4+0.7\cdot1.18\approx8.2$.</p></div></article>
+<article><div><h3>Binomial to normal</h3><div class="m">$\displaystyle B(n,p)\approx N(np,npq)$</div></div>
+<div><p>Use when $n$ is large and $p$ is not near 0 or 1. <strong>Add the 0.5 correction.</strong></p>
+<div class="m">$P(k_1\le X\le k_2)\approx\Phi\Big(\dfrac{k_2+0.5-np}{\sqrt{npq}}\Big)-\Phi\Big(\dfrac{k_1-0.5-np}{\sqrt{npq}}\Big)$</div>
+<p class="ex"><b>Example.</b> $B(100,0.4)\approx N(40,24)$: $P(X\lt 30)\approx\Phi\big(\tfrac{29.5-40}{\sqrt{24}}\big)=0.016$. $P(35\le X\le45)\approx0.738$.</p></div></article>
+<article><div><h3>Exponential</h3><div class="m">$\displaystyle P(X\gt t)=e^{-\lambda t}$</div><div class="m">$\displaystyle P(X\lt t)=1-e^{-\lambda t}$</div></div>
+<div><p><b>Memoryless:</b> $P(X\gt t_0+t\,|\,X\gt t_0)=P(X\gt t)$.</p>
+<p class="ex"><b>Example.</b> $\lambda=0.2$: $P(T\gt 8)=e^{-1.6}\approx0.2$. At least 2 of 5 still work: $X\sim B(5,0.2)$, $1-0.8^5-5\cdot0.2\cdot0.8^4=0.2627$.</p></div></article>
+<article><div><h3>Student's t</h3><div class="m">$\displaystyle T_\nu\to N(0,1)$</div></div>
+<div><p>Bell shaped with heavier tails than $N(0,1)$; $\nu$ is the number of degrees of freedom. Used in chapters 4 and 5.</p></div></article>
+</section>
+
+<section id="ch2-mistakes"><h2>Common mistakes</h2>
+<ul>
+<li><strong>Using $F(t)=P(X\le t)$.</strong> The slides define $F(t)=P(X\lt t)$. For discrete $X$ this changes the value at each jump.</li>
+<li><strong>Dividing by the variance.</strong> $N(3,0.25)$ has $\sigma=0.5$. Standardize with $\sigma$, not $\sigma^2$.</li>
+<li><strong>Forgetting the square.</strong> $V(0.3X)=0.09\,V(X)$, and adding a constant changes nothing.</li>
+<li><strong>Binomial for draws without replacement.</strong> A small lot needs the hypergeometric distribution.</li>
+</ul></section>
+
+<div class="band" id="vectors"><h1>Chapter 3: Random vectors</h1>
+<ol><li><b>Joint.</b> Table of $p_{ij}$ or density $f(x,y)$. The total is 1.</li><li><b>Marginal.</b> Sum or integrate over the other variable.</li><li><b>Conditional.</b> Joint divided by the marginal of the condition.</li><li><b>Relation.</b> Independent if joint = product. Then compute covariance and $\rho$.</li></ol>
+<p class="links"><a href="#joint">Joint distribution</a><a href="#marginal">Marginal distribution</a><a href="#cond-dist">Conditional distribution</a><a href="#independence">Independence</a><a href="#covariance">Covariance and correlation</a><a href="#ch3-mistakes">Common mistakes</a></p></div>
+<section id="joint"><h2>Joint distribution</h2>
+<article><div><h3>Discrete</h3><div class="m">$\displaystyle p_{ij}=P(X=x_i,Y=y_j),\quad\sum_i\sum_jp_{ij}=1$</div></div>
+<div><p>From frequency data, divide every cell by the total.</p></div></article>
+<article><div><h3>Continuous</h3><div class="m">$\displaystyle \iint_{\mathbb R^2}f(x,y)\,dx\,dy=1$</div><div class="m">$\displaystyle P[(X,Y)\in D]=\iint_Df\,dx\,dy$</div></div>
+<div><p>Find an unknown constant from the double integral.</p>
+<p class="ex"><b>Example.</b> $f=Cxy$ on $0\le x\le4,\ 1\le y\le5$: $96C=1$, $C=\tfrac1{96}$.</p></div></article>
+<article><div><h3>Joint cdf</h3><div class="m">$\displaystyle F(x,y)=P(X\lt x,\ Y\lt y)$</div></div>
+<div><p>Discrete: sum the cells with $x_i\lt x$ and $y_j\lt y$. Continuous: $\int_{-\infty}^x\int_{-\infty}^yf(u,v)\,dv\,du$.</p></div></article>
+<figure><figcaption>Table used in the examples below: accidents X, injured or dead Y (100 days)</figcaption><div class="scroll"><table><thead><tr><th>X \ Y</th><th>0</th><th>1</th><th>2</th><th>3</th><th>P(X)</th></tr></thead><tbody><tr><td>0</td><td>0.08</td><td>0</td><td>0</td><td>0</td><td><b>0.08</b></td></tr>
+<tr><td>1</td><td>0.22</td><td>0.09</td><td>0.01</td><td>0</td><td><b>0.32</b></td></tr>
+<tr><td>2</td><td>0.20</td><td>0.10</td><td>0.03</td><td>0.01</td><td><b>0.34</b></td></tr>
+<tr><td>3</td><td>0.08</td><td>0.05</td><td>0.02</td><td>0.01</td><td><b>0.16</b></td></tr>
+<tr><td>4</td><td>0.04</td><td>0.03</td><td>0.02</td><td>0.01</td><td><b>0.10</b></td></tr>
+<tr><td><b>P(Y)</b></td><td><b>0.62</b></td><td><b>0.27</b></td><td><b>0.08</b></td><td><b>0.03</b></td><td><b>1</b></td></tr></tbody></table></div></figure>
+</section>
+
+<section id="marginal"><h2>Marginal distribution</h2>
+<article><div><h3>Discrete</h3><div class="m">$\displaystyle P(X=x_i)=\sum_jp_{ij}$</div><div class="m">$\displaystyle P(Y=y_j)=\sum_ip_{ij}$</div></div>
+<div><p>Row totals give $X$, column totals give $Y$ (last column and last row of the table).</p></div></article>
+<article><div><h3>Continuous</h3><div class="m">$\displaystyle f_X(x)=\int_{-\infty}^\infty f(x,y)\,dy$</div><div class="m">$\displaystyle f_Y(y)=\int_{-\infty}^\infty f(x,y)\,dx$</div></div>
+<div><p>For $f_X$ integrate over $y$, and state the interval of $x$. Outside it the density is 0.</p>
+<p class="ex"><b>Example.</b> $f=\tfrac{xy}{96}$: $f_X=\int_1^5\tfrac{xy}{96}dy=\tfrac x8$ on $[0,4]$, $f_Y=\int_0^4\tfrac{xy}{96}dx=\tfrac y{12}$ on $[1,5]$.</p></div></article>
+</section>
+
+<section id="cond-dist"><h2>Conditional distribution</h2>
+<article><div><h3>Discrete</h3><div class="m">$\displaystyle P(X=x_i|Y=y_j)=\frac{p_{ij}}{P(Y=y_j)}$</div></div>
+<div><p>Take the column $Y=y_j$ and divide it by its total. For $Y|X=x_i$, do the same with a row. The result must sum to 1.</p>
+<p class="ex"><b>Example.</b> $X|Y=2$: divide by $0.08$ to get $0,\ 0.125,\ 0.375,\ 0.25,\ 0.25$. $\;Y|X=2$: divide by $0.34$ to get $\tfrac{10}{17},\tfrac5{17},\tfrac3{34},\tfrac1{34}$.</p></div></article>
+<article><div><h3>Continuous</h3><div class="m">$\displaystyle f_{X|Y=y}(x)=\frac{f(x,y)}{f_Y(y)}$</div><div class="m">$\displaystyle f_{Y|X=x}(y)=\frac{f(x,y)}{f_X(x)}$</div></div>
+<div><p>Substitute the known value, then divide by the marginal at that value.</p>
+<p class="ex"><b>Example.</b> $f=\tfrac{xy}{96}$, $Y=2$: $\dfrac{2x/96}{2/12}=\dfrac x8$ on $[0,4]$.</p></div></article>
+</section>
+
+<section id="independence"><h2>Independence</h2>
+<article><div><h3>Test</h3><div class="m">$\displaystyle p_{ij}=P(X=x_i)P(Y=y_j)\ \ \forall i,j$</div><div class="m">$\displaystyle f(x,y)=f_X(x)f_Y(y)\ \ \forall x,y$</div></div>
+<div><p>To disprove it, <strong>one cell is enough</strong>. To prove it, every cell must match.</p>
+<p class="ex"><b>Example.</b> Table: $p_{00}=0.08$ but $0.08\cdot0.62=0.0496$, so not independent. Density $\tfrac{xy}{96}=\tfrac x8\cdot\tfrac y{12}$: independent.</p></div></article>
+</section>
+
+<section id="covariance"><h2>Covariance and correlation</h2>
+<article><div><h3>Expectation of g(X, Y)</h3><div class="m">$\displaystyle \sum_i\sum_jg(x_i,y_j)\,p_{ij}$</div><div class="m">$\displaystyle \iint g(x,y)f(x,y)\,dx\,dy$</div></div>
+<div><p>For $E(XY)$ take $g=xy$. Cells with $x=0$ or $y=0$ contribute nothing.</p></div></article>
+<article><div><h3>Covariance</h3><div class="m">$\displaystyle \operatorname{cov}(X,Y)=E(XY)-E(X)E(Y)$</div></div>
+<div><p>Order of work: marginals, $E(X)$, $E(Y)$, $E(XY)$, subtract.</p>
+<p class="ex"><b>Example.</b> Table: $E(X)=1.88$, $E(Y)=0.52$, $E(XY)=1.25$, so $\operatorname{cov}=1.25-0.9776=0.2724$.</p></div></article>
+<article><div><h3>Covariance matrix</h3><div class="m">$\displaystyle \Gamma=\begin{pmatrix}V(X)&\operatorname{cov}(X,Y)\\\operatorname{cov}(X,Y)&V(Y)\end{pmatrix}$</div></div>
+<div><p>Always symmetric, with the variances on the diagonal.</p>
+<p class="ex"><b>Example.</b> Table: $\Gamma=\begin{pmatrix}1.1856&0.2724\\0.2724&0.5896\end{pmatrix}$.</p></div></article>
+<article><div><h3>Correlation coefficient</h3><div class="m">$\displaystyle \rho=\frac{\operatorname{cov}(X,Y)}{\sqrt{V(X)V(Y)}}$</div></div>
+<div><p>$-1\le\rho\le1$. Near $\pm1$: strong linear relation. $Y=a+bX$ gives $\rho=1$ if $b\gt 0$ and $\rho=-1$ if $b\lt 0$.</p>
+<p>$\rho\ne0$: $X,Y$ are related. $\rho=0$: not related.</p>
+<p class="ex"><b>Example.</b> Table: $\rho=\dfrac{0.2724}{\sqrt{1.1856\cdot0.5896}}\approx0.326$, a weak to moderate positive relation.</p>
+<div class="slide-err"><p><strong>Slide error.</strong> Slide 36 gives $0.823$ and calls the relation strong. The same fraction equals $0.2724/0.8361=0.326$.</p></div></div></article>
+</section>
+
+<section id="ch3-mistakes"><h2>Common mistakes</h2>
+<ul>
+<li><strong>Thinking $\rho=0$ means independent.</strong> Independent implies $\rho=0$. The converse is false.</li>
+<li><strong>Integrating over the wrong variable.</strong> $f_X$ keeps $x$, so integrate over $y$.</li>
+<li><strong>Forgetting to divide.</strong> A row or column of the joint table is not yet a conditional distribution.</li>
+</ul></section>
+
+<div class="band" id="estimation"><h1>Chapter 4: Estimation</h1>
+<ol><li><b>Which parameter?</b> Mean $\mu$, variance $\sigma^2$, proportion $p$, or $\lambda$ of a given distribution.</li><li><b>For $\mu$: is $\sigma$ known?</b> Yes: $Z$. No and $X$ normal: $t_{n-1}$. No and $n$ large: $Z$ with $S$.</li><li><b>Critical value.</b> 90%: $1.645$. 95%: $1.96$. 99%: $2.576$.</li><li><b>Write the interval.</b> Estimate $\mp$ error, then one sentence of conclusion.</li></ol>
+<p class="links"><a href="#sample">Random sample</a><a href="#sampling">Distribution of the sample mean</a><a href="#mle">Maximum likelihood</a><a href="#moments">Method of moments</a><a href="#ci-mean">Interval for μ</a><a href="#ci-var">Interval for σ²</a><a href="#ci-prop">Interval for p</a><a href="#ci-general">Interval for λ</a><a href="#ch4-mistakes">Common mistakes</a></p></div>
+<section id="sample"><h2>Random sample</h2>
+<article><div><h3>Sample mean</h3><div class="m">$\displaystyle \bar X=\frac{X_1+\dots+X_n}n$</div></div>
+<div><p>For grouped data, use the midpoint of each class: $\bar x=\tfrac1n\sum n_ix_i$.</p></div></article>
+<article><div><h3>Sample variance</h3><div class="m">$\displaystyle \hat S^2=\frac1n\sum(X_i-\bar X)^2$</div><div class="m">$\displaystyle S^2=\frac1{n-1}\sum(X_i-\bar X)^2$</div></div>
+<div><p>$\hat S^2$ is non-adjusted, $S^2$ is adjusted. <strong>Intervals and tests use $S$.</strong></p>
+<div class="m">$s^2=\dfrac{\sum n_ix_i^2-n\bar x^2}{n-1}=\dfrac n{n-1}\hat s^2$</div></div></article>
+</section>
+
+<section id="sampling"><h2>Distribution of the sample mean</h2>
+<article><div><h3>Mean and variance</h3><div class="m">$\displaystyle E(\bar X)=\mu,\quad V(\bar X)=\frac{\sigma^2}n$</div></div>
+<div><p>True for every distribution of $X$.</p></div></article>
+<article><div><h3>Z and T statistics</h3><div class="m">$\displaystyle Z=\frac{\bar X-\mu}{\sigma/\sqrt n}$</div><div class="m">$\displaystyle T=\frac{\bar X-\mu}{S/\sqrt n}$</div></div>
+<div><p>$X$ normal: $Z\sim N(0,1)$ and $T\sim t_{n-1}$ exactly.</p>
+<p><b>Central limit theorem:</b> for any $X$ and large $n$, both are approximately $N(0,1)$.</p></div></article>
+</section>
+
+<section id="mle"><h2>Maximum likelihood (MLE)</h2>
+<article><div><h3>Method</h3><div class="m">$\displaystyle L(\theta)=\prod_{i=1}^nf(X_i;\theta)$</div></div>
+<div><p>1. Write $f(x;\theta)$. 2. Form $L(\theta)$. 3. Take $\log L(\theta)=\sum\log f(X_i;\theta)$.</p>
+<p>4. Solve $\dfrac{\partial\log L}{\partial\theta}=0$, then check $\dfrac{\partial^2\log L}{\partial\theta^2}\lt 0$ at the solution.</p>
+<p class="ex"><b>Example.</b> Exponential: $\log L=n\log\lambda-\lambda\sum X_i$, so $\tfrac n\lambda-\sum X_i=0$ and $\hat\lambda=\tfrac1{\bar X}$. Check: $-\tfrac n{\lambda^2}\lt 0$.</p></div></article>
+<figure><figcaption>Results to memorise (method of moments gives the same)</figcaption><div class="scroll"><table><thead><tr><th>Population</th><th>Log-likelihood</th><th>Estimator</th></tr></thead><tbody><tr><td>Exponential $E(\lambda)$</td><td>$n\log\lambda-\lambda\sum X_i$</td><td>$\hat\lambda=\dfrac1{\bar X}$</td></tr>
+<tr><td>Poisson $P(\lambda)$</td><td>$-n\lambda+\sum X_i\log\lambda-\log\prod X_i!$</td><td>$\hat\lambda=\bar X$</td></tr>
+<tr><td>Bernoulli $p$</td><td>$\sum X_i\log p+(n-\sum X_i)\log(1-p)$</td><td>$\hat p=\bar X$</td></tr>
+<tr><td>Normal $N(\mu,\sigma^2)$</td><td>$-\dfrac n2\log(2\pi\sigma^2)-\dfrac1{2\sigma^2}\sum(X_i-\mu)^2$</td><td>$\hat\mu=\bar X,\ \hat\sigma^2=\hat S^2$</td></tr></tbody></table></div></figure>
+</section>
+
+<section id="moments"><h2>Method of moments and unbiasedness</h2>
+<article><div><h3>Method of moments</h3><div class="m">$\displaystyle E(X^k)=\frac1n\sum_{i=1}^nX_i^k,\quad k=1,\dots,r$</div></div>
+<div><p>$r$ is the number of unknown parameters. One parameter: solve $E(X)=\bar X$. Two: add $E(X^2)$.</p>
+<p class="ex"><b>Example.</b> Normal: $\mu=\bar X$ and $\mu^2+\sigma^2=\tfrac1n\sum X_i^2$, so $\hat\sigma^2=\hat S^2$.</p></div></article>
+<article><div><h3>Unbiased estimator</h3><div class="m">$\displaystyle E(\hat\theta)=\theta$</div></div>
+<div><p>$\bar X$ is unbiased for $\mu$. $E(\hat S^2)=\tfrac{n-1}n\sigma^2$, so $\hat S^2$ is biased. $S^2$ is unbiased.</p></div></article>
+</section>
+
+<section id="ci-mean"><h2>Confidence interval for the mean μ</h2>
+<figure><figcaption>Which formula</figcaption><div class="scroll"><table><thead><tr><th>Population</th><th>σ</th><th>Interval</th></tr></thead><tbody><tr><td>Normal</td><td>known</td><td>$\bar x\mp Z_{\alpha/2}\dfrac\sigma{\sqrt n}$</td></tr>
+<tr><td>Normal</td><td>unknown</td><td>$\bar x\mp t_{n-1;\alpha/2}\dfrac s{\sqrt n}$</td></tr>
+<tr><td>Any, $n$ large</td><td>known</td><td>$\bar x\mp Z_{\alpha/2}\dfrac\sigma{\sqrt n}$</td></tr>
+<tr><td>Any, $n$ large</td><td>unknown</td><td>$\bar x\mp Z_{\alpha/2}\dfrac s{\sqrt n}$</td></tr></tbody></table></div></figure>
+<article><div><h3>Reading the tables</h3><div class="m">$\displaystyle P(Z\lt Z_{\alpha/2})=1-\tfrac\alpha2$</div><div class="m">$\displaystyle P(t_{n-1}\lt t_{n-1;\alpha/2})=1-\tfrac\alpha2$</div></div>
+<div><p>The subscript is the area to the <strong>right</strong>. For confidence $1-\alpha=90\%$: $\alpha=0.1$, $\alpha/2=0.05$, $Z_{0.05}=1.645$.</p></div></article>
+<article><div><h3>σ unknown, normal</h3></div>
+<div><p class="ex"><b>Example.</b> $n=20,\ \bar x=30.66,\ s=1.9$, 90%: $t_{19;0.05}=1.73$, so $30.66\mp1.73\tfrac{1.9}{\sqrt{20}}=[29.925;\,31.395]$.</p></div></article>
+<article><div><h3>σ known</h3></div>
+<div><p class="ex"><b>Example.</b> Same data with $\sigma=1.5$: $30.66\mp1.645\tfrac{1.5}{\sqrt{20}}=[30.11;\,31.21]$.</p></div></article>
+</section>
+
+<section id="ci-var"><h2>Confidence interval for the variance σ²</h2>
+<article><div><h3>Normal population</h3><div class="m">$\displaystyle \left[\frac{(n-1)s^2}{\chi^2_{n-1;\alpha/2}};\ \frac{(n-1)s^2}{\chi^2_{n-1;1-\alpha/2}}\right]$</div></div>
+<div><p>Based on $\dfrac{(n-1)S^2}{\sigma^2}\sim\chi^2_{n-1}$. The subscript is the area to the right, so $\chi^2_{\alpha/2}$ is the <strong>larger</strong> value and goes in the lower limit.</p>
+<p>For $\sigma$, take square roots of both limits.</p>
+<p class="ex"><b>Example.</b> $n=20,\ s^2=3.604$, 90%: $\chi^2_{19;0.05}=30.14$, $\chi^2_{19;0.95}=10.12$, so $[2.27;\,6.77]$.</p></div></article>
+</section>
+
+<section id="ci-prop"><h2>Confidence interval for a proportion p</h2>
+<article><div><h3>Large sample</h3><div class="m">$\displaystyle \hat p\mp Z_{\alpha/2}\sqrt{\frac{\hat p(1-\hat p)}n}$</div></div>
+<div><p>$\hat p$ is the sample proportion.</p>
+<p class="ex"><b>Example.</b> 6 defective out of 120, 90%: $\hat p=0.05$, $0.05\mp1.645\sqrt{\tfrac{0.05\cdot0.95}{120}}=5\%\mp3.3\%=[1.7\%;\,8.3\%]$.</p>
+<div class="slide-err"><p><strong>Slide error.</strong> Slide 45 uses $Z_{0.025}=1.96$ for this 90% interval and gets $[1.1\%;8.9\%]$. That is the 95% interval.</p></div></div></article>
+</section>
+
+<section id="ci-general"><h2>Confidence interval for another parameter</h2>
+<article><div><h3>General method</h3><div class="m">$\displaystyle P\Big(-Z_{\alpha/2}\le\frac{\bar X-\mu(\theta)}{\sigma(\theta)/\sqrt n}\le Z_{\alpha/2}\Big)=1-\alpha$</div></div>
+<div><p>Write $\mu$ and $\sigma$ in terms of $\theta$, then solve the double inequality for $\theta$. Second method: replace $\sigma$ by $S$.</p></div></article>
+<article><div><h3>Exponential, λ</h3><div class="m">$\displaystyle \left[\frac{1-Z_{\alpha/2}/\sqrt n}{\bar x};\ \frac{1+Z_{\alpha/2}/\sqrt n}{\bar x}\right]$</div></div>
+<div><p>From $\mu=\sigma=\tfrac1\lambda$. Second method: take the interval for $\mu$ and invert it, $\Big[\dfrac1{\bar x+Z_{\alpha/2}s/\sqrt n};\ \dfrac1{\bar x-Z_{\alpha/2}s/\sqrt n}\Big]$.</p>
+<p class="ex"><b>Example.</b> $n=50,\ \bar x=1.92$, 90%: $[0.40;\,0.64]$. Second method with $s=1.69$: $[0.43;\,0.65]$ (unrounded: $[0.43;\,0.66]$).</p></div></article>
+<article><div><h3>Poisson, λ</h3><div class="m">$\displaystyle \frac{2n\bar x+Z^2\mp Z\sqrt{4n\bar x+Z^2}}{2n},\quad Z=Z_{\alpha/2}$</div></div>
+<div><p>From $\mu=\lambda,\ \sigma=\sqrt\lambda$. Second method: $\bar x\mp Z_{\alpha/2}\tfrac s{\sqrt n}$.</p>
+<p class="ex"><b>Example.</b> $n=50,\ \bar x=1.9$, 90%: $[1.61;\,2.25]$. Second method with $s=1.27$: $[1.6;\,2.2]$.</p></div></article>
+</section>
+
+<section id="ch4-mistakes"><h2>Common mistakes</h2>
+<ul>
+<li><strong>Using $\alpha$ instead of $\alpha/2$.</strong> A 90% interval uses $Z_{0.05}=1.645$, not $Z_{0.1}=1.28$.</li>
+<li><strong>Using $\hat s$ instead of $s$.</strong> Divide by $n-1$ before building an interval.</li>
+<li><strong>Swapping the two $\chi^2$ values.</strong> The larger value gives the lower limit.</li>
+<li><strong>Reading the wrong row of the t table.</strong> Degrees of freedom are $n-1$, not $n$.</li>
+</ul></section>
+
+<div class="band" id="testing"><h1>Chapter 5: Hypothesis testing</h1>
+<ol><li><b>State the hypotheses.</b> $H_1$ is the claim you want to prove. $H_0$ has the equality.</li><li><b>Choose the statistic.</b> One mean, one proportion, two means or two proportions.</li><li><b>Find $W_\alpha$ and compute.</b> The sign in $H_1$ gives the side of the rejection region.</li><li><b>Decide and conclude.</b> In $W_\alpha$: reject $H_0$. Otherwise: fail to reject. Answer in words.</li></ol>
+<p class="links"><a href="#test-basics">Basics</a><a href="#tails">Rejection regions</a><a href="#test-mean">One mean</a><a href="#test-prop">One proportion</a><a href="#two-means">Two means</a><a href="#two-props">Two proportions</a><a href="#ch5-mistakes">Common mistakes</a></p></div>
+<section id="test-basics"><h2>Basics of a test</h2>
+<figure><figcaption>Four outcomes</figcaption><div class="scroll"><table><thead><tr><th></th><th>Fail to reject H₀</th><th>Reject H₀</th></tr></thead><tbody><tr><td>$H_0$ true</td><td>Correct, probability $1-\alpha$</td><td><strong>Type I error</strong>, probability $\alpha$</td></tr>
+<tr><td>$H_0$ false</td><td><strong>Type II error</strong>, probability $\beta$</td><td>Correct, probability $1-\beta$ (power)</td></tr></tbody></table></div></figure>
+<article><div><h3>Level of significance</h3><div class="m">$\displaystyle \alpha=P(\text{reject }H_0\,|\,H_0\text{ true})$</div></div>
+<div><p>Usually 1%, 5% or 10%. For the same sample size, a smaller $\alpha$ gives a larger $\beta$.</p></div></article>
+<article><div><h3>How to word the conclusion</h3></div>
+<div><p><b>Reject $H_0$:</b> “At level $\alpha$ there is enough evidence to infer that [$H_1$ in words].”</p>
+<p><b>Fail to reject:</b> “At level $\alpha$ there is not enough evidence to infer that [$H_1$ in words].”</p></div></article>
+</section>
+
+<div class="cc" id="tails"><h2>Rejection regions: three cases</h2>
+<p>The sign in $H_1$ picks the shaded side. For a $t$ statistic, replace $Z_\alpha$ by $t_{\mathrm{df};\alpha}$.</p>
+<div class="cases"><div><svg viewBox="0 0 300 110" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="95" x2="300" y2="95"/><path class="f" d="M225 74.1 L230 77.7 L235 80.9 L240 83.6 L245 86.0 L250 87.9 L255 89.5 L260 90.8 L265 91.8 L270 92.6 L275 93.2 L280 93.7 L285 94.1 L290 94.3 L295 94.5 L300 94.7 L300 95 L225 95Z"/><path d="M0 94.7 L5 94.5 L10 94.3 L15 94.1 L20 93.7 L25 93.2 L30 92.6 L35 91.8 L40 90.8 L45 89.5 L50 87.9 L55 86.0 L60 83.6 L65 80.9 L70 77.7 L75 74.1 L80 69.9 L85 65.4 L90 60.5 L95 55.2 L100 49.7 L105 44.1 L110 38.4 L115 32.9 L120 27.7 L125 23.0 L130 18.9 L135 15.5 L140 13.0 L145 11.5 L150 11.0 L155 11.5 L160 13.0 L165 15.5 L170 18.9 L175 23.0 L180 27.7 L185 32.9 L190 38.4 L195 44.1 L200 49.7 L205 55.2 L210 60.5 L215 65.4 L220 69.9 L225 74.1 L230 77.7 L235 80.9 L240 83.6 L245 86.0 L250 87.9 L255 89.5 L260 90.8 L265 91.8 L270 92.6 L275 93.2 L280 93.7 L285 94.1 L290 94.3 L295 94.5 L300 94.7"/></svg><h3>Right-tailed: $H_1:\mu\gt \mu_0$</h3><div class="m">$$W_\alpha=(Z_\alpha;+\infty)$$</div><p>“greater”, “increased”, “higher”<br>5%: $Z\gt 1.645$. 10%: $Z\gt 1.28$</p></div>
+<div><svg viewBox="0 0 300 110" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="95" x2="300" y2="95"/><path class="f" d="M0 94.7 L5 94.5 L10 94.3 L15 94.1 L20 93.7 L25 93.2 L30 92.6 L35 91.8 L40 90.8 L45 89.5 L50 87.9 L55 86.0 L60 83.6 L65 80.9 L70 77.7 L75 74.1 L75 95 L0 95Z"/><path d="M0 94.7 L5 94.5 L10 94.3 L15 94.1 L20 93.7 L25 93.2 L30 92.6 L35 91.8 L40 90.8 L45 89.5 L50 87.9 L55 86.0 L60 83.6 L65 80.9 L70 77.7 L75 74.1 L80 69.9 L85 65.4 L90 60.5 L95 55.2 L100 49.7 L105 44.1 L110 38.4 L115 32.9 L120 27.7 L125 23.0 L130 18.9 L135 15.5 L140 13.0 L145 11.5 L150 11.0 L155 11.5 L160 13.0 L165 15.5 L170 18.9 L175 23.0 L180 27.7 L185 32.9 L190 38.4 L195 44.1 L200 49.7 L205 55.2 L210 60.5 L215 65.4 L220 69.9 L225 74.1 L230 77.7 L235 80.9 L240 83.6 L245 86.0 L250 87.9 L255 89.5 L260 90.8 L265 91.8 L270 92.6 L275 93.2 L280 93.7 L285 94.1 L290 94.3 L295 94.5 L300 94.7"/></svg><h3>Left-tailed: $H_1:\mu\lt \mu_0$</h3><div class="m">$$W_\alpha=(-\infty;-Z_\alpha)$$</div><p>“less”, “reduced”, “lower”<br>5%: $Z\lt -1.645$. 10%: $Z\lt -1.28$</p></div>
+<div><svg viewBox="0 0 300 110" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="95" x2="300" y2="95"/><path class="f" d="M0 94.7 L5 94.5 L10 94.3 L15 94.1 L20 93.7 L25 93.2 L30 92.6 L35 91.8 L40 90.8 L45 89.5 L50 87.9 L55 86.0 L60 83.6 L65 80.9 L65 95 L0 95Z"/><path class="f" d="M235 80.9 L240 83.6 L245 86.0 L250 87.9 L255 89.5 L260 90.8 L265 91.8 L270 92.6 L275 93.2 L280 93.7 L285 94.1 L290 94.3 L295 94.5 L300 94.7 L300 95 L235 95Z"/><path d="M0 94.7 L5 94.5 L10 94.3 L15 94.1 L20 93.7 L25 93.2 L30 92.6 L35 91.8 L40 90.8 L45 89.5 L50 87.9 L55 86.0 L60 83.6 L65 80.9 L70 77.7 L75 74.1 L80 69.9 L85 65.4 L90 60.5 L95 55.2 L100 49.7 L105 44.1 L110 38.4 L115 32.9 L120 27.7 L125 23.0 L130 18.9 L135 15.5 L140 13.0 L145 11.5 L150 11.0 L155 11.5 L160 13.0 L165 15.5 L170 18.9 L175 23.0 L180 27.7 L185 32.9 L190 38.4 L195 44.1 L200 49.7 L205 55.2 L210 60.5 L215 65.4 L220 69.9 L225 74.1 L230 77.7 L235 80.9 L240 83.6 L245 86.0 L250 87.9 L255 89.5 L260 90.8 L265 91.8 L270 92.6 L275 93.2 L280 93.7 L285 94.1 L290 94.3 L295 94.5 L300 94.7"/></svg><h3>Two-tailed: $H_1:\mu\ne\mu_0$</h3><div class="m">$$|Z|\gt Z_{\alpha/2}$$</div><p>“differs”, “changed”<br>5%: $|Z|\gt 1.96$. 10%: $|Z|\gt 1.645$</p></div>
+</div></div>
+
+<section id="test-mean"><h2>Test on one mean μ</h2>
+<figure><figcaption>Which statistic (H₀: μ = μ₀)</figcaption><div class="scroll"><table><thead><tr><th>Population</th><th>σ</th><th>Statistic</th><th>Critical values</th></tr></thead><tbody><tr><td>Normal</td><td>known</td><td>$Z=\dfrac{\bar x-\mu_0}{\sigma/\sqrt n}$</td><td>$Z$</td></tr>
+<tr><td>Normal</td><td>unknown</td><td>$T=\dfrac{\bar x-\mu_0}{s/\sqrt n}$</td><td>$t_{n-1}$</td></tr>
+<tr><td>Any, $n\gt 30$</td><td>known</td><td>$Z=\dfrac{\bar x-\mu_0}{\sigma/\sqrt n}$</td><td>$Z$</td></tr>
+<tr><td>Any, $n\gt 30$</td><td>unknown</td><td>$T=\dfrac{\bar x-\mu_0}{s/\sqrt n}$</td><td>$Z$</td></tr></tbody></table></div></figure>
+<article><div><h3>σ known, right-tailed</h3></div>
+<div><p class="ex"><b>Example.</b> $\mu_0=17.85,\ \sigma=3.39,\ n=25,\ \bar x=19.93$, $H_1:\mu\gt 17.85$, 5%: $Z=\dfrac{19.93-17.85}{3.39/\sqrt{25}}=3.07\gt 1.645$. Reject $H_0$: the campaign was successful.</p></div></article>
+<article><div><h3>σ unknown, two-tailed</h3></div>
+<div><p class="ex"><b>Example.</b> $n=10,\ \bar x=10.06,\ s=0.246$, $H_1:\mu\ne10$, 5%: $T=\dfrac{10.06-10}{0.246/\sqrt{10}}=0.77$. $t_{9;0.025}=2.26$, so fail to reject $H_0$.</p></div></article>
+<article><div><h3>Type II error and power</h3><div class="m">$\displaystyle \beta=\Phi\Big(Z_\alpha+\frac{\mu_0-\mu_1}{\sigma/\sqrt n}\Big)$</div></div>
+<div><p>For a right-tailed test with $\sigma$ known, when the true mean is $\mu_1$. Power is $1-\beta$.</p>
+<p class="ex"><b>Example.</b> Phone bills, true mean 20: $\beta=\Phi(1.645-3.17)=\Phi(-1.53)=0.063$, power $0.937$.</p></div></article>
+</section>
+
+<section id="test-prop"><h2>Test on one proportion p</h2>
+<article><div><h3>Statistic</h3><div class="m">$\displaystyle Z=\frac{\hat p-p_0}{\sqrt{p_0(1-p_0)/n}}$</div></div>
+<div><p>$H_0:p=p_0$, $n$ large. The denominator uses <strong>$p_0$, not $\hat p$</strong>. Rejection regions are the three cases above.</p>
+<p class="ex"><b>Example.</b> $p_0=0.012$, 8 defective out of 1000, $H_1:p\lt 0.012$, 10%: $Z=\dfrac{0.008-0.012}{\sqrt{0.012\cdot0.988/1000}}=-1.16$. Since $-1.16\gt -1.28$, fail to reject $H_0$: not enough evidence of an improvement.</p>
+<div class="slide-err"><p><strong>Slide error.</strong> Slide 32 states the formula with $p_0$ but computes with $\hat p$. It gets $-1.42$ and rejects $H_0$, the <b>opposite conclusion</b>. Ask your lecturer which version the exam expects.</p></div></div></article>
+<article><div><h3>Power, left-tailed</h3><div class="m">$\displaystyle 1-\beta=\Phi\bigg(\frac{p_0-p_1-Z_\alpha\sqrt{p_0(1-p_0)/n}}{\sqrt{p_1(1-p_1)/n}}\bigg)$</div></div>
+<div><p>When the true proportion is $p_1\lt p_0$.</p>
+<p class="ex"><b>Example.</b> $p_1=0.005$: $1-\beta=\Phi(1.16)=0.88$.</p></div></article>
+</section>
+
+<section id="two-means"><h2>Test on two means μ₁ − μ₂</h2>
+<figure><figcaption>Which statistic (H₀: μ₁ = μ₂, independent samples)</figcaption><div class="scroll"><table><thead><tr><th>Populations</th><th>Variances</th><th>Statistic</th><th>Critical values</th></tr></thead><tbody><tr><td>Normal</td><td>known</td><td>$\dfrac{\bar x_1-\bar x_2}{\sqrt{\sigma_1^2/n_1+\sigma_2^2/n_2}}$</td><td>$Z$</td></tr>
+<tr><td>Any, $n_1,n_2\gt 30$</td><td>unknown</td><td>$\dfrac{\bar x_1-\bar x_2}{\sqrt{s_1^2/n_1+s_2^2/n_2}}$</td><td>$Z$</td></tr>
+<tr><td>Normal</td><td>unknown but equal</td><td>$\dfrac{\bar x_1-\bar x_2}{\sqrt{s^2/n_1+s^2/n_2}}$</td><td>$t_{n_1+n_2-2}$</td></tr></tbody></table></div></figure>
+<article><div><h3>Large samples</h3></div>
+<div><p class="ex"><b>Example.</b> $n_1=49,\bar x_1=22.1,s_1=4.8$ and $n_2=44,\bar x_2=19.8,s_2=5.4$, $H_1:\mu_1\gt \mu_2$, 10%: $T=2.16\gt 1.28$. Reject $H_0$: the claim is supported.</p></div></article>
+<article><div><h3>Pooled variance</h3><div class="m">$\displaystyle s^2=\frac{(n_1-1)s_1^2+(n_2-1)s_2^2}{n_1+n_2-2}$</div></div>
+<div><p>For small normal samples with equal variances.</p>
+<p class="ex"><b>Example.</b> $n_1=5,\bar x_1=2.86,s_1^2=3.883$ and $n_2=4,\bar x_2=2.075,s_2^2=1.3625$: $s^2=2.803$, $T=0.699$. $t_{7;0.05}=1.89$, so fail to reject $H_0$: not enough evidence that the serum works.</p></div></article>
+</section>
+
+<section id="two-props"><h2>Test on two proportions p₁ − p₂</h2>
+<article><div><h3>Statistic</h3><div class="m">$\displaystyle Z=\frac{\hat p_1-\hat p_2}{\sqrt{\hat p(1-\hat p)\big(\frac1{n_1}+\frac1{n_2}\big)}}$</div><div class="m">$\displaystyle \hat p=\frac{m_1+m_2}{n_1+n_2}$</div></div>
+<div><p>$H_0:p_1=p_2$. $m_1,m_2$ are the numbers of successes. Large samples: $n_ip_i$ and $n_i(1-p_i)$ at least 5.</p>
+<p class="ex"><b>Example.</b> Smokers: 361 of 1245 men, 341 of 1065 women, $H_1:p_1\lt p_2$, 10%: $\hat p=0.304$, $Z\approx-1.57\lt -1.28$. Reject $H_0$: the proportion of men is lower. (The slides round earlier and get $-1.56$.)</p></div></article>
+</section>
+
+<section id="ch5-mistakes"><h2>Common mistakes</h2>
+<ul>
+<li><strong>Putting the claim in $H_0$.</strong> What you want to prove goes in $H_1$.</li>
+<li><strong>Using $\alpha/2$ in a one-tailed test.</strong> Only the two-tailed test splits $\alpha$.</li>
+<li><strong>Writing “accept $H_0$ as true”.</strong> Failing to reject only means the evidence is not strong enough.</li>
+<li><strong>Reversing the order of the groups.</strong> Keep the same group as number 1 in $H_1$ and in the statistic.</li>
+</ul></section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],strict:false,throwOnError:false});</script>
+</body></html>

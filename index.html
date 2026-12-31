@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ôn thi: chọn môn</title>
-<meta name="description" content="Trang chọn môn ôn thi: Triết học Mác – Lênin và MI1131.">
+<meta name="description" content="Trang chọn môn ôn thi: Triết học Mác – Lênin, MI1131 và Xác suất thống kê.">
 <script>
 // Link cũ dạng /de-cuong-triet/#k6-c1 vẫn mở đúng câu trong trang Triết
 if(/^#[kx][46]|^#khac$/.test(location.hash)) location.replace('triet/'+location.hash);
@@ -15,19 +15,20 @@ document.documentElement.dataset.theme=theme||(matchMedia('(prefers-color-scheme
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#F3F5F7;--sheet:#FFF;--ink:#2B3340;--soft:#5F6878;--rule:#E4E8EC;--acc:#4E7F79;--acc-ink:#3C6661;--blue:#0B4F8A;
+:root{color-scheme:light;--bg:#F3F5F7;--sheet:#FFF;--ink:#2B3340;--soft:#5F6878;--rule:#E4E8EC;--acc:#4E7F79;--acc-ink:#3C6661;--blue:#0B4F8A;--plum:#7A3B5E;
   --font:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif}
-[data-theme=dark]{color-scheme:dark;--bg:#171B20;--sheet:#1F242B;--ink:#E3E6EA;--soft:#9AA3AF;--rule:#2E353E;--acc:#3F6B65;--acc-ink:#9FCAC3;--blue:#174A78}
+[data-theme=dark]{color-scheme:dark;--bg:#171B20;--sheet:#1F242B;--ink:#E3E6EA;--soft:#9AA3AF;--rule:#2E353E;--acc:#3F6B65;--acc-ink:#9FCAC3;--blue:#174A78;--plum:#6A3552}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--font)}
 main{max-width:1080px;margin:0 auto;padding:clamp(20px,4vw,40px) clamp(16px,3vw,28px) 60px}
 .head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:28px}
 h1{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:0;font-weight:700}
 button{font:500 14px var(--font);color:var(--soft);background:var(--sheet);border:1px solid var(--rule);border-radius:999px;padding:0 16px;min-height:44px;cursor:pointer}
-.subjects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.subjects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .subject{background:var(--sheet);border:1px solid var(--rule);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
 .open{display:block;color:#fff;text-decoration:none;padding:26px 24px 22px;background:var(--acc)}
 .math .open{background:var(--blue)}
+.stat .open{background:var(--plum)}
 .open:hover .go{text-decoration:underline;text-underline-offset:4px}
 h2{font-size:26px;line-height:1.25;margin:0 0 6px}
 .open p{margin:0 0 16px}
@@ -39,7 +40,7 @@ li a:hover{color:var(--acc-ink)}
 li span{display:block;color:var(--soft);font-size:15px;line-height:1.5}
 :focus-visible{outline:3px solid var(--acc-ink);outline-offset:-3px}
 button:focus-visible{outline-offset:2px}
-@media(max-width:720px){.subjects{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.subjects{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -59,6 +60,16 @@ button:focus-visible{outline-offset:2px}
         <li><a href="mi1131/#series">Chương 1: Chuỗi<span>Tiêu chuẩn hội tụ, chuỗi lũy thừa, Fourier</span></a></li>
         <li><a href="mi1131/#equations">Chương 2: Phương trình vi phân<span>Cấp 1, cấp 2, hệ phương trình</span></a></li>
         <li><a href="mi1131/#laplace">Chương 3: Biến đổi Laplace<span>Bảng công thức, giải bài toán giá trị ban đầu</span></a></li>
+      </ul>
+    </section>
+    <section class="subject stat">
+      <a class="open" href="xstk/"><h2>Xác suất thống kê</h2><p>Công thức và cách giải, bằng tiếng Anh</p><span class="go">Mở bảng công thức</span></a>
+      <ul>
+        <li><a href="xstk/#probability">Chương 1: Xác suất<span>Quy tắc cộng, nhân, Bayes, Bernoulli</span></a></li>
+        <li><a href="xstk/#variables">Chương 2: Biến ngẫu nhiên<span>Kỳ vọng, phương sai, các phân phối</span></a></li>
+        <li><a href="xstk/#vectors">Chương 3: Vectơ ngẫu nhiên<span>Phân phối đồng thời, hiệp phương sai</span></a></li>
+        <li><a href="xstk/#estimation">Chương 4: Ước lượng<span>Hợp lý cực đại, khoảng tin cậy</span></a></li>
+        <li><a href="xstk/#testing">Chương 5: Kiểm định<span>Trung bình, tỷ lệ, so sánh hai mẫu</span></a></li>
       </ul>
     </section>
   </div>

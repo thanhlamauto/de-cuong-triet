@@ -179,6 +179,7 @@ svg text{font-family:var(--f);fill:var(--ink)}svg .dim{opacity:.4}svg g,svg path
 <h2>Lõi Hadoop có bốn phần</h2>
 <figure data-d="hadoop">HBase, Hive, Pig, Sqoop, Oozie, ZooKeeper, Kafka thuộc hệ sinh thái, không thuộc lõi.</figure>
 <p>Mỗi node vừa lưu trữ vừa tính toán. Đây là điểm khác với kiến trúc “kho lưu trữ riêng, máy tính riêng”: nhờ nằm chung, task được xếp chạy ngay trên node đang giữ block, không phải kéo 128 MB qua mạng.</p>
+<p>HDFS trông giống hệ tệp Unix: đường dẫn phân cấp như <code>/hust/soict/hello.txt</code>, có chủ sở hữu và quyền đọc/ghi. Nhưng nó <b>không phải hệ tệp POSIX đầy đủ</b>: chỉ ghi một lần rồi ghi thêm vào cuối, không sửa được ở giữa tệp. Vì vậy chương trình cần sửa tại chỗ không thể coi HDFS như ổ đĩa thường.</p>
 <h2>MapReduce: bạn viết hai hàm, framework lo phần khó</h2>
 <p>Ví dụ trong slide: tính tổng doanh số theo nhân viên từ 10 dòng đơn hàng. Bấm từng bước để xem dữ liệu đi đâu.</p>
 <figure data-d="mr"></figure>
@@ -225,6 +226,7 @@ reduce(word, values): emit(word, sum(values))</code></pre></div>
 <h2>The Hadoop core has four parts</h2>
 <figure data-d="hadoop">HBase, Hive, Pig, Sqoop, Oozie, ZooKeeper and Kafka belong to the ecosystem, not to the core.</figure>
 <p>Each node both stores and computes. This differs from an architecture with separate storage and compute machines: because they live together, a task is scheduled on the node that already holds the block, and 128 MB need not cross the network.</p>
+<p>HDFS looks like a Unix file system: hierarchical paths such as <code>/hust/soict/hello.txt</code>, owners and read/write permissions. But it is <b>not a full POSIX file system</b>: you write once and then append, and you cannot edit the middle of a file. So a program that needs in-place edits cannot treat HDFS as an ordinary disk.</p>
 <h2>MapReduce: you write two functions, the framework does the hard part</h2>
 <p>The slide example: compute total sales per employee from 10 order lines. Click through the steps to see where the data goes.</p>
 <figure data-d="mr"></figure>
@@ -440,6 +442,7 @@ hdfs dfs -rm -r /data/tmp</code></pre></div>
 <div class="scroll"><table><tr><th></th><th>SQL truyền thống</th><th>NoSQL</th></tr><tr><td>Mô hình</td><td>Bảng, schema cố định</td><td>KV, document, column-family, graph</td></tr><tr><td>Mở rộng</td><td>Thường dọc trước</td><td>Ngang từ đầu</td></tr><tr><td>Nhất quán</td><td>ACID phổ biến</td><td>Hay là BASE/eventual, chỉnh được</td></tr><tr><td>Truy vấn</td><td>SQL giàu, có join</td><td>Theo key, đường dẫn, duyệt cạnh; SQL qua engine ngoài</td></tr><tr><td>Hợp với</td><td>Giao dịch, báo cáo</td><td>Quy mô lớn, schema linh hoạt, độ trễ thấp</td></tr></table></div>
 <p>Năm lý do ra đời: mở rộng ngang, schema linh hoạt, co giãn, sẵn sàng cao và đa vùng, và không phải ứng dụng nào cũng cần ACID đầy đủ. RDBMS <b>vẫn là trung tâm</b>: bảng DB-Engines trong slide (9/2026) có bốn hạng đầu là Oracle, MySQL, SQL Server, PostgreSQL; MongoDB thứ 5, Redis thứ 8.</p>
 <p>Ngoài các ứng dụng quen (session, giỏ hàng, catalog, IoT, gian lận), năm 2026 có thêm RAG và tìm kiếm tương đồng, cá nhân hóa real-time, feature store cho ML, API đa vùng.</p>
+<p><b>Khối OLAP (cube)</b> là cách nhìn dữ liệu của star schema: mỗi bảng chiều là một trục (thời gian, mặt hàng, địa điểm), mỗi ô chứa số đo như doanh thu. <b>Roll-up</b> gộp lên mức thô hơn (tháng → quý), <b>drill-down</b> đi xuống chi tiết, <b>slice</b> cố định một trục (chỉ xem quý 1), <b>dice</b> chọn một khối con trên nhiều trục.</p>
 <h2>Chọn mô hình theo cách truy cập</h2>
 <div class="scroll"><table class="stack"><thead><tr><th>Mô hình</th><th>Bạn hỏi dữ liệu kiểu gì</th><th>Ví dụ</th><th>Không hợp khi</th></tr></thead><tbody>
 <tr><td>Key-value</td><td>“Cho tôi giá trị của key này”</td><td>Redis, Memcached, Riak: session, giỏ hàng, cache</td><td>Lọc theo nội dung value</td></tr>
@@ -496,6 +499,7 @@ hdfs dfs -rm -r /data/tmp</code></pre></div>
 <div class="scroll"><table><tr><th></th><th>Traditional SQL</th><th>NoSQL</th></tr><tr><td>Model</td><td>Tables, fixed schema</td><td>KV, document, column-family, graph</td></tr><tr><td>Scaling</td><td>Usually vertical first</td><td>Horizontal from the start</td></tr><tr><td>Consistency</td><td>ACID is standard</td><td>Often BASE/eventual, tunable</td></tr><tr><td>Queries</td><td>Rich SQL with joins</td><td>By key, by path, by traversing edges; SQL through external engines</td></tr><tr><td>Good for</td><td>Transactions, reports</td><td>Large scale, flexible schema, low latency</td></tr></table></div>
 <p>Five reasons it appeared: horizontal scaling, flexible schemas, elasticity, high availability across regions, and the fact that not every application needs full ACID. RDBMSs <b>are still central</b>: in the slides' DB-Engines table (September 2026) the top four are Oracle, MySQL, SQL Server and PostgreSQL; MongoDB is 5th and Redis 8th.</p>
 <p>Beyond the familiar uses (sessions, carts, catalogs, IoT, fraud), 2026 adds RAG and similarity search, real-time personalization, feature stores for ML, and multi-region APIs.</p>
+<p>An <b>OLAP cube</b> is a way to view star-schema data: each dimension table is an axis (time, item, location), and each cell holds a measure such as revenue. <b>Roll-up</b> aggregates to a coarser level (month → quarter), <b>drill-down</b> goes into detail, <b>slice</b> fixes one axis (only quarter 1), and <b>dice</b> picks a sub-block over several axes.</p>
 <h2>Choose the model by access pattern</h2>
 <div class="scroll"><table class="stack"><thead><tr><th>Model</th><th>How you ask for data</th><th>Examples</th><th>Not suitable when</th></tr></thead><tbody>
 <tr><td>Key-value</td><td>“Give me the value of this key”</td><td>Redis, Memcached, Riak: sessions, carts, caches</td><td>You filter by the content of the value</td></tr>
@@ -638,6 +642,7 @@ hdfs dfs -rm -r /data/tmp</code></pre></div>
 <figure data-d="presto"></figure>
 <p>Connector có bốn mặt: <b>Metadata</b> (bảng, cột, thống kê), <b>Data location</b> (layout, split), <b>Data source</b> (đọc page theo cột), <b>Data sink</b> (ghi). Muốn hỗ trợ nguồn mới chỉ cần viết plugin Java cài bốn giao diện này. Bảng được gọi theo <code>catalog.schema.table</code>, ví dụ <code>hive.sales.orders</code>.</p>
 <p>Ba vai trò server: <b>coordinator</b> lập kế hoạch, <b>worker</b> chạy task, <b>discovery</b> cho biết worker nào đang có mặt. Client nói chuyện bằng HTTP + JSON; JDBC, Python, Node là lớp bọc.</p>
+<p><b>Ví dụ Hive connector:</b> coordinator hỏi <b>Hive Metastore</b> để biết bảng có cột gì, partition nào và tệp nằm ở đâu; còn worker đọc thẳng các tệp đó trên HDFS/S3. Trino chỉ mượn metadata của Hive, không chạy engine Hive hay MapReduce.</p><p>Cách thực thi này gọi là <b>MPP</b> (massively parallel processing): nhiều worker chạy lâu dài cùng xử lý một truy vấn và chuyển dữ liệu cho nhau qua bộ nhớ và mạng, không ghi kết quả trung gian ra đĩa giữa các bước như MapReduce.</p>
 <h3>Coordinator làm gì với câu SQL</h3>
 <figure data-d="pplan"></figure>
 <h2>Từ câu SQL tới các luồng chạy</h2>
@@ -676,6 +681,7 @@ WHERE discount = 0 GROUP BY orders.orderkey</code></pre></div>
 <figure data-d="presto"></figure>
 <p>A connector has four parts: <b>Metadata</b> (tables, columns, statistics), <b>Data location</b> (layouts, splits), <b>Data source</b> (reads pages by column), <b>Data sink</b> (writes). To support a new source, write a Java plugin that implements these four interfaces. Tables are named <code>catalog.schema.table</code>, for example <code>hive.sales.orders</code>.</p>
 <p>Three server roles: the <b>coordinator</b> plans, <b>workers</b> run tasks, and <b>discovery</b> knows which workers are present. Clients talk over HTTP + JSON; JDBC, Python and Node are wrappers.</p>
+<p><b>Example, the Hive connector:</b> the coordinator asks the <b>Hive Metastore</b> which columns and partitions a table has and where its files are; the workers read those files directly from HDFS/S3. Trino only borrows the metadata of Hive; it does not run the Hive engine or MapReduce.</p><p>This style of execution is called <b>MPP</b> (massively parallel processing): many long-running workers process one query together and pass data to each other through memory and network, without writing intermediate results to disk between steps as MapReduce does.</p>
 <h3>What the coordinator does with a SQL query</h3>
 <figure data-d="pplan"></figure>
 <h2>From SQL to running threads</h2>
@@ -904,7 +910,10 @@ counts.saveAsTextFile("out")                    # action</code></pre>
 <p>Không cache thì <code>errors.count()</code> rồi <code>errors.save()</code> đọc lại tệp và lọc lại từ đầu, hai lần. <code>cache()</code> cũng lazy: lần action đầu mới đổ vào bộ nhớ. Dùng một lần thì đừng cache, chỉ tốn RAM.</p>
 <h2>DataFrame: cho Spark biết bạn muốn gì</h2>
 <p>Với RDD, lambda là hộp đen. Với DataFrame, Spark hiểu schema và biểu thức nên <b>Catalyst</b> đẩy được filter xuống Parquet, bỏ cột thừa, chọn kiểu join; <b>Tungsten</b> lo bộ nhớ và sinh mã. Spark SQL dùng chung engine, nên SQL hay DataFrame cho hiệu năng như nhau. Dùng RDD khi cần điều khiển mức thấp.</p>
-<div class="scroll"><pre><code>df = spark.read.parquet("s3://…/orders")
+<div class="scroll"><p>Có hai cách tạo DataFrame, giống RDD: từ dữ liệu có sẵn ở driver, hoặc từ nguồn ngoài (Parquet, CSV, JSON, JDBC, bảng Hive). Cách đầu chỉ hợp để thử với dữ liệu nhỏ:</p><pre><code>data = [("Alice", 1), ("Bob", 2), ("Bob", 2)]
+df1 = spark.createDataFrame(data, ["name", "age"])
+df1.distinct().count()   # 2</code></pre>
+<pre><code>df = spark.read.parquet("s3://…/orders")
 df.filter(df.amount &gt; 100).groupBy("country").count().show()
 
 df.createOrReplaceTempView("orders")
@@ -945,7 +954,10 @@ counts.saveAsTextFile("out")                    # action</code></pre>
 <p>Without a cache, <code>errors.count()</code> followed by <code>errors.save()</code> reads the file and filters it from the start, twice. <code>cache()</code> is also lazy: the first action fills the memory. If you use data once, do not cache it; you only waste RAM.</p>
 <h2>DataFrame: tell Spark what you want</h2>
 <p>With RDDs, a lambda is a black box. With DataFrames, Spark understands the schema and expressions, so <b>Catalyst</b> can push filters down to Parquet, drop unused columns and choose the join type; <b>Tungsten</b> handles memory and code generation. Spark SQL uses the same engine, so SQL and DataFrames perform equally. Use RDDs when you need low-level control.</p>
-<div class="scroll"><pre><code>df = spark.read.parquet("s3://…/orders")
+<div class="scroll"><p>There are two ways to create a DataFrame, as with RDDs: from data already in the driver, or from an external source (Parquet, CSV, JSON, JDBC, a Hive table). The first one suits only small tests:</p><pre><code>data = [("Alice", 1), ("Bob", 2), ("Bob", 2)]
+df1 = spark.createDataFrame(data, ["name", "age"])
+df1.distinct().count()   # 2</code></pre>
+<pre><code>df = spark.read.parquet("s3://…/orders")
 df.filter(df.amount &gt; 100).groupBy("country").count().show()
 
 df.createOrReplaceTempView("orders")
@@ -970,6 +982,9 @@ out.write.format("parquet").save(dest)         out.writeStream.format("parquet")
                                                   .outputMode("append").start(dest)</code></pre></div>
 <p><b>Chạy tăng dần</b>: bạn có một kế hoạch logic; mỗi trigger planner sinh một kế hoạch vật lý nhỏ (plan 1, 2, 3…) cho khúc offset kế tiếp. Đó là lý do API batch dùng lại được.</p>
 <p>Ba kiểu tổng hợp, từ dễ tới khó trên DStream: toàn cục <code>df.agg(avg("signal"))</code>, theo khóa <code>groupBy("device_type")</code>, theo cửa sổ event time <code>groupBy(window("event_time","10 minutes"))</code>.</p>
+<p>Ví dụ DStream trong slide, lấy hashtag từ luồng tweet (API cũ, chỉ cần đọc hiểu):</p><pre><code>tweets = ssc.socketTextStream(host, port)
+tags = tweets.flatMap(get_tags)
+tags.foreachRDD(lambda rdd: rdd.saveAsTextFile(...))</code></pre><p><code>flatMap</code> là transformation, tạo DStream mới. <code>foreachRDD</code> là output operation, chạy một lần cho RDD của mỗi micro-batch. Mất một partition của <code>tags</code> thì Spark tính lại từ <code>tweets</code>, vốn đã được nhân bản trên nhiều worker.</p>
 <h2>State: cái phải nhớ giữa các lần chạy</h2>
 <p>Đang đếm được 87, lô mới có 92 bản ghi thì kết quả là 179. Spark không đọc lại dữ liệu cũ, nó cộng vào <b>state</b>. Filter/map không cần state; groupBy, khử trùng, join hai luồng thì cần. State không có giới hạn sẽ phình mãi, và watermark sinh ra chính để dọn nó.</p>
 <h2>Output mode: ghi phần nào của bảng kết quả</h2>
@@ -978,6 +993,7 @@ out.write.format("parquet").save(dest)         out.writeStream.format("parquet")
 <tr><td>Update</td><td>Chỉ các dòng thay đổi</td><td>Upsert vào kho key-value, cần thấy sớm</td></tr>
 <tr><td>Append</td><td>Chỉ dòng mới và <b>không bao giờ sửa nữa</b></td><td>Tệp Parquet; filter/map; cửa sổ đã chốt</td></tr></tbody></table></div>
 <p>Vì sao <code>groupBy().count()</code> không có watermark lại không dùng được append? Vì số đếm của mọi key còn có thể đổi mãi, Spark không thể hứa “dòng này là cuối cùng”. Có watermark thì cửa sổ cũ được chốt và append được phép.</p>
+<p>Không phải truy vấn nào cũng dùng được mọi mode. Spark kiểm tra <b>ngay khi khởi động</b> và báo lỗi nếu cặp truy vấn và mode không hợp lệ, chứ không chạy rồi cho kết quả sai. Ví dụ: append với <code>groupBy().count()</code> không có watermark, hoặc complete với truy vấn không có phép tổng hợp.</p>
 <h2>Nguồn, đích và join</h2>
 <div class="scroll"><table><tr><th></th><th>Có sẵn</th></tr><tr><td>Nguồn</td><td>Kafka, tệp, Kinesis, rate (để thử), socket (để thử)</td></tr><tr><td>Đích</td><td>Kafka, tệp Parquet/ORC, <code>foreachBatch</code>, console, memory</td></tr><tr><td>Điều khiển</td><td><code>stop()</code>, <code>awaitTermination()</code>, <code>status</code>, <code>exception</code></td></tr></table></div>
 <p><code>foreachBatch(f)</code> đưa cho bạn mỗi micro-batch như một DataFrame thường kèm <b>batch_id</b>, nên dùng được mọi cách ghi của batch (MERGE, JDBC). Nó chỉ bảo đảm at-least-once; muốn exactly-once thì dùng batch_id để bỏ lô đã ghi.</p>
@@ -1015,6 +1031,9 @@ out.write.format("parquet").save(dest)         out.writeStream.format("parquet")
                                                   .outputMode("append").start(dest)</code></pre></div>
 <p><b>Incremental execution</b>: you have one logical plan; at each trigger the planner creates a small physical plan (plan 1, 2, 3…) for the next range of offsets. This is why the batch API can be reused.</p>
 <p>Three kinds of aggregation, from easy to hard on DStreams: global <code>df.agg(avg("signal"))</code>, per key <code>groupBy("device_type")</code>, and per event-time window <code>groupBy(window("event_time","10 minutes"))</code>.</p>
+<p>The DStream example in the slides takes hashtags from a stream of tweets (the old API; you only need to be able to read it):</p><pre><code>tweets = ssc.socketTextStream(host, port)
+tags = tweets.flatMap(get_tags)
+tags.foreachRDD(lambda rdd: rdd.saveAsTextFile(...))</code></pre><p><code>flatMap</code> is a transformation and creates a new DStream. <code>foreachRDD</code> is an output operation and runs once for the RDD of each micro-batch. If a partition of <code>tags</code> is lost, Spark recomputes it from <code>tweets</code>, which is replicated on several workers.</p>
 <h2>State: what must be remembered between runs</h2>
 <p>The count is 87 and a new batch has 92 records, so the result is 179. Spark does not reread old data; it adds to the <b>state</b>. Filter/map need no state; groupBy, deduplication and stream–stream joins do. Unbounded state grows forever, and watermarks exist to clean it up.</p>
 <h2>Output mode: which part of the result table to write</h2>
@@ -1023,6 +1042,7 @@ out.write.format("parquet").save(dest)         out.writeStream.format("parquet")
 <tr><td>Update</td><td>Only the rows that changed</td><td>Upserts to a key-value store, when you need early results</td></tr>
 <tr><td>Append</td><td>Only new rows that will <b>never change again</b></td><td>Parquet files; filter/map; finalized windows</td></tr></tbody></table></div>
 <p>Why can <code>groupBy().count()</code> without a watermark not use append? Because the count of any key may still change, Spark cannot promise that “this row is final”. With a watermark, old windows are finalized and append is allowed.</p>
+<p>Not every query supports every mode. Spark checks <b>when the query starts</b> and raises an error if the query and the mode do not fit; it does not run and give wrong results. Examples: append with <code>groupBy().count()</code> without a watermark, or complete with a query that has no aggregation.</p>
 <h2>Sources, sinks and joins</h2>
 <div class="scroll"><table><tr><th></th><th>Built in</th></tr><tr><td>Sources</td><td>Kafka, files, Kinesis, rate (for testing), socket (for testing)</td></tr><tr><td>Sinks</td><td>Kafka, Parquet/ORC files, <code>foreachBatch</code>, console, memory</td></tr><tr><td>Control</td><td><code>stop()</code>, <code>awaitTermination()</code>, <code>status</code>, <code>exception</code></td></tr></table></div>
 <p><code>foreachBatch(f)</code> gives you each micro-batch as a normal DataFrame with a <b>batch_id</b>, so you can use any batch write method (MERGE, JDBC). It only guarantees at-least-once; for exactly-once, use the batch_id to skip a batch that was already written.</p>
@@ -1110,13 +1130,16 @@ WatermarkStrategy.forMonotonousTimestamps();                   // dữ liệu đ
 <h2>Runtime và mạng</h2>
 <p><b>JobManager</b> gồm Dispatcher (nhận job, REST), ResourceManager (quản slot), JobMaster mỗi job một cái (lập lịch, checkpoint, failover). <b>TaskManager</b> chạy task. Điều khiển đi qua RPC Pekko, dữ liệu đi qua Netty/TCP.</p>
 <p>Trong JobMaster: <b>Scheduler</b> quyết định khi nào và chạy ở đâu, <b>SlotPool</b> giữ các slot được cấp, <b>CheckpointCoordinator</b> kích hoạt và thu ACK. TaskManager có dịch vụ dùng chung cho cả tiến trình: shuffle, buffer pool, heartbeat, kho state cục bộ để phục hồi nhanh; classloader tách code của từng job.</p>
+<p><b>Ba loại scheduler</b> trong JobMaster:</p><ul><li><b>DefaultScheduler:</b> dùng cho streaming, parallelism cố định như bạn khai báo.</li><li><b>AdaptiveScheduler:</b> dùng cho streaming, tự chỉnh parallelism theo số slot đang có. Thêm hay mất TaskManager thì job khởi động lại từ checkpoint với parallelism mới.</li><li><b>AdaptiveBatchScheduler:</b> dùng cho batch, chọn parallelism của bước sau theo lượng dữ liệu bước trước tạo ra.</li></ul><p>Khi một task hỏng, FailoverStrategy chỉ khởi động lại <b>pipelined region</b> chứa nó, tức nhóm task nối nhau bằng luồng dữ liệu trực tiếp. Với job streaming có <code>keyBy</code>, region này thường là cả job.</p>
 <h3>Trạng thái của job</h3>
 <figure data-d="fjob"></figure>
 <p><b>Credit-based flow control</b>: bên gửi chỉ gửi khi bên nhận cấp credit (có buffer trống). Operator chậm thì ngừng cấp credit, buffer phía trên đầy, áp lực lan ngược tới source. Không mất dữ liệu, và kênh chậm không chặn các kênh khác dùng chung TCP.</p>
 <p><b>Khi nào buffer được gửi</b>: khi đầy, khi hết khoảng 100 ms (chưa đầy cũng gửi), hoặc ngay lập tức nếu có sự kiện đặc biệt như barrier. Khoảng 100 ms này là đánh đổi giữa độ trễ và thông lượng. Bên gửi còn báo <b>backlog</b> để bên nhận biết cần cấp thêm bao nhiêu buffer.</p>
+<p><b>Buffer exclusive và floating:</b> mỗi kênh ở bên nhận có vài buffer <b>exclusive</b> của riêng nó (mặc định 2), nên kênh nào cũng luôn tiến được. Buffer <b>floating</b> là phần dùng chung, được giao thêm cho kênh có backlog lớn. Credit chính là số buffer trống mà bên nhận báo cho bên gửi. Nhờ vậy dữ liệu không ứ trên đường truyền TCP và barrier của checkpoint cũng đi qua nhanh hơn.</p>
 <h3>Bộ nhớ của TaskManager</h3>
 <div class="scroll"><table><tr><th>Vùng</th><th>Dùng cho</th><th>Mặc định</th></tr><tr><td>Framework heap</td><td>Nội bộ Flink</td><td>128 MB</td></tr><tr><td>Task heap</td><td>Đối tượng của bạn, state của HashMap backend</td><td>Phần còn lại</td></tr><tr><td>Framework / task off-heap</td><td>Buffer trực tiếp, thư viện native</td><td>128 MB / 0</td></tr><tr><td>Network</td><td>Buffer shuffle, mỗi đoạn 32 KB</td><td>10% Flink memory, tối thiểu 64 MB</td></tr><tr><td>Managed</td><td>RocksDB, sort, hash, Python</td><td>40% Flink memory</td></tr><tr><td>Metaspace</td><td>Thông tin lớp</td><td>256 MB</td></tr><tr><td>JVM overhead</td><td>Stack thread, code cache</td><td>10% tổng, trong khoảng 192 MB–1 GB</td></tr></table></div>
 <p>Giới hạn container = <b>tổng</b> tất cả các dòng. Network thiếu thì shuffle nghẽn; phần native vượt giới hạn thì container bị kill.</p>
+<p><b>RocksDB dùng managed memory thế nào:</b> phần của mỗi slot được chia cho <b>write buffer</b> (memtable, chứa dữ liệu mới ghi) và <b>block cache</b> (khối dữ liệu hay đọc, cùng index và filter). Write buffer có thể vượt giới hạn tới 1,5 lần, nên Flink đặt giới hạn thấp hơn để chừa chỗ. Ví dụ slot có 2 GB và tỷ lệ ghi 0,5: giới hạn write buffer là 2 × 2 × 0,5 / 3 ≈ 0,67 GB, lúc cao nhất khoảng 1 GB. Slot chỉ có source và map với operator state thì không cần phần này.</p>
 <h2>Ba tầng API, một runtime</h2>
 <div class="scroll"><table><tr><th>API</th><th>Kiểu</th><th>Dùng khi</th></tr><tr><td>DataStream</td><td>Operator, ProcessFunction, timer</td><td>Logic riêng, kiểm soát state chi tiết</td></tr><tr><td>Table API</td><td>DSL quan hệ trong Java/Scala/Python</td><td>Pipeline quan hệ nằm trong code</td></tr><tr><td>Flink SQL</td><td>SQL khai báo, watermark trong DDL</td><td>Phân tích, CDC, nhiều đội cùng dùng</td></tr></table></div>
 <div class="scroll"><pre><code>CREATE TABLE events (
@@ -1199,13 +1222,16 @@ WatermarkStrategy.forMonotonousTimestamps();                   // data is alread
 <h2>Runtime and network</h2>
 <p>The <b>JobManager</b> contains the Dispatcher (accepts jobs, REST), the ResourceManager (manages slots), and one JobMaster per job (scheduling, checkpoints, failover). <b>TaskManagers</b> run tasks. Control goes through Pekko RPC, data through Netty/TCP.</p>
 <p>Inside the JobMaster: the <b>Scheduler</b> decides when and where to run, the <b>SlotPool</b> holds the granted slots, and the <b>CheckpointCoordinator</b> triggers checkpoints and collects ACKs. A TaskManager has services shared by the whole process: shuffle, buffer pool, heartbeat, a local state store for fast recovery; classloaders separate the code of each job.</p>
+<p><b>Three schedulers</b> in the JobMaster:</p><ul><li><b>DefaultScheduler:</b> for streaming, with the fixed parallelism you declare.</li><li><b>AdaptiveScheduler:</b> for streaming, adjusts parallelism to the slots available. When a TaskManager joins or is lost, the job restarts from a checkpoint with a new parallelism.</li><li><b>AdaptiveBatchScheduler:</b> for batch, chooses the parallelism of the next step from the amount of data the previous step produced.</li></ul><p>When a task fails, the FailoverStrategy restarts only the <b>pipelined region</b> that contains it: the group of tasks linked by direct data streams. In a streaming job with <code>keyBy</code>, that region is usually the whole job.</p>
 <h3>Job states</h3>
 <figure data-d="fjob"></figure>
 <p><b>Credit-based flow control</b>: the sender sends only when the receiver grants credit (has free buffers). If an operator is slow, it stops granting credit, upstream buffers fill, and the pressure travels back to the source. No data is lost, and a slow channel does not block others that share the TCP connection.</p>
 <p><b>When a buffer is sent</b>: when it is full, when about 100 ms have passed (even if not full), or at once for a special event such as a barrier. That 100 ms is a trade-off between latency and throughput. The sender also reports its <b>backlog</b> so that the receiver knows how many more buffers to grant.</p>
+<p><b>Exclusive and floating buffers:</b> each channel on the receiving side has a few <b>exclusive</b> buffers of its own (2 by default), so every channel can always make progress. <b>Floating</b> buffers are shared and go to channels with a large backlog. Credit is the number of free buffers the receiver announces to the sender. Data therefore does not pile up on the TCP connection, and checkpoint barriers get through faster.</p>
 <h3>TaskManager memory</h3>
 <div class="scroll"><table><tr><th>Region</th><th>Used for</th><th>Default</th></tr><tr><td>Framework heap</td><td>Flink internals</td><td>128 MB</td></tr><tr><td>Task heap</td><td>Your objects, state of the HashMap backend</td><td>The rest</td></tr><tr><td>Framework / task off-heap</td><td>Direct buffers, native libraries</td><td>128 MB / 0</td></tr><tr><td>Network</td><td>Shuffle buffers, 32 KB per segment</td><td>10% of Flink memory, at least 64 MB</td></tr><tr><td>Managed</td><td>RocksDB, sort, hash, Python</td><td>40% Flink memory</td></tr><tr><td>Metaspace</td><td>Class metadata</td><td>256 MB</td></tr><tr><td>JVM overhead</td><td>Stack thread, code cache</td><td>10% of the total, within 192 MB–1 GB</td></tr></table></div>
 <p>Container limit = <b>the sum</b> of all rows. Too little network memory chokes the shuffle; if the native part exceeds the limit, the container is killed.</p>
+<p><b>How RocksDB uses managed memory:</b> the share of each slot is split between the <b>write buffer</b> (memtables, holding newly written data) and the <b>block cache</b> (data blocks read often, plus indexes and filters). The write buffer can exceed its limit by up to 1.5 times, so Flink sets a lower limit to leave room. Example: a slot has 2 GB and a write ratio of 0.5, so the write buffer limit is 2 × 2 × 0.5 / 3 ≈ 0.67 GB, and about 1 GB at peak. A slot with only a source and a map using operator state does not need this memory.</p>
 <h2>Three API levels, one runtime</h2>
 <div class="scroll"><table><tr><th>API</th><th>Style</th><th>Use it when</th></tr><tr><td>DataStream</td><td>Operator, ProcessFunction, timer</td><td>Custom logic, detailed control of state</td></tr><tr><td>Table API</td><td>A relational DSL in Java/Scala/Python</td><td>Relational pipelines inside code</td></tr><tr><td>Flink SQL</td><td>Declarative SQL, watermarks in DDL</td><td>Analytics, CDC, shared by many teams</td></tr></table></div>
 <div class="scroll"><pre><code>CREATE TABLE events (
